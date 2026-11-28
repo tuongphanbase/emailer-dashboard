@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:25:42+00:00",
+ "generated_at": "2026-11-28T17:37:44+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,16 +34,16 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/45974691628"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/46127352990"
        ],
        2,
-       1,
-       "Deploy Pages lỗi lúc 16:33 27/11"
+       0,
+       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46094658717"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46131656167"
        ],
        3,
        0,
@@ -54,14 +54,14 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46124476328"
        ],
-       6,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46101763944"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46159641942"
        ],
        3,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46071674038"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46125967101"
        ],
        4,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46107437090"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46149325497"
        ],
        3,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46100326607"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46140418834"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46107444362"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46149349773"
        ],
        3,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46109426539"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46151730445"
        ],
        3,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46089831229"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46156026665"
        ],
        4,
        0,
@@ -125,9 +125,9 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:33 27/11 (1/2 lỗi)",
+    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
@@ -825,7 +825,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-11-28 11:25",
+   "as_of": "2026-11-28 20:23",
    "blocks": [
     {
      "type": "tiles",
@@ -2913,7 +2913,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-11-27 21:44",
+   "as_of": "2026-11-28 08:33",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -2949,7 +2949,7 @@
        ],
        36990000,
        "24hStore",
-       6,
+       5,
        0.0
       ],
       [
@@ -2959,7 +2959,7 @@
        ],
        39490000,
        "24hStore",
-       6,
+       5,
        0.0
       ],
       [
@@ -2969,7 +2969,7 @@
        ],
        24990000,
        "MediaMart",
-       5,
+       4,
        0.0
       ],
       [
@@ -2978,36 +2978,6 @@
         "https://24hstore.vn/iphone-17-pro-max/iphone-17-pro-max-256gb-p11584"
        ],
        31990000,
-       "24hStore",
-       5,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 15 128GB",
-        "https://24hstore.vn/iphone-15-moi/iphone-15-128gb-p8980"
-       ],
-       19490000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 17 Pro 256GB",
-        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
-       ],
-       29990000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 512GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-512gb-p12567"
-       ],
-       45990000,
        "24hStore",
        4,
        0.0
@@ -3024,23 +2994,53 @@
       ],
       [
        [
-        "Samsung Galaxy A08 64GB",
-        "https://hoanghamobile.com/dien-thoai/samsung-galaxy-a08"
+        "Apple iPhone 15 128GB",
+        "https://24hstore.vn/iphone-15-moi/iphone-15-128gb-p8980"
        ],
-       3790000,
-       "Hoàng Hà Mobile",
-       4,
+       19490000,
+       "24hStore",
+       3,
        0.0
       ],
       [
        [
-        "Xiaomi Redmi Note 17 128GB",
-        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
+        "Apple iPhone 16 128GB",
+        "https://24hstore.vn/iphone-16/iphone-16-128gb-p10934"
        ],
-       4390000,
+       21490000,
        "24hStore",
-       4,
-       -2.23
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone 17 Pro 256GB",
+        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
+       ],
+       29990000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro 2TB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-2tb-p12565"
+       ],
+       73990000,
+       "24hStore",
+       3,
+       -1.33
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro Max 1TB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-1tb-p12568"
+       ],
+       57490000,
+       "24hStore",
+       3,
+       -2.54
       ]
      ]
     }
@@ -3050,12 +3050,12 @@
     "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
     "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
-    "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
-    "Apple iPhone 17 Pro 256GB: 29,990,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 512GB: 45,990,000 (24hStore)",
     "Apple iPhone Duo 256GB: 63,990,000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3,790,000 (Hoàng Hà Mobile)",
-    "Xiaomi Redmi Note 17 128GB: 4,390,000 (24hStore)"
+    "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
+    "Apple iPhone 16 128GB: 21,490,000 (24hStore)",
+    "Apple iPhone 17 Pro 256GB: 29,990,000 (24hStore)",
+    "Apple iPhone 18 Pro 2TB: 73,990,000 (24hStore)",
+    "Apple iPhone 18 Pro Max 1TB: 57,490,000 (24hStore)"
    ]
   }
  ]
