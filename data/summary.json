@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:37:44+00:00",
+ "generated_at": "2026-11-28T23:44:07+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,16 +43,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46131656167"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46200563973"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46124476328"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46171715974"
        ],
        4,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46159641942"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46202311803"
        ],
        3,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46125967101"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46187239871"
        ],
        4,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46149325497"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46189967631"
        ],
        3,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46140418834"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46183237538"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46149349773"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46189966468"
        ],
        3,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46151730445"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46191967894"
        ],
        3,
        0,
@@ -115,9 +115,9 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46156026665"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46199788143"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ]
@@ -126,7 +126,7 @@
    ],
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/3 lỗi)",
+    "gold-price-emailer: bình thường (0/4 lỗi)",
     "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
@@ -134,7 +134,7 @@
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
     "apps-gone-free-emailer: bình thường (0/3 lỗi)",
-    "9gag-meme-emailer: bình thường (0/4 lỗi)"
+    "9gag-meme-emailer: bình thường (0/6 lỗi)"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-29",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -355,6 +355,10 @@
         [
          "2026-11-28",
          136000000
+        ],
+        [
+         "2026-11-29",
+         136000000
         ]
        ]
       },
@@ -563,6 +567,10 @@
         ],
         [
          "2026-11-28",
+         136000000
+        ],
+        [
+         "2026-11-29",
          136000000
         ]
        ]
@@ -773,6 +781,10 @@
         [
          "2026-11-28",
          136000000
+        ],
+        [
+         "2026-11-29",
+         136000000
         ]
        ]
       }
@@ -804,12 +816,12 @@
       [
        "PNJ",
        136000000,
-       0.37
+       0.0
       ],
       [
        "DOJI",
        136000000,
-       0.37
+       0.0
       ]
      ]
     }
@@ -825,7 +837,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-11-28 20:23",
+   "as_of": "2026-11-29 04:07",
    "blocks": [
     {
      "type": "tiles",
@@ -1036,6 +1048,10 @@
         [
          "2026-11-28",
          25839.82
+        ],
+        [
+         "2026-11-29",
+         25839.82
         ]
        ]
       },
@@ -1243,6 +1259,10 @@
         ],
         [
          "2026-11-28",
+         28283.14
+        ],
+        [
+         "2026-11-29",
          28283.14
         ]
        ]
@@ -1452,6 +1472,10 @@
         [
          "2026-11-28",
          161.98
+        ],
+        [
+         "2026-11-29",
+         161.98
         ]
        ]
       },
@@ -1659,6 +1683,10 @@
         ],
         [
          "2026-11-28",
+         3873.5
+        ],
+        [
+         "2026-11-29",
          3873.5
         ]
        ]
@@ -1868,6 +1896,10 @@
         [
          "2026-11-28",
          19.35
+        ],
+        [
+         "2026-11-29",
+         19.35
         ]
        ]
       },
@@ -2075,6 +2107,10 @@
         ],
         [
          "2026-11-28",
+         33864.3
+        ],
+        [
+         "2026-11-29",
          33864.3
         ]
        ]
@@ -2284,6 +2320,10 @@
         [
          "2026-11-28",
          20024.63
+        ],
+        [
+         "2026-11-29",
+         20024.63
         ]
        ]
       },
@@ -2491,6 +2531,10 @@
         ],
         [
          "2026-11-28",
+         17182.5
+        ],
+        [
+         "2026-11-29",
          17182.5
         ]
        ]
@@ -2801,22 +2845,6 @@
       ],
       [
        [
-        "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen)",
-        "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn390w.html"
-       ],
-       "25.990.000",
-       -30.7
-      ],
-      [
-       [
-        "Laptop ASUS Vivobook 15 X1504MA-BQ1348W (Core 5 320 | 8GB DDR5 | 512GB SSD | Intel Graphics | 15.6 inch FHD IPS | Win 11)",
-        "https://www.anphatpc.com.vn/laptop-asus-vivobook-15-x1504ma-bq1348w.html"
-       ],
-       "18.999.000",
-       -17.4
-      ],
-      [
-       [
         "Ram Laptop Kingmax DDR4 16GB 3200Mhz",
         "https://gearvn.com/products/ram-laptop-kingmax-ddr4-16gb-3200mhz"
        ],
@@ -2830,6 +2858,22 @@
        ],
        "3.000.000",
        -14.3
+      ],
+      [
+       [
+        "SSD Kingston NV3 500GB M.2 PCIe Gen4 x4 NVMe SNV3S/500G",
+        "https://memoryzone.com.vn/ssd-kingston-nv3-500gb-m-2-pcie-gen4-x4-nvme-snv3s-500g"
+       ],
+       "2.450.000",
+       -7.5
+      ],
+      [
+       [
+        "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ",
+        "https://hoanghapc.vn/o-cu-ng-hdd-western-digital-red-plus-4tb"
+       ],
+       "6.500.000",
+       -7.1
       ]
      ]
     },
@@ -2897,10 +2941,10 @@
    "empty_text": null,
    "text": [
     "RAM DDR5 CORSAIR VENGEANCE 16GB 5600MHz (1x16G) CL40: 3.990.000 (-43.0%)",
-    "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen): 25.990.000 (-30.7%)",
-    "Laptop ASUS Vivobook 15 X1504MA-BQ1348W (Core 5 320 | 8GB DDR5 | 512GB SSD | Intel Graphics | 15.6 inch FHD IPS | Win 11): 18.999.000 (-17.4%)",
     "Ram Laptop Kingmax DDR4 16GB 3200Mhz: 3.990.000 (-14.9%)",
     "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR: 3.000.000 (-14.3%)",
+    "SSD Kingston NV3 500GB M.2 PCIe Gen4 x4 NVMe SNV3S/500G: 2.450.000 (-7.5%)",
+    "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ: 6.500.000 (-7.1%)",
     "RAM Laptop Skhynix DDR4 16GB Bus 2400MHz: 4.690.000 (+579.7%)",
     "RAM Laptop Samsung DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
     "RAM Laptop Micron DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
@@ -2913,7 +2957,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-11-28 08:33",
+   "as_of": "2026-11-28 20:41",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
