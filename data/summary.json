@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:56:48+00:00",
+ "generated_at": "2026-11-29T17:56:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,7 +34,7 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/46127352990"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/46242854696"
        ],
        2,
        0,
@@ -43,9 +43,9 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46222296982"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46264458591"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
@@ -54,14 +54,14 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46239389672"
        ],
-       8,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46236387178"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46290795426"
        ],
        3,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46187239871"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46240384062"
        ],
        4,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46215541428"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46253811262"
        ],
        3,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46209794400"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46246607560"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46215550251"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46253814474"
        ],
        3,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46217427861"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46257399647"
        ],
        3,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46224874316"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46274321947"
        ],
        6,
        0,
@@ -126,8 +126,8 @@
    ],
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/4 lỗi)",
-    "tech-price-mailer: bình thường (0/8 lỗi)",
+    "gold-price-emailer: bình thường (0/3 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
@@ -837,7 +837,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-11-29 09:23",
+   "as_of": "2026-11-29 17:45",
    "blocks": [
     {
      "type": "tiles",
@@ -846,7 +846,7 @@
       {
        "label": "USD",
        "value": 25831.46,
-       "change_pct": 0.07,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -1058,7 +1058,7 @@
       {
        "label": "EUR",
        "value": 28273.19,
-       "change_pct": -0.18,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -1270,7 +1270,7 @@
       {
        "label": "JPY",
        "value": 161.93,
-       "change_pct": -0.08,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -1482,7 +1482,7 @@
       {
        "label": "CNY",
        "value": 3869.89,
-       "change_pct": 0.07,
+       "change_pct": -0.09,
        "period": "24h",
        "points": [
         [
@@ -1694,7 +1694,7 @@
       {
        "label": "KRW",
        "value": 19.34,
-       "change_pct": 0.7,
+       "change_pct": -0.06,
        "period": "24h",
        "points": [
         [
@@ -1906,7 +1906,7 @@
       {
        "label": "GBP",
        "value": 33849.36,
-       "change_pct": 0.06,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -2118,7 +2118,7 @@
       {
        "label": "SGD",
        "value": 20013.79,
-       "change_pct": 0.03,
+       "change_pct": -0.05,
        "period": "24h",
        "points": [
         [
@@ -2330,7 +2330,7 @@
       {
        "label": "AUD",
        "value": 17186.66,
-       "change_pct": 0.37,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -2543,14 +2543,14 @@
     }
    ],
    "text": [
-    "USD: 25,831.46 (+0.07%)",
-    "EUR: 28,273.19 (-0.18%)",
-    "JPY: 161.93 (-0.08%)",
-    "CNY: 3,869.89 (+0.07%)",
-    "KRW: 19.34 (+0.7%)",
-    "GBP: 33,849.36 (+0.06%)",
-    "SGD: 20,013.79 (+0.03%)",
-    "AUD: 17,186.66 (+0.37%)"
+    "USD: 25,831.46 (-0.03%)",
+    "EUR: 28,273.19 (-0.04%)",
+    "JPY: 161.93 (-0.03%)",
+    "CNY: 3,869.89 (-0.09%)",
+    "KRW: 19.34 (-0.06%)",
+    "GBP: 33,849.36 (-0.04%)",
+    "SGD: 20,013.79 (-0.05%)",
+    "AUD: 17,186.66 (+0.02%)"
    ]
   },
   {
@@ -2957,7 +2957,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-11-28 20:41",
+   "as_of": "2026-11-29 08:03",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
