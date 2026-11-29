@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:38:43+00:00",
+ "generated_at": "2026-11-29T07:56:48+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -52,9 +52,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46203297040"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46239389672"
        ],
-       6,
+       8,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/4 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/8 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
