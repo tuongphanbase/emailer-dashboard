@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:56:46+00:00",
+ "generated_at": "2026-11-30T00:24:40+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,7 +43,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46264458591"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46310135499"
        ],
        3,
        0,
@@ -52,7 +52,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46239389672"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46292653520"
        ],
        4,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46290795426"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46326032222"
        ],
        3,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46240384062"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46309247690"
        ],
        4,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46253811262"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46298058352"
        ],
        3,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46246607560"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46293538908"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46253814474"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46298080223"
        ],
        3,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46257399647"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46301229768"
        ],
        3,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46274321947"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46323437534"
        ],
        6,
        0,
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -359,6 +359,10 @@
         [
          "2026-11-29",
          136000000
+        ],
+        [
+         "2026-11-30",
+         136000000
         ]
        ]
       },
@@ -571,6 +575,10 @@
         ],
         [
          "2026-11-29",
+         136000000
+        ],
+        [
+         "2026-11-30",
          136000000
         ]
        ]
@@ -785,6 +793,10 @@
         [
          "2026-11-29",
          136000000
+        ],
+        [
+         "2026-11-30",
+         136000000
         ]
        ]
       }
@@ -837,7 +849,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-11-29 17:45",
+   "as_of": "2026-11-30 01:57",
    "blocks": [
     {
      "type": "tiles",
@@ -1052,6 +1064,10 @@
         [
          "2026-11-29",
          25831.46
+        ],
+        [
+         "2026-11-30",
+         25831.46
         ]
        ]
       },
@@ -1263,6 +1279,10 @@
         ],
         [
          "2026-11-29",
+         28273.19
+        ],
+        [
+         "2026-11-30",
          28273.19
         ]
        ]
@@ -1476,6 +1496,10 @@
         [
          "2026-11-29",
          161.93
+        ],
+        [
+         "2026-11-30",
+         161.93
         ]
        ]
       },
@@ -1687,6 +1711,10 @@
         ],
         [
          "2026-11-29",
+         3869.89
+        ],
+        [
+         "2026-11-30",
          3869.89
         ]
        ]
@@ -1900,6 +1928,10 @@
         [
          "2026-11-29",
          19.34
+        ],
+        [
+         "2026-11-30",
+         19.34
         ]
        ]
       },
@@ -2111,6 +2143,10 @@
         ],
         [
          "2026-11-29",
+         33849.36
+        ],
+        [
+         "2026-11-30",
          33849.36
         ]
        ]
@@ -2324,6 +2360,10 @@
         [
          "2026-11-29",
          20013.79
+        ],
+        [
+         "2026-11-30",
+         20013.79
         ]
        ]
       },
@@ -2535,6 +2575,10 @@
         ],
         [
          "2026-11-29",
+         17186.66
+        ],
+        [
+         "2026-11-30",
          17186.66
         ]
        ]
@@ -2845,14 +2889,6 @@
       ],
       [
        [
-        "Ram Laptop Kingmax DDR4 16GB 3200Mhz",
-        "https://gearvn.com/products/ram-laptop-kingmax-ddr4-16gb-3200mhz"
-       ],
-       "3.990.000",
-       -14.9
-      ],
-      [
-       [
         "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR",
         "https://hoanghapc.vn/ram-ddr4-pny-xlr8-16gb-3200mhz-md16gd4320016xr"
        ],
@@ -2861,19 +2897,27 @@
       ],
       [
        [
-        "SSD Kingston NV3 500GB M.2 PCIe Gen4 x4 NVMe SNV3S/500G",
-        "https://memoryzone.com.vn/ssd-kingston-nv3-500gb-m-2-pcie-gen4-x4-nvme-snv3s-500g"
-       ],
-       "2.450.000",
-       -7.5
-      ],
-      [
-       [
         "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ",
         "https://hoanghapc.vn/o-cu-ng-hdd-western-digital-red-plus-4tb"
        ],
        "6.500.000",
        -7.1
+      ],
+      [
+       [
+        "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM)",
+        "https://hoanghapc.vn/o-cung-hdd-western-digital-blue-4tb-wd40ezzx"
+       ],
+       "5.500.000",
+       -6.8
+      ],
+      [
+       [
+        "RAM DDR5 LEXAR THOR GEN 2 32GB 6000MHz AMD EXPO & Intel XMP 3.0 - BLACK",
+        "https://hoanghapc.vn/ram-ddr5-lexar-thor-gen-2-32gb-6000mhz"
+       ],
+       "13.900.000",
+       -6.7
       ]
      ]
     },
@@ -2941,10 +2985,10 @@
    "empty_text": null,
    "text": [
     "RAM DDR5 CORSAIR VENGEANCE 16GB 5600MHz (1x16G) CL40: 3.990.000 (-43.0%)",
-    "Ram Laptop Kingmax DDR4 16GB 3200Mhz: 3.990.000 (-14.9%)",
     "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR: 3.000.000 (-14.3%)",
-    "SSD Kingston NV3 500GB M.2 PCIe Gen4 x4 NVMe SNV3S/500G: 2.450.000 (-7.5%)",
     "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ: 6.500.000 (-7.1%)",
+    "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM): 5.500.000 (-6.8%)",
+    "RAM DDR5 LEXAR THOR GEN 2 32GB 6000MHz AMD EXPO & Intel XMP 3.0 - BLACK: 13.900.000 (-6.7%)",
     "RAM Laptop Skhynix DDR4 16GB Bus 2400MHz: 4.690.000 (+579.7%)",
     "RAM Laptop Samsung DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
     "RAM Laptop Micron DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
@@ -2957,7 +3001,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-11-29 08:03",
+   "as_of": "2026-11-29 21:01",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
