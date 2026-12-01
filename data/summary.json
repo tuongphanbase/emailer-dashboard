@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:55:01+00:00",
+ "generated_at": "2026-12-01T05:51:45+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -52,72 +52,72 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46422156924"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46568687044"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46329430583"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46434766671"
        ],
-       4,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46377292764"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46526055703"
        ],
-       3,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46396667191"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46537071686"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46392864988"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46534843540"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46396640961"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46537088508"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46405368937"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46543408574"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46356493180"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46476293719"
        ],
-       6,
+       4,
        0,
        "bình thường"
       ]
@@ -127,14 +127,14 @@
    "text": [
     "phone-tablet-price-emailer: Deploy Pages lỗi lúc 16:07 30/11 (1/4 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/4 lỗi)",
-    "house-price-emailer: bình thường (0/3 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/3 lỗi)",
-    "interest-rate-emailer: bình thường (0/3 lỗi)",
-    "currency-rate-emailer: bình thường (0/3 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/3 lỗi)",
-    "9gag-meme-emailer: bình thường (0/6 lỗi)"
+    "gold-price-emailer: bình thường (0/2 lỗi)",
+    "tech-price-mailer: bình thường (0/2 lỗi)",
+    "house-price-emailer: bình thường (0/7 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
+    "interest-rate-emailer: bình thường (0/2 lỗi)",
+    "currency-rate-emailer: bình thường (0/2 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
+    "9gag-meme-emailer: bình thường (0/4 lỗi)"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -363,6 +363,10 @@
         [
          "2026-11-30",
          135700000
+        ],
+        [
+         "2026-12-01",
+         134900000
         ]
        ]
       },
@@ -580,6 +584,10 @@
         [
          "2026-11-30",
          135700000
+        ],
+        [
+         "2026-12-01",
+         134900000
         ]
        ]
       },
@@ -797,6 +805,10 @@
         [
          "2026-11-30",
          135700000
+        ],
+        [
+         "2026-12-01",
+         134900000
         ]
        ]
       }
@@ -822,26 +834,26 @@
      "rows": [
       [
        "SJC",
-       135700000,
-       -0.22
+       134900000,
+       -0.59
       ],
       [
        "PNJ",
-       135700000,
-       -0.22
+       134900000,
+       -0.59
       ],
       [
        "DOJI",
-       135700000,
-       -0.22
+       134900000,
+       -0.59
       ]
      ]
     }
    ],
    "text": [
-    "SJC: 135,700,000 VND",
-    "PNJ: 135,700,000 VND",
-    "DOJI: 135,700,000 VND"
+    "SJC: 134,900,000 VND",
+    "PNJ: 134,900,000 VND",
+    "DOJI: 134,900,000 VND"
    ]
   },
   {
@@ -849,7 +861,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-11-30 17:05",
+   "as_of": "2026-12-01 06:29",
    "blocks": [
     {
      "type": "tiles",
@@ -1068,6 +1080,10 @@
         [
          "2026-11-30",
          25828.82
+        ],
+        [
+         "2026-12-01",
+         25828.82
         ]
        ]
       },
@@ -1283,6 +1299,10 @@
         ],
         [
          "2026-11-30",
+         28249.36
+        ],
+        [
+         "2026-12-01",
          28249.36
         ]
        ]
@@ -1500,6 +1520,10 @@
         [
          "2026-11-30",
          161.89
+        ],
+        [
+         "2026-12-01",
+         161.89
         ]
        ]
       },
@@ -1715,6 +1739,10 @@
         ],
         [
          "2026-11-30",
+         3875.92
+        ],
+        [
+         "2026-12-01",
          3875.92
         ]
        ]
@@ -1932,6 +1960,10 @@
         [
          "2026-11-30",
          19.36
+        ],
+        [
+         "2026-12-01",
+         19.36
         ]
        ]
       },
@@ -2147,6 +2179,10 @@
         ],
         [
          "2026-11-30",
+         33832.02
+        ],
+        [
+         "2026-12-01",
          33832.02
         ]
        ]
@@ -2364,6 +2400,10 @@
         [
          "2026-11-30",
          20012.1
+        ],
+        [
+         "2026-12-01",
+         20012.1
         ]
        ]
       },
@@ -2579,6 +2619,10 @@
         ],
         [
          "2026-11-30",
+         17164.47
+        ],
+        [
+         "2026-12-01",
          17164.47
         ]
        ]
@@ -2889,22 +2933,6 @@
       ],
       [
        [
-        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
-        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
-       ],
-       "37.999.000",
-       -21.5
-      ],
-      [
-       [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
-       ],
-       "11.999.000",
-       -20.0
-      ],
-      [
-       [
         "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR",
         "https://hoanghapc.vn/ram-ddr4-pny-xlr8-16gb-3200mhz-md16gd4320016xr"
        ],
@@ -2913,11 +2941,27 @@
       ],
       [
        [
-        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
-        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+        "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black)",
+        "https://hoanghapc.vn/nguon-antec-gsk-1200-v2-1200w-atx-3-1-pcie-5-1"
        ],
-       "59.999.000",
-       -13.0
+       "3.500.000",
+       -12.5
+      ],
+      [
+       [
+        "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ",
+        "https://hoanghapc.vn/o-cu-ng-hdd-western-digital-red-plus-4tb"
+       ],
+       "6.500.000",
+       -7.1
+      ],
+      [
+       [
+        "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM)",
+        "https://hoanghapc.vn/o-cung-hdd-western-digital-blue-4tb-wd40ezzx"
+       ],
+       "5.500.000",
+       -6.8
       ]
      ]
     },
@@ -2985,10 +3029,10 @@
    "empty_text": null,
    "text": [
     "RAM DDR5 CORSAIR VENGEANCE 16GB 5600MHz (1x16G) CL40: 3.990.000 (-43.0%)",
-    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
     "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR: 3.000.000 (-14.3%)",
-    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
+    "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black): 3.500.000 (-12.5%)",
+    "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ: 6.500.000 (-7.1%)",
+    "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM): 5.500.000 (-6.8%)",
     "RAM Laptop Skhynix DDR4 16GB Bus 2400MHz: 4.690.000 (+579.7%)",
     "RAM Laptop Samsung DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
     "RAM Laptop Micron DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
@@ -3001,7 +3045,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-11-30 09:07",
+   "as_of": "2026-12-01 03:18",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
