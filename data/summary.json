@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:51:45+00:00",
+ "generated_at": "2026-12-01T16:38:13+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "2 bot cần xem lại · 24 giờ qua",
+   "note": "1 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,35 +33,26 @@
      "rows": [
       [
        [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46387607281"
-       ],
-       4,
-       1,
-       "Deploy Pages lỗi lúc 16:07 30/11"
-      ],
-      [
-       [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/46392559416"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
        ],
        2,
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46568687044"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46434766671"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46586546782"
        ],
        2,
        0,
@@ -70,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46526055703"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46683799842"
        ],
        7,
        0,
@@ -78,26 +69,35 @@
       ],
       [
        [
-        "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46537071686"
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46566830827"
        ],
        2,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "vn-stock-price-emailer",
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46642103456"
+       ],
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46534843540"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46642585762"
        ],
-       2,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46537088508"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46642124907"
        ],
        2,
        0,
@@ -106,18 +106,18 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46543408574"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46690852192"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46476293719"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46603395110"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 16:07 30/11 (1/4 lỗi)",
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/2 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/2 lỗi)",
+    "gold-price-emailer: bình thường (0/1 lỗi)",
     "tech-price-mailer: bình thường (0/2 lỗi)",
     "house-price-emailer: bình thường (0/7 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
-    "interest-rate-emailer: bình thường (0/2 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/2 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
-    "9gag-meme-emailer: bình thường (0/4 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
+    "9gag-meme-emailer: bình thường (0/6 lỗi)"
    ]
   },
   {
@@ -861,7 +861,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-01 06:29",
+   "as_of": "2026-12-01 19:02",
    "blocks": [
     {
      "type": "tiles",
@@ -869,8 +869,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 25828.82,
-       "change_pct": -0.01,
+       "value": 25849.61,
+       "change_pct": 0.08,
        "period": "24h",
        "points": [
         [
@@ -1083,14 +1083,14 @@
         ],
         [
          "2026-12-01",
-         25828.82
+         25849.61
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 28249.36,
-       "change_pct": -0.08,
+       "value": 28150.49,
+       "change_pct": -0.35,
        "period": "24h",
        "points": [
         [
@@ -1303,14 +1303,14 @@
         ],
         [
          "2026-12-01",
-         28249.36
+         28150.49
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 161.89,
-       "change_pct": -0.03,
+       "value": 161.93,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -1523,14 +1523,14 @@
         ],
         [
          "2026-12-01",
-         161.89
+         161.93
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3875.92,
-       "change_pct": 0.16,
+       "value": 3876.87,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -1743,14 +1743,14 @@
         ],
         [
          "2026-12-01",
-         3875.92
+         3876.87
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.36,
-       "change_pct": 0.08,
+       "value": 19.47,
+       "change_pct": 0.58,
        "period": "24h",
        "points": [
         [
@@ -1963,14 +1963,14 @@
         ],
         [
          "2026-12-01",
-         19.36
+         19.47
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33832.02,
-       "change_pct": -0.05,
+       "value": 33715.94,
+       "change_pct": -0.34,
        "period": "24h",
        "points": [
         [
@@ -2183,14 +2183,14 @@
         ],
         [
          "2026-12-01",
-         33832.02
+         33715.94
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20012.1,
-       "change_pct": -0.01,
+       "value": 20021.77,
+       "change_pct": 0.05,
        "period": "24h",
        "points": [
         [
@@ -2403,14 +2403,14 @@
         ],
         [
          "2026-12-01",
-         20012.1
+         20021.77
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 17164.47,
-       "change_pct": -0.13,
+       "value": 17096.96,
+       "change_pct": -0.39,
        "period": "24h",
        "points": [
         [
@@ -2623,7 +2623,7 @@
         ],
         [
          "2026-12-01",
-         17164.47
+         17096.96
         ]
        ]
       }
@@ -2631,14 +2631,14 @@
     }
    ],
    "text": [
-    "USD: 25,828.82 (-0.01%)",
-    "EUR: 28,249.36 (-0.08%)",
-    "JPY: 161.89 (-0.03%)",
-    "CNY: 3,875.92 (+0.16%)",
-    "KRW: 19.36 (+0.08%)",
-    "GBP: 33,832.02 (-0.05%)",
-    "SGD: 20,012.1 (-0.01%)",
-    "AUD: 17,164.47 (-0.13%)"
+    "USD: 25,849.61 (+0.08%)",
+    "EUR: 28,150.49 (-0.35%)",
+    "JPY: 161.93 (+0.02%)",
+    "CNY: 3,876.87 (+0.02%)",
+    "KRW: 19.47 (+0.58%)",
+    "GBP: 33,715.94 (-0.34%)",
+    "SGD: 20,021.77 (+0.05%)",
+    "AUD: 17,096.96 (-0.39%)"
    ]
   },
   {
@@ -2774,14 +2774,14 @@
        -14.97
       ],
       [
-       "AVC",
-       37000.0,
-       -9.76
-      ],
-      [
        "BGE",
        2800.0,
        -9.68
+      ],
+      [
+       "VGV",
+       60000.0,
+       9.09
       ],
       [
        "VCR",
@@ -2789,9 +2789,9 @@
        -8.33
       ],
       [
-       "VGV",
-       55000.0,
-       -8.03
+       "HUT",
+       13300.0,
+       8.13
       ]
      ]
     }
@@ -2870,7 +2870,7 @@
      "rows": [
       [
        "European Central Bank",
-       "2.65%"
+       null
       ],
       [
        "Bank of England",
@@ -2933,35 +2933,35 @@
       ],
       [
        [
-        "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR",
-        "https://hoanghapc.vn/ram-ddr4-pny-xlr8-16gb-3200mhz-md16gd4320016xr"
+        "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB)",
+        "https://hoanghapc.vn/ram-ddr5-kingmax-horizon-64gb-6000mhz"
        ],
-       "3.000.000",
-       -14.3
+       "19.990.000",
+       -28.6
       ],
       [
        [
-        "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black)",
-        "https://hoanghapc.vn/nguon-antec-gsk-1200-v2-1200w-atx-3-1-pcie-5-1"
+        "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN",
+        "https://hoanghapc.vn/vga-gigabyte-rtx-5060-gaming-oc-8g"
        ],
-       "3.500.000",
-       -12.5
+       "12.490.000",
+       -26.5
       ],
       [
        [
-        "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ",
-        "https://hoanghapc.vn/o-cu-ng-hdd-western-digital-red-plus-4tb"
+        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
+        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
        ],
-       "6.500.000",
-       -7.1
+       "37.999.000",
+       -21.5
       ],
       [
        [
-        "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM)",
-        "https://hoanghapc.vn/o-cung-hdd-western-digital-blue-4tb-wd40ezzx"
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
        ],
-       "5.500.000",
-       -6.8
+       "11.999.000",
+       -20.0
       ]
      ]
     },
@@ -3029,10 +3029,10 @@
    "empty_text": null,
    "text": [
     "RAM DDR5 CORSAIR VENGEANCE 16GB 5600MHz (1x16G) CL40: 3.990.000 (-43.0%)",
-    "RAM DDR4 PNY XLR8 16GB 3200MHz (1x16GB) - MD16GD4320016XR: 3.000.000 (-14.3%)",
-    "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black): 3.500.000 (-12.5%)",
-    "Ổ Cứng HDD Western Digital Red Plus 4TB (3.5 inch, SATA3, 128MB Cache, 5400rpm) - WD40EFZZ: 6.500.000 (-7.1%)",
-    "Ổ Cứng HDD Western Digital Blue 4TB WD40EZZX (3.5 inch, SATA, 128MB Cache, CMR 5400RPM): 5.500.000 (-6.8%)",
+    "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB): 19.990.000 (-28.6%)",
+    "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN: 12.490.000 (-26.5%)",
+    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
     "RAM Laptop Skhynix DDR4 16GB Bus 2400MHz: 4.690.000 (+579.7%)",
     "RAM Laptop Samsung DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
     "RAM Laptop Micron DDR4 16GB Bus 3200MHz: 5.990.000 (+505.1%)",
