@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:33:36+00:00",
+ "generated_at": "2026-12-04T01:28:17+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,44 +33,44 @@
      "rows": [
       [
        [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/46986215609"
+        "tech-price-mailer",
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47022163863"
        ],
-       2,
+       1,
+       1,
+       "Send RAM/SSD/Laptop Price Email lỗi lúc 09:44 03/12"
+      ],
+      [
+       [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+       ],
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       0,
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/46932287300"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47179913094"
        ],
        1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/46800572008"
-       ],
-       2,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/46909606303"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47159201819"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/46870088603"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47136982942"
        ],
        2,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/46867162701"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47117896395"
        ],
        1,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/46868719428"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47118893842"
        ],
        1,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/46867174043"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47117888443"
        ],
        1,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/46897625314"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47154255292"
        ],
        1,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/46853549369"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47122536766"
        ],
        2,
        0,
@@ -125,10 +125,10 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
+    "tech-price-mailer: Send RAM/SSD/Laptop Price Email lỗi lúc 09:44 03/12 (1/1 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
     "gold-price-emailer: bình thường (0/1 lỗi)",
-    "tech-price-mailer: bình thường (0/2 lỗi)",
-    "house-price-emailer: bình thường (0/1 lỗi)",
+    "house-price-emailer: bình thường (0/2 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/1 lỗi)",
     "interest-rate-emailer: bình thường (0/1 lỗi)",
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -375,6 +375,10 @@
         [
          "2026-12-03",
          134900000
+        ],
+        [
+         "2026-12-04",
+         136000000
         ]
        ]
       },
@@ -604,6 +608,10 @@
         [
          "2026-12-03",
          134900000
+        ],
+        [
+         "2026-12-04",
+         136000000
         ]
        ]
       },
@@ -833,6 +841,10 @@
         [
          "2026-12-03",
          134900000
+        ],
+        [
+         "2026-12-04",
+         136000000
         ]
        ]
       }
@@ -858,26 +870,26 @@
      "rows": [
       [
        "SJC",
-       134900000,
-       -0.3
+       136000000,
+       0.82
       ],
       [
        "PNJ",
-       134900000,
-       -0.3
+       136000000,
+       0.82
       ],
       [
        "DOJI",
-       134900000,
-       -0.3
+       136000000,
+       0.82
       ]
      ]
     }
    ],
    "text": [
-    "SJC: 134,900,000 VND",
-    "PNJ: 134,900,000 VND",
-    "DOJI: 134,900,000 VND"
+    "SJC: 136,000,000 VND",
+    "PNJ: 136,000,000 VND",
+    "DOJI: 136,000,000 VND"
    ]
   },
   {
@@ -885,7 +897,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-02 18:02",
+   "as_of": "2026-12-03 20:39",
    "blocks": [
     {
      "type": "tiles",
@@ -893,8 +905,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 25971.16,
-       "change_pct": 0.55,
+       "value": 26170.12,
+       "change_pct": 0.77,
        "period": "24h",
        "points": [
         [
@@ -1112,13 +1124,17 @@
         [
          "2026-12-02",
          25971.16
+        ],
+        [
+         "2026-12-03",
+         26170.12
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 28249.45,
-       "change_pct": 0.0,
+       "value": 28386.97,
+       "change_pct": 0.49,
        "period": "24h",
        "points": [
         [
@@ -1336,13 +1352,17 @@
         [
          "2026-12-02",
          28249.45
+        ],
+        [
+         "2026-12-03",
+         28386.97
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 161.95,
-       "change_pct": 0.04,
+       "value": 162.68,
+       "change_pct": 0.45,
        "period": "24h",
        "points": [
         [
@@ -1560,13 +1580,17 @@
         [
          "2026-12-02",
          161.95
+        ],
+        [
+         "2026-12-03",
+         162.68
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3889.44,
-       "change_pct": 0.35,
+       "value": 3920.63,
+       "change_pct": 0.8,
        "period": "24h",
        "points": [
         [
@@ -1784,13 +1808,17 @@
         [
          "2026-12-02",
          3889.44
+        ],
+        [
+         "2026-12-03",
+         3920.63
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.57,
-       "change_pct": 1.09,
+       "value": 19.72,
+       "change_pct": 0.8,
        "period": "24h",
        "points": [
         [
@@ -2008,13 +2036,17 @@
         [
          "2026-12-02",
          19.57
+        ],
+        [
+         "2026-12-03",
+         19.72
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33842.43,
-       "change_pct": 0.03,
+       "value": 34060.33,
+       "change_pct": 0.64,
        "period": "24h",
        "points": [
         [
@@ -2232,13 +2264,17 @@
         [
          "2026-12-02",
          33842.43
+        ],
+        [
+         "2026-12-03",
+         34060.33
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20103.07,
-       "change_pct": 0.45,
+       "value": 20220.78,
+       "change_pct": 0.59,
        "period": "24h",
        "points": [
         [
@@ -2456,13 +2492,17 @@
         [
          "2026-12-02",
          20103.07
+        ],
+        [
+         "2026-12-03",
+         20220.78
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 17213.86,
-       "change_pct": 0.29,
+       "value": 17359.77,
+       "change_pct": 0.85,
        "period": "24h",
        "points": [
         [
@@ -2680,6 +2720,10 @@
         [
          "2026-12-02",
          17213.86
+        ],
+        [
+         "2026-12-03",
+         17359.77
         ]
        ]
       }
@@ -2687,14 +2731,14 @@
     }
    ],
    "text": [
-    "USD: 25,971.16 (+0.55%)",
-    "EUR: 28,249.45 (+0.0%)",
-    "JPY: 161.95 (+0.04%)",
-    "CNY: 3,889.44 (+0.35%)",
-    "KRW: 19.57 (+1.09%)",
-    "GBP: 33,842.43 (+0.03%)",
-    "SGD: 20,103.07 (+0.45%)",
-    "AUD: 17,213.86 (+0.29%)"
+    "USD: 26,170.12 (+0.77%)",
+    "EUR: 28,386.97 (+0.49%)",
+    "JPY: 162.68 (+0.45%)",
+    "CNY: 3,920.63 (+0.8%)",
+    "KRW: 19.72 (+0.8%)",
+    "GBP: 34,060.33 (+0.64%)",
+    "SGD: 20,220.78 (+0.59%)",
+    "AUD: 17,359.77 (+0.85%)"
    ]
   },
   {
@@ -2702,7 +2746,7 @@
    "title": "Chứng khoán",
    "icon": "📈",
    "ok": true,
-   "as_of": "2026-10-26 20:44",
+   "as_of": "2026-10-27 15:06",
    "blocks": [
     {
      "type": "tiles",
@@ -2741,18 +2785,6 @@
         [
          "2026-10-20",
          52000.0
-        ]
-       ]
-      },
-      {
-       "label": "PHS",
-       "value": 8900.0,
-       "change_pct": null,
-       "period": "24h",
-       "points": [
-        [
-         "2026-10-21",
-         8900.0
         ]
        ]
       },
@@ -2803,6 +2835,18 @@
          4040.0
         ]
        ]
+      },
+      {
+       "label": "C4G",
+       "value": 4900.0,
+       "change_pct": null,
+       "period": "24h",
+       "points": [
+        [
+         "2026-10-27",
+         4900.0
+        ]
+       ]
       }
      ]
     },
@@ -2830,24 +2874,24 @@
        -14.97
       ],
       [
+       "DSP",
+       17500.0,
+       13.64
+      ],
+      [
        "DCL",
        21450.0,
        -13.33
       ],
       [
-       "PRT",
-       8200.0,
-       -12.77
+       "PGB",
+       10000.0,
+       11.11
       ],
       [
        "SBH",
        34100.0,
        -10.5
-      ],
-      [
-       "VIT",
-       19800.0,
-       -10.0
       ]
      ]
     }
@@ -2856,12 +2900,13 @@
     "IDP: 260,000.0 (—)",
     "KOS: 7,220.0 (—)",
     "VFC: 52,000.0 (—)",
-    "PHS: 8,900.0 (—)",
     "VFG: 41,800.0 (—)",
     "PLC: 21,400.0 (—)",
     "APH: 7,110.0 (—)",
-    "SCR: 4,040.0 (—)"
-   ]
+    "SCR: 4,040.0 (—)",
+    "C4G: 4,900.0 (—)"
+   ],
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: ABB"
   },
   {
    "id": "interest",
@@ -2930,7 +2975,7 @@
      "rows": [
       [
        "European Central Bank",
-       "2.65%"
+       null
       ],
       [
        "Bank of England",
@@ -3106,7 +3151,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-02 11:25",
+   "as_of": "2026-12-03 15:24",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3143,26 +3188,6 @@
        31990000,
        "24hStore",
        5,
-       -3.62
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
-       ],
-       36990000,
-       "24hStore",
-       5,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 256GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
-       ],
-       39490000,
-       "24hStore",
-       5,
        0.0
       ],
       [
@@ -3177,13 +3202,63 @@
       ],
       [
        [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36590000,
+       "24hStore",
+       4,
+       -1.08
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro Max 256GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
+       ],
+       39490000,
+       "24hStore",
+       4,
+       0.0
+      ],
+      [
+       [
         "Apple iPhone Duo 256GB",
         "https://24hstore.vn/iphone-duo/iphone-duo-256gb-p12570"
        ],
        63990000,
        "24hStore",
        4,
-       2.01
+       0.0
+      ],
+      [
+       [
+        "Apple iPad Air M4 2026 11 128GB",
+        "https://24hstore.vn/ipad-air-m4/ipad-air-m4-2026-11-inch-wifi-128gb-p12099"
+       ],
+       17490000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPad Air M4 2026 11 256GB",
+        "https://24hstore.vn/ipad-air-m4/ipad-air-m4-2026-11-inch-wifi-256gb-p12103"
+       ],
+       20490000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPad Mini 7 2024 128GB",
+        "https://24hstore.vn/ipad-mini-7/ipad-mini-7-wifi-2024-128gb-p11204"
+       ],
+       13790000,
+       "24hStore",
+       3,
+       0.0
       ],
       [
        [
@@ -3193,7 +3268,7 @@
        19490000,
        "24hStore",
        3,
-       -2.5
+       0.0
       ],
       [
        [
@@ -3203,36 +3278,6 @@
        21490000,
        "24hStore",
        3,
-       -6.52
-      ],
-      [
-       [
-        "Apple iPhone 17 Pro 256GB",
-        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
-       ],
-       29990000,
-       "24hStore",
-       3,
-       -4.76
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro 2TB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-2tb-p12565"
-       ],
-       73990000,
-       "24hStore",
-       3,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 1TB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-1tb-p12568"
-       ],
-       57490000,
-       "24hStore",
-       3,
        0.0
       ]
      ]
@@ -3240,15 +3285,15 @@
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
-    "Apple iPhone 18 Pro 256GB: 36,990,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
+    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPhone Duo 256GB: 63,990,000 (24hStore)",
+    "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)",
+    "Apple iPad Air M4 2026 11 256GB: 20,490,000 (24hStore)",
+    "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
     "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
-    "Apple iPhone 16 128GB: 21,490,000 (24hStore)",
-    "Apple iPhone 17 Pro 256GB: 29,990,000 (24hStore)",
-    "Apple iPhone 18 Pro 2TB: 73,990,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 1TB: 57,490,000 (24hStore)"
+    "Apple iPhone 16 128GB: 21,490,000 (24hStore)"
    ]
   }
  ]
