@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:58:38+00:00",
+ "generated_at": "2026-12-04T22:33:42+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,6 +33,15 @@
      "rows": [
       [
        [
+        "9gag-meme-emailer",
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47416247834"
+       ],
+       4,
+       1,
+       "Deploy Pages lỗi lúc 03:12 05/12"
+      ],
+      [
+       [
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/47247223080"
        ],
@@ -43,7 +52,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47310594152"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47399650269"
        ],
        2,
        0,
@@ -52,18 +61,18 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47267847656"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47361344076"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47307910068"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47420946457"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
@@ -72,41 +81,14 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47344170534"
        ],
-       4,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47297510046"
-       ],
-       1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47298014488"
-       ],
-       1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47297515870"
-       ],
-       1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47303284215"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47384572272"
        ],
        2,
        0,
@@ -114,8 +96,26 @@
       ],
       [
        [
-        "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47305845592"
+        "interest-rate-emailer",
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47386262336"
+       ],
+       2,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "currency-rate-emailer",
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47384588031"
+       ],
+       2,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47395514440"
        ],
        2,
        0,
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 03:12 05/12 (1/4 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/2 lỗi)",
-    "tech-price-mailer: bình thường (0/2 lỗi)",
-    "house-price-emailer: bình thường (0/4 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
-    "interest-rate-emailer: bình thường (0/1 lỗi)",
-    "currency-rate-emailer: bình thường (0/1 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
-    "9gag-meme-emailer: bình thường (0/2 lỗi)"
+    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "house-price-emailer: bình thường (0/3 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
+    "interest-rate-emailer: bình thường (0/2 lỗi)",
+    "currency-rate-emailer: bình thường (0/2 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
@@ -142,246 +142,13 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
      "type": "chart",
      "unit": "VND",
      "series": [
-      {
-       "name": "SJC",
-       "points": [
-        [
-         "2026-10-09",
-         144800000
-        ],
-        [
-         "2026-10-10",
-         144800000
-        ],
-        [
-         "2026-10-11",
-         144800000
-        ],
-        [
-         "2026-10-12",
-         144300000
-        ],
-        [
-         "2026-10-13",
-         144300000
-        ],
-        [
-         "2026-10-14",
-         143300000
-        ],
-        [
-         "2026-10-15",
-         143300000
-        ],
-        [
-         "2026-10-16",
-         143900000
-        ],
-        [
-         "2026-10-17",
-         143600000
-        ],
-        [
-         "2026-10-18",
-         143600000
-        ],
-        [
-         "2026-10-19",
-         143100000
-        ],
-        [
-         "2026-10-20",
-         142600000
-        ],
-        [
-         "2026-10-21",
-         142300000
-        ],
-        [
-         "2026-10-22",
-         142300000
-        ],
-        [
-         "2026-10-23",
-         142000000
-        ],
-        [
-         "2026-10-24",
-         141700000
-        ],
-        [
-         "2026-10-25",
-         141700000
-        ],
-        [
-         "2026-10-26",
-         141700000
-        ],
-        [
-         "2026-10-27",
-         142000000
-        ],
-        [
-         "2026-10-28",
-         142700000
-        ],
-        [
-         "2026-10-29",
-         142700000
-        ],
-        [
-         "2026-10-30",
-         141400000
-        ],
-        [
-         "2026-10-31",
-         139000000
-        ],
-        [
-         "2026-11-01",
-         139000000
-        ],
-        [
-         "2026-11-02",
-         140000000
-        ],
-        [
-         "2026-11-03",
-         140600000
-        ],
-        [
-         "2026-11-04",
-         142400000
-        ],
-        [
-         "2026-11-05",
-         142500000
-        ],
-        [
-         "2026-11-06",
-         141000000
-        ],
-        [
-         "2026-11-07",
-         141000000
-        ],
-        [
-         "2026-11-08",
-         141000000
-        ],
-        [
-         "2026-11-09",
-         141200000
-        ],
-        [
-         "2026-11-10",
-         140900000
-        ],
-        [
-         "2026-11-11",
-         140000000
-        ],
-        [
-         "2026-11-12",
-         139000000
-        ],
-        [
-         "2026-11-13",
-         138000000
-        ],
-        [
-         "2026-11-14",
-         137500000
-        ],
-        [
-         "2026-11-15",
-         137500000
-        ],
-        [
-         "2026-11-16",
-         137500000
-        ],
-        [
-         "2026-11-17",
-         137700000
-        ],
-        [
-         "2026-11-18",
-         137200000
-        ],
-        [
-         "2026-11-19",
-         136200000
-        ],
-        [
-         "2026-11-20",
-         134200000
-        ],
-        [
-         "2026-11-21",
-         133500000
-        ],
-        [
-         "2026-11-22",
-         133500000
-        ],
-        [
-         "2026-11-23",
-         135000000
-        ],
-        [
-         "2026-11-24",
-         135000000
-        ],
-        [
-         "2026-11-25",
-         134100000
-        ],
-        [
-         "2026-11-26",
-         134500000
-        ],
-        [
-         "2026-11-27",
-         136000000
-        ],
-        [
-         "2026-11-28",
-         136000000
-        ],
-        [
-         "2026-11-29",
-         136000000
-        ],
-        [
-         "2026-11-30",
-         135700000
-        ],
-        [
-         "2026-12-01",
-         134900000
-        ],
-        [
-         "2026-12-02",
-         135300000
-        ],
-        [
-         "2026-12-03",
-         134900000
-        ],
-        [
-         "2026-12-04",
-         135500000
-        ]
-       ]
-      },
       {
        "name": "PNJ",
        "points": [
@@ -611,6 +378,10 @@
         ],
         [
          "2026-12-04",
+         135500000
+        ],
+        [
+         "2026-12-05",
          135500000
         ]
        ]
@@ -845,6 +616,247 @@
         [
          "2026-12-04",
          135500000
+        ],
+        [
+         "2026-12-05",
+         135500000
+        ]
+       ]
+      },
+      {
+       "name": "Mi Hồng",
+       "points": [
+        [
+         "2026-10-09",
+         143500000
+        ],
+        [
+         "2026-10-10",
+         143500000
+        ],
+        [
+         "2026-10-11",
+         143500000
+        ],
+        [
+         "2026-10-12",
+         142800000
+        ],
+        [
+         "2026-10-13",
+         143200000
+        ],
+        [
+         "2026-10-14",
+         142500000
+        ],
+        [
+         "2026-10-15",
+         143000000
+        ],
+        [
+         "2026-10-16",
+         143500000
+        ],
+        [
+         "2026-10-17",
+         143000000
+        ],
+        [
+         "2026-10-18",
+         143000000
+        ],
+        [
+         "2026-10-19",
+         142800000
+        ],
+        [
+         "2026-10-20",
+         142300000
+        ],
+        [
+         "2026-10-21",
+         142300000
+        ],
+        [
+         "2026-10-22",
+         142300000
+        ],
+        [
+         "2026-10-23",
+         142000000
+        ],
+        [
+         "2026-10-24",
+         141700000
+        ],
+        [
+         "2026-10-25",
+         141700000
+        ],
+        [
+         "2026-10-26",
+         141700000
+        ],
+        [
+         "2026-10-27",
+         141700000
+        ],
+        [
+         "2026-10-28",
+         142200000
+        ],
+        [
+         "2026-10-29",
+         142300000
+        ],
+        [
+         "2026-10-30",
+         141000000
+        ],
+        [
+         "2026-10-31",
+         139000000
+        ],
+        [
+         "2026-11-01",
+         139000000
+        ],
+        [
+         "2026-11-02",
+         139800000
+        ],
+        [
+         "2026-11-03",
+         140500000
+        ],
+        [
+         "2026-11-04",
+         141500000
+        ],
+        [
+         "2026-11-05",
+         142000000
+        ],
+        [
+         "2026-11-06",
+         140500000
+        ],
+        [
+         "2026-11-07",
+         141000000
+        ],
+        [
+         "2026-11-08",
+         141000000
+        ],
+        [
+         "2026-11-09",
+         141500000
+        ],
+        [
+         "2026-11-10",
+         140700000
+        ],
+        [
+         "2026-11-11",
+         139700000
+        ],
+        [
+         "2026-11-12",
+         138800000
+        ],
+        [
+         "2026-11-13",
+         138000000
+        ],
+        [
+         "2026-11-14",
+         137500000
+        ],
+        [
+         "2026-11-15",
+         137500000
+        ],
+        [
+         "2026-11-16",
+         137500000
+        ],
+        [
+         "2026-11-17",
+         137700000
+        ],
+        [
+         "2026-11-18",
+         137000000
+        ],
+        [
+         "2026-11-19",
+         136200000
+        ],
+        [
+         "2026-11-20",
+         133000000
+        ],
+        [
+         "2026-11-21",
+         133500000
+        ],
+        [
+         "2026-11-22",
+         133500000
+        ],
+        [
+         "2026-11-23",
+         134800000
+        ],
+        [
+         "2026-11-24",
+         135000000
+        ],
+        [
+         "2026-11-25",
+         134000000
+        ],
+        [
+         "2026-11-26",
+         134500000
+        ],
+        [
+         "2026-11-27",
+         135700000
+        ],
+        [
+         "2026-11-28",
+         135700000
+        ],
+        [
+         "2026-11-29",
+         135700000
+        ],
+        [
+         "2026-11-30",
+         135500000
+        ],
+        [
+         "2026-12-01",
+         134700000
+        ],
+        [
+         "2026-12-02",
+         135000000
+        ],
+        [
+         "2026-12-03",
+         134800000
+        ],
+        [
+         "2026-12-04",
+         135000000
+        ],
+        [
+         "2026-12-05",
+         135000000
         ]
        ]
       }
@@ -869,27 +881,27 @@
      ],
      "rows": [
       [
-       "SJC",
-       135500000,
-       0.44
-      ],
-      [
        "PNJ",
        135500000,
-       0.44
+       0.0
       ],
       [
        "DOJI",
        135500000,
-       0.44
+       0.0
+      ],
+      [
+       "Mi Hồng",
+       135000000,
+       0.0
       ]
      ]
     }
    ],
    "text": [
-    "SJC: 135,500,000 VND",
     "PNJ: 135,500,000 VND",
-    "DOJI: 135,500,000 VND"
+    "DOJI: 135,500,000 VND",
+    "Mi Hồng: 135,000,000 VND"
    ]
   },
   {
@@ -897,7 +909,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-04 15:26",
+   "as_of": "2026-12-05 00:13",
    "blocks": [
     {
      "type": "tiles",
@@ -906,7 +918,7 @@
       {
        "label": "USD",
        "value": 26230.55,
-       "change_pct": 1.0,
+       "change_pct": 0.23,
        "period": "24h",
        "points": [
         [
@@ -1132,13 +1144,17 @@
         [
          "2026-12-04",
          26230.55
+        ],
+        [
+         "2026-12-05",
+         26230.55
         ]
        ]
       },
       {
        "label": "EUR",
        "value": 28383.98,
-       "change_pct": 0.48,
+       "change_pct": -0.01,
        "period": "24h",
        "points": [
         [
@@ -1364,13 +1380,17 @@
         [
          "2026-12-04",
          28383.98
+        ],
+        [
+         "2026-12-05",
+         28383.98
         ]
        ]
       },
       {
        "label": "JPY",
        "value": 163.19,
-       "change_pct": 0.76,
+       "change_pct": 0.31,
        "period": "24h",
        "points": [
         [
@@ -1596,13 +1616,17 @@
         [
          "2026-12-04",
          163.19
+        ],
+        [
+         "2026-12-05",
+         163.19
         ]
        ]
       },
       {
        "label": "CNY",
        "value": 3930.57,
-       "change_pct": 1.06,
+       "change_pct": 0.25,
        "period": "24h",
        "points": [
         [
@@ -1828,13 +1852,17 @@
         [
          "2026-12-04",
          3930.57
+        ],
+        [
+         "2026-12-05",
+         3930.57
         ]
        ]
       },
       {
        "label": "KRW",
        "value": 19.88,
-       "change_pct": 1.57,
+       "change_pct": 0.77,
        "period": "24h",
        "points": [
         [
@@ -2060,13 +2088,17 @@
         [
          "2026-12-04",
          19.88
+        ],
+        [
+         "2026-12-05",
+         19.88
         ]
        ]
       },
       {
        "label": "GBP",
        "value": 34025.96,
-       "change_pct": 0.54,
+       "change_pct": -0.1,
        "period": "24h",
        "points": [
         [
@@ -2292,13 +2324,17 @@
         [
          "2026-12-04",
          34025.96
+        ],
+        [
+         "2026-12-05",
+         34025.96
         ]
        ]
       },
       {
        "label": "SGD",
        "value": 20265.98,
-       "change_pct": 0.81,
+       "change_pct": 0.22,
        "period": "24h",
        "points": [
         [
@@ -2524,13 +2560,17 @@
         [
          "2026-12-04",
          20265.98
+        ],
+        [
+         "2026-12-05",
+         20265.98
         ]
        ]
       },
       {
        "label": "AUD",
        "value": 17368.59,
-       "change_pct": 0.9,
+       "change_pct": 0.05,
        "period": "24h",
        "points": [
         [
@@ -2756,6 +2796,10 @@
         [
          "2026-12-04",
          17368.59
+        ],
+        [
+         "2026-12-05",
+         17368.59
         ]
        ]
       }
@@ -2763,14 +2807,14 @@
     }
    ],
    "text": [
-    "USD: 26,230.55 (+1.0%)",
-    "EUR: 28,383.98 (+0.48%)",
-    "JPY: 163.19 (+0.76%)",
-    "CNY: 3,930.57 (+1.06%)",
-    "KRW: 19.88 (+1.57%)",
-    "GBP: 34,025.96 (+0.54%)",
-    "SGD: 20,265.98 (+0.81%)",
-    "AUD: 17,368.59 (+0.9%)"
+    "USD: 26,230.55 (+0.23%)",
+    "EUR: 28,383.98 (-0.01%)",
+    "JPY: 163.19 (+0.31%)",
+    "CNY: 3,930.57 (+0.25%)",
+    "KRW: 19.88 (+0.77%)",
+    "GBP: 34,025.96 (-0.1%)",
+    "SGD: 20,265.98 (+0.22%)",
+    "AUD: 17,368.59 (+0.05%)"
    ]
   },
   {
@@ -2938,7 +2982,7 @@
     "SCR: 4,040.0 (—)",
     "C4G: 4,900.0 (—)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: SJS, ABB"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: ABB, SJS, VIT"
   },
   {
    "id": "interest",
@@ -3095,11 +3139,11 @@
       ],
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+        "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home)",
+        "https://memoryzone.com.vn/laptop-lenovo-loq-15irh11e-83y9003wvn"
        ],
-       "11.999.000",
-       -20.0
+       "25.900.000",
+       -21.3
       ]
      ]
     },
@@ -3139,6 +3183,14 @@
       ],
       [
        [
+        "Laptop ASUS Vivobook X1404VA-EB609W (Intel Core 3 Processor 100U | 14 inch FHD 60Hz | 8GB | 512GB | Win 11 | Bạc)",
+        "https://www.anphatpc.com.vn/laptop-asus-vivobook-x1404va-eb609w.html"
+       ],
+       "21.990.000",
+       46.6
+      ],
+      [
+       [
         "Laptop Asus ZenBook UX3405CA-ST1713W (U5 225H/16GB RAM D5X/512GB SSD/14 3K Oled 120Hz/Win11H/Túi/Xanh)",
         "https://hacom.vn/laptop-asus-zenbook-ux3405ca-st1713w-ltau1129"
        ],
@@ -3152,14 +3204,6 @@
        ],
        "4.799.000",
        37.2
-      ],
-      [
-       [
-        "Mainboard ASUS TUF GAMING B760M-PLUS D4",
-        "https://hacom.vn/mainboard-asus-tuf-gaming-b760m-plus-d4"
-       ],
-       "3.999.000",
-       26.6
       ]
      ]
     }
@@ -3170,12 +3214,12 @@
     "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB): 19.990.000 (-28.6%)",
     "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN: 12.490.000 (-26.5%)",
     "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home): 25.900.000 (-21.3%)",
     "Nguồn máy tính AIGO GB650 - 650W (80 Plus Bronze/Màu Đen): 1.599.000 (+90.6%)",
     "Nguồn máy tính AIGO GB550 - 550W (80 Plus Bronze/Màu Đen): 1.299.000 (+68.9%)",
+    "Laptop ASUS Vivobook X1404VA-EB609W (Intel Core 3 Processor 100U | 14 inch FHD 60Hz | 8GB | 512GB | Win 11 | Bạc): 21.990.000 (+46.6%)",
     "Laptop Asus ZenBook UX3405CA-ST1713W (U5 225H/16GB RAM D5X/512GB SSD/14 3K Oled 120Hz/Win11H/Túi/Xanh): 41.999.000 (+37.7%)",
-    "Mainboard ASUS TUF GAMING B760M-PLUS WIFI D4: 4.799.000 (+37.2%)",
-    "Mainboard ASUS TUF GAMING B760M-PLUS D4: 3.999.000 (+26.6%)"
+    "Mainboard ASUS TUF GAMING B760M-PLUS WIFI D4: 4.799.000 (+37.2%)"
    ]
   },
   {
