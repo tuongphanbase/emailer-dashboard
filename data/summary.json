@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:25:48+00:00",
+ "generated_at": "2026-12-05T18:07:25+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,16 +43,16 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/47501401991"
        ],
+       2,
        0,
-       0,
-       "không chạy lần nào"
+       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47461616784"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47505376868"
        ],
        3,
        0,
@@ -63,23 +63,23 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47497457072"
        ],
-       6,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47469947375"
-       ],
        4,
        0,
        "bình thường"
       ],
       [
        [
+        "house-price-emailer",
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47515981651"
+       ],
+       3,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47344170534"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47499293027"
        ],
        2,
        0,
@@ -88,34 +88,34 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47490243579"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47539384706"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47498421344"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47547851219"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47490119708"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47539381925"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47459639162"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47504642643"
        ],
        3,
        0,
@@ -126,14 +126,14 @@
    ],
    "text": [
     "9gag-meme-emailer: Deploy Pages lỗi lúc 03:12 05/12 (1/6 lỗi)",
-    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
+    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
-    "house-price-emailer: bình thường (0/4 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
-    "interest-rate-emailer: bình thường (0/4 lỗi)",
-    "currency-rate-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/3 lỗi)",
+    "interest-rate-emailer: bình thường (0/3 lỗi)",
+    "currency-rate-emailer: bình thường (0/3 lỗi)",
     "apps-gone-free-emailer: bình thường (0/3 lỗi)"
    ]
   },
@@ -619,7 +619,7 @@
         ],
         [
          "2026-12-05",
-         135500000
+         138000000
         ]
        ]
       },
@@ -856,7 +856,7 @@
         ],
         [
          "2026-12-05",
-         135500000
+         138000000
         ]
        ]
       }
@@ -887,21 +887,21 @@
       ],
       [
        "PNJ",
-       135500000,
-       0.0
+       138000000,
+       1.85
       ],
       [
        "DOJI",
-       135500000,
-       0.0
+       138000000,
+       1.85
       ]
      ]
     }
    ],
    "text": [
     "SJC: 138,000,000 VND",
-    "PNJ: 135,500,000 VND",
-    "DOJI: 135,500,000 VND"
+    "PNJ: 138,000,000 VND",
+    "DOJI: 138,000,000 VND"
    ]
   },
   {
@@ -909,7 +909,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-05 13:40",
+   "as_of": "2026-12-05 22:59",
    "blocks": [
     {
      "type": "tiles",
@@ -918,7 +918,7 @@
       {
        "label": "USD",
        "value": 26075.12,
-       "change_pct": -0.36,
+       "change_pct": -0.59,
        "period": "24h",
        "points": [
         [
@@ -1154,7 +1154,7 @@
       {
        "label": "EUR",
        "value": 28225.85,
-       "change_pct": -0.57,
+       "change_pct": -0.56,
        "period": "24h",
        "points": [
         [
@@ -1390,7 +1390,7 @@
       {
        "label": "JPY",
        "value": 162.23,
-       "change_pct": -0.28,
+       "change_pct": -0.59,
        "period": "24h",
        "points": [
         [
@@ -1626,7 +1626,7 @@
       {
        "label": "CNY",
        "value": 3903.09,
-       "change_pct": -0.45,
+       "change_pct": -0.7,
        "period": "24h",
        "points": [
         [
@@ -1862,7 +1862,7 @@
       {
        "label": "KRW",
        "value": 19.77,
-       "change_pct": 0.25,
+       "change_pct": -0.52,
        "period": "24h",
        "points": [
         [
@@ -2098,7 +2098,7 @@
       {
        "label": "GBP",
        "value": 33830.98,
-       "change_pct": -0.67,
+       "change_pct": -0.57,
        "period": "24h",
        "points": [
         [
@@ -2334,7 +2334,7 @@
       {
        "label": "SGD",
        "value": 20130.27,
-       "change_pct": -0.45,
+       "change_pct": -0.67,
        "period": "24h",
        "points": [
         [
@@ -2570,7 +2570,7 @@
       {
        "label": "AUD",
        "value": 17167.26,
-       "change_pct": -1.11,
+       "change_pct": -1.16,
        "period": "24h",
        "points": [
         [
@@ -2807,14 +2807,14 @@
     }
    ],
    "text": [
-    "USD: 26,075.12 (-0.36%)",
-    "EUR: 28,225.85 (-0.57%)",
-    "JPY: 162.23 (-0.28%)",
-    "CNY: 3,903.09 (-0.45%)",
-    "KRW: 19.77 (+0.25%)",
-    "GBP: 33,830.98 (-0.67%)",
-    "SGD: 20,130.27 (-0.45%)",
-    "AUD: 17,167.26 (-1.11%)"
+    "USD: 26,075.12 (-0.59%)",
+    "EUR: 28,225.85 (-0.56%)",
+    "JPY: 162.23 (-0.59%)",
+    "CNY: 3,903.09 (-0.7%)",
+    "KRW: 19.77 (-0.52%)",
+    "GBP: 33,830.98 (-0.57%)",
+    "SGD: 20,130.27 (-0.67%)",
+    "AUD: 17,167.26 (-1.16%)"
    ]
   },
   {
@@ -3227,7 +3227,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-04 13:34",
+   "as_of": "2026-12-05 08:34",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3338,21 +3338,21 @@
       ],
       [
        [
-        "Apple iPhone 16 128GB",
-        "https://24hstore.vn/iphone-16/iphone-16-128gb-p10934"
-       ],
-       21490000,
-       "24hStore",
-       3,
-       0.0
-      ],
-      [
-       [
         "Apple iPhone 17 256GB",
         "https://mediamart.vn/smartphones#28207"
        ],
        24990000,
        "MediaMart",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone Duo 256GB",
+        "https://24hstore.vn/iphone-duo/iphone-duo-256gb-p12570"
+       ],
+       63990000,
+       "24hStore",
        3,
        0.0
       ]
@@ -3368,8 +3368,8 @@
     "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)",
     "Apple iPad Air M4 2026 11 256GB: 20,490,000 (24hStore)",
     "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
-    "Apple iPhone 16 128GB: 21,490,000 (24hStore)",
-    "Apple iPhone 17 256GB: 24,990,000 (MediaMart)"
+    "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
+    "Apple iPhone Duo 256GB: 63,990,000 (24hStore)"
    ]
   }
  ]
