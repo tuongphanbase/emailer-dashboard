@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:57:51+00:00",
+ "generated_at": "2026-12-05T08:25:48+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -61,9 +61,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47439924597"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47497457072"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ],
@@ -97,9 +97,9 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47451834012"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47498421344"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -128,11 +128,11 @@
     "9gag-meme-emailer: Deploy Pages lỗi lúc 03:12 05/12 (1/6 lỗi)",
     "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "tech-price-mailer: bình thường (0/6 lỗi)",
     "house-price-emailer: bình thường (0/4 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/4 lỗi)",
-    "interest-rate-emailer: bình thường (0/3 lỗi)",
+    "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/4 lỗi)",
     "apps-gone-free-emailer: bình thường (0/3 lỗi)"
    ]
@@ -3123,27 +3123,27 @@
       ],
       [
        [
-        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
-        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
+        "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen)",
+        "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-um3406ga-qd075w.html"
        ],
-       "37.999.000",
-       -21.5
+       "32.990.000",
+       -17.5
       ],
       [
        [
-        "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home)",
-        "https://memoryzone.com.vn/laptop-lenovo-loq-15irh11e-83y9003wvn"
+        "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black)",
+        "https://hoanghapc.vn/nguon-antec-gsk-1200-v2-1200w-atx-3-1-pcie-5-1"
        ],
-       "25.900.000",
-       -21.3
+       "3.500.000",
+       -12.5
       ],
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+        "Mainboard ASUS TUF GAMING X870-PLUS WIFI",
+        "https://hacom.vn/mainboard-asus-tuf-gaming-x870-plus-wifi"
        ],
-       "11.999.000",
-       -20.0
+       "8.599.000",
+       -12.0
       ]
      ]
     },
@@ -3212,9 +3212,9 @@
    "text": [
     "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB): 19.990.000 (-28.6%)",
     "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN: 12.490.000 (-26.5%)",
-    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
-    "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home): 25.900.000 (-21.3%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen): 32.990.000 (-17.5%)",
+    "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black): 3.500.000 (-12.5%)",
+    "Mainboard ASUS TUF GAMING X870-PLUS WIFI: 8.599.000 (-12.0%)",
     "Laptop ASUS Vivobook X1404VA-EB609W (Intel Core 3 Processor 100U | 14 inch FHD 60Hz | 8GB | 512GB | Win 11 | Bạc): 21.990.000 (+46.6%)",
     "Laptop ASUS TUF Gaming F16 FX608JHI-TU210W (Intel Core i5-14450HX | RTX 5050 8GB | 16 inch FHD + 144Hz | 16GB | 512GB | Win 11 | Xám): 47.990.000 (+23.1%)",
     "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms): 3.000.000 (+11.1%)",
