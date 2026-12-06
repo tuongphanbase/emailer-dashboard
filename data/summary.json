@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:44:50+00:00",
+ "generated_at": "2026-12-06T08:10:01+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "2 bot cần xem lại · 24 giờ qua",
+   "note": "3 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,6 +33,15 @@
      "rows": [
       [
        [
+        "tech-price-mailer",
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47625170852"
+       ],
+       5,
+       1,
+       "Send RAM/SSD/Laptop Price Email lỗi lúc 14:54 06/12"
+      ],
+      [
+       [
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47583996940"
        ],
@@ -55,15 +64,6 @@
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47589289942"
        ],
        3,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47587106283"
-       ],
-       6,
        0,
        "bình thường"
       ],
@@ -125,10 +125,10 @@
     }
    ],
    "text": [
+    "tech-price-mailer: Send RAM/SSD/Laptop Price Email lỗi lúc 14:54 06/12 (1/5 lỗi)",
     "9gag-meme-emailer: Deploy Pages lỗi lúc 06:44 06/12 (1/6 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
