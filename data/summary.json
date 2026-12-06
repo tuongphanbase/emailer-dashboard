@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:07:25+00:00",
+ "generated_at": "2026-12-06T00:12:19+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,11 +34,11 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47416247834"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47583996940"
        ],
        6,
        1,
-       "Deploy Pages lỗi lúc 03:12 05/12"
+       "Deploy Pages lỗi lúc 06:44 06/12"
       ],
       [
        [
@@ -52,7 +52,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47505376868"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47554523227"
        ],
        3,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47497457072"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47552403034"
        ],
        4,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47515981651"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47564633343"
        ],
        3,
        0,
@@ -79,16 +79,16 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47499293027"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47568253025"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47539384706"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47578007830"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47547851219"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/47582385421"
        ],
        3,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47539381925"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47578028695"
        ],
        3,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47504642643"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47554738015"
        ],
        3,
        0,
@@ -125,12 +125,12 @@
     }
    ],
    "text": [
-    "9gag-meme-emailer: Deploy Pages lỗi lúc 03:12 05/12 (1/6 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 06:44 06/12 (1/6 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
     "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -383,6 +383,10 @@
         [
          "2026-12-05",
          138000000
+        ],
+        [
+         "2026-12-06",
+         138000000
         ]
        ]
       },
@@ -619,6 +623,10 @@
         ],
         [
          "2026-12-05",
+         138000000
+        ],
+        [
+         "2026-12-06",
          138000000
         ]
        ]
@@ -857,6 +865,10 @@
         [
          "2026-12-05",
          138000000
+        ],
+        [
+         "2026-12-06",
+         138000000
         ]
        ]
       }
@@ -883,17 +895,17 @@
       [
        "SJC",
        138000000,
-       1.85
+       0.0
       ],
       [
        "PNJ",
        138000000,
-       1.85
+       0.0
       ],
       [
        "DOJI",
        138000000,
-       1.85
+       0.0
       ]
      ]
     }
@@ -909,7 +921,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-05 22:59",
+   "as_of": "2026-12-06 05:38",
    "blocks": [
     {
      "type": "tiles",
@@ -1148,6 +1160,10 @@
         [
          "2026-12-05",
          26075.12
+        ],
+        [
+         "2026-12-06",
+         26075.12
         ]
        ]
       },
@@ -1383,6 +1399,10 @@
         ],
         [
          "2026-12-05",
+         28225.85
+        ],
+        [
+         "2026-12-06",
          28225.85
         ]
        ]
@@ -1620,6 +1640,10 @@
         [
          "2026-12-05",
          162.23
+        ],
+        [
+         "2026-12-06",
+         162.23
         ]
        ]
       },
@@ -1855,6 +1879,10 @@
         ],
         [
          "2026-12-05",
+         3903.09
+        ],
+        [
+         "2026-12-06",
          3903.09
         ]
        ]
@@ -2092,6 +2120,10 @@
         [
          "2026-12-05",
          19.77
+        ],
+        [
+         "2026-12-06",
+         19.77
         ]
        ]
       },
@@ -2327,6 +2359,10 @@
         ],
         [
          "2026-12-05",
+         33830.98
+        ],
+        [
+         "2026-12-06",
          33830.98
         ]
        ]
@@ -2564,6 +2600,10 @@
         [
          "2026-12-05",
          20130.27
+        ],
+        [
+         "2026-12-06",
+         20130.27
         ]
        ]
       },
@@ -2800,6 +2840,10 @@
         [
          "2026-12-05",
          17167.26
+        ],
+        [
+         "2026-12-06",
+         17167.26
         ]
        ]
       }
@@ -3024,11 +3068,6 @@
        5.4
       ],
       [
-       "BIDV",
-       5.4,
-       5.4
-      ],
-      [
        "VietinBank",
        5.4,
        5.4
@@ -3076,7 +3115,6 @@
     "Sacombank: 6.5%",
     "Techcombank: 6.25%",
     "Vietcombank: 5.4%",
-    "BIDV: 5.4%",
     "VietinBank: 5.4%"
    ]
   },
@@ -3123,27 +3161,27 @@
       ],
       [
        [
+        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
+        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
+       ],
+       "37.999.000",
+       -21.5
+      ],
+      [
+       [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
         "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen)",
         "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-um3406ga-qd075w.html"
        ],
        "32.990.000",
        -17.5
-      ],
-      [
-       [
-        "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black)",
-        "https://hoanghapc.vn/nguon-antec-gsk-1200-v2-1200w-atx-3-1-pcie-5-1"
-       ],
-       "3.500.000",
-       -12.5
-      ],
-      [
-       [
-        "Mainboard ASUS TUF GAMING X870-PLUS WIFI",
-        "https://hacom.vn/mainboard-asus-tuf-gaming-x870-plus-wifi"
-       ],
-       "8.599.000",
-       -12.0
       ]
      ]
     },
@@ -3212,9 +3250,9 @@
    "text": [
     "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB): 19.990.000 (-28.6%)",
     "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN: 12.490.000 (-26.5%)",
+    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
     "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen): 32.990.000 (-17.5%)",
-    "Nguồn ANTEC GSK 1200 V2 1200W ATX 3.1 PCIe 5.1 (80 Plus Gold/ Full-Modular/ Black): 3.500.000 (-12.5%)",
-    "Mainboard ASUS TUF GAMING X870-PLUS WIFI: 8.599.000 (-12.0%)",
     "Laptop ASUS Vivobook X1404VA-EB609W (Intel Core 3 Processor 100U | 14 inch FHD 60Hz | 8GB | 512GB | Win 11 | Bạc): 21.990.000 (+46.6%)",
     "Laptop ASUS TUF Gaming F16 FX608JHI-TU210W (Intel Core i5-14450HX | RTX 5050 8GB | 16 inch FHD + 144Hz | 16GB | 512GB | Win 11 | Xám): 47.990.000 (+23.1%)",
     "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms): 3.000.000 (+11.1%)",
@@ -3227,7 +3265,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-05 08:34",
+   "as_of": "2026-12-05 21:01",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3265,36 +3303,6 @@
        "24hStore",
        5,
        0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
-       ],
-       36590000,
-       "24hStore",
-       4,
-       -1.08
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 256GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
-       ],
-       39490000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
-       ],
-       3490000,
-       "24hStore",
-       4,
-       -5.42
       ],
       [
        [
@@ -3348,6 +3356,26 @@
       ],
       [
        [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36590000,
+       "24hStore",
+       3,
+       -1.08
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro Max 256GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
+       ],
+       39490000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
         "Apple iPhone Duo 256GB",
         "https://24hstore.vn/iphone-duo/iphone-duo-256gb-p12570"
        ],
@@ -3355,21 +3383,31 @@
        "24hStore",
        3,
        0.0
+      ],
+      [
+       [
+        "Samsung Galaxy Tab A11 64GB",
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
+       ],
+       3490000,
+       "24hStore",
+       3,
+       -5.42
       ]
      ]
     }
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
-    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
-    "Samsung Galaxy Tab A11 64GB: 3,490,000 (24hStore)",
     "Xiaomi Redmi Note 17 128GB: 4,490,000 (24hStore)",
     "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)",
     "Apple iPad Air M4 2026 11 256GB: 20,490,000 (24hStore)",
     "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
     "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
-    "Apple iPhone Duo 256GB: 63,990,000 (24hStore)"
+    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
+    "Apple iPhone Duo 256GB: 63,990,000 (24hStore)",
+    "Samsung Galaxy Tab A11 64GB: 3,490,000 (24hStore)"
    ]
   }
  ]
