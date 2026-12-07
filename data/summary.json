@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:56:00+00:00",
+ "generated_at": "2026-12-07T13:43:18+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,11 +34,11 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/47791940928"
        ],
+       2,
        0,
-       0,
-       "không chạy lần nào"
+       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
       ],
       [
        [
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47735473335"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/47826377469"
        ],
        3,
        0,
@@ -70,16 +70,16 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47700767177"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47785346438"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47737532987"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/47819527784"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47737529932"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/47819583603"
        ],
        3,
        0,
@@ -125,11 +125,11 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
+    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
     "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
@@ -933,7 +933,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-07 09:43",
+   "as_of": "2026-12-07 19:23",
    "blocks": [
     {
      "type": "tiles",
@@ -942,7 +942,7 @@
       {
        "label": "USD",
        "value": 26063.17,
-       "change_pct": -0.05,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -1186,7 +1186,7 @@
       {
        "label": "EUR",
        "value": 28201.83,
-       "change_pct": -0.09,
+       "change_pct": -0.08,
        "period": "24h",
        "points": [
         [
@@ -1430,7 +1430,7 @@
       {
        "label": "JPY",
        "value": 162.16,
-       "change_pct": -0.04,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -1674,7 +1674,7 @@
       {
        "label": "CNY",
        "value": 3905.17,
-       "change_pct": 0.05,
+       "change_pct": 0.14,
        "period": "24h",
        "points": [
         [
@@ -1918,7 +1918,7 @@
       {
        "label": "KRW",
        "value": 19.78,
-       "change_pct": 0.04,
+       "change_pct": 0.05,
        "period": "24h",
        "points": [
         [
@@ -2162,7 +2162,7 @@
       {
        "label": "GBP",
        "value": 33834.39,
-       "change_pct": 0.01,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -2650,7 +2650,7 @@
       {
        "label": "AUD",
        "value": 17157.83,
-       "change_pct": -0.05,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -2895,14 +2895,14 @@
     }
    ],
    "text": [
-    "USD: 26,063.17 (-0.05%)",
-    "EUR: 28,201.83 (-0.09%)",
-    "JPY: 162.16 (-0.04%)",
-    "CNY: 3,905.17 (+0.05%)",
-    "KRW: 19.78 (+0.04%)",
-    "GBP: 33,834.39 (+0.01%)",
+    "USD: 26,063.17 (-0.04%)",
+    "EUR: 28,201.83 (-0.08%)",
+    "JPY: 162.16 (-0.03%)",
+    "CNY: 3,905.17 (+0.14%)",
+    "KRW: 19.78 (+0.05%)",
+    "GBP: 33,834.39 (+0.02%)",
     "SGD: 20,116.17 (-0.07%)",
-    "AUD: 17,157.83 (-0.05%)"
+    "AUD: 17,157.83 (-0.03%)"
    ]
   },
   {
@@ -3043,9 +3043,9 @@
        -13.33
       ],
       [
-       "BAB",
-       11000.0,
-       10.0
+       "AVC",
+       40900.0,
+       9.95
       ],
       [
        "VGV",
@@ -3069,8 +3069,7 @@
     "APH: 7,110.0 (—)",
     "SCR: 4,040.0 (—)",
     "C4G: 4,900.0 (—)"
-   ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: VIT"
+   ]
   },
   {
    "id": "interest",
@@ -3315,7 +3314,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-06 21:02",
+   "as_of": "2026-12-07 09:05",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3356,22 +3355,32 @@
       ],
       [
        [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+        "Apple iPad Air M4 2026 11 128GB",
+        "https://24hstore.vn/ipad-air-m4/ipad-air-m4-2026-11-inch-wifi-128gb-p12099"
        ],
-       36590000,
+       17490000,
        "24hStore",
-       4,
-       -1.08
+       3,
+       0.0
       ],
       [
        [
-        "Apple iPhone 18 Pro Max 256GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
+        "Apple iPad Air M4 2026 11 256GB",
+        "https://24hstore.vn/ipad-air-m4/ipad-air-m4-2026-11-inch-wifi-256gb-p12103"
        ],
-       39490000,
+       20490000,
        "24hStore",
-       4,
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPad Mini 7 2024 128GB",
+        "https://24hstore.vn/ipad-mini-7/ipad-mini-7-wifi-2024-128gb-p11204"
+       ],
+       13790000,
+       "24hStore",
+       3,
        0.0
       ],
       [
@@ -3381,6 +3390,26 @@
        ],
        24990000,
        "MediaMart",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36590000,
+       "24hStore",
+       3,
+       -1.08
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro Max 256GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
+       ],
+       39490000,
+       "24hStore",
        3,
        0.0
       ],
@@ -3396,16 +3425,6 @@
       ],
       [
        [
-        "Samsung Galaxy A08 64GB",
-        "https://www.nguyenkim.com/dien-thoai-samsung-galaxy-a08-4g-helio-g99-4gb-64gb-67-hd-silver-sm-a085fzsdxxv-SMA085FZSDXXV"
-       ],
-       3899000,
-       "Nguyễn Kim",
-       3,
-       2.88
-      ],
-      [
-       [
         "Samsung Galaxy Tab A11 64GB",
         "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
        ],
@@ -3416,16 +3435,6 @@
       ],
       [
        [
-        "Samsung Galaxy Tab A11 Plus 128GB",
-        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-plus-5g-6gb-128gb-p12150"
-       ],
-       7290000,
-       "24hStore",
-       3,
-       0.0
-      ],
-      [
-       [
         "Xiaomi Redmi Note 17 128GB",
         "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
        ],
@@ -3433,31 +3442,21 @@
        "24hStore",
        3,
        2.28
-      ],
-      [
-       [
-        "Apple iPad Air M4 2026 11 128GB",
-        "https://24hstore.vn/ipad-air-m4/ipad-air-m4-2026-11-inch-wifi-128gb-p12099"
-       ],
-       17490000,
-       "24hStore",
-       2,
-       0.0
       ]
      ]
     }
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
+    "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)",
+    "Apple iPad Air M4 2026 11 256GB: 20,490,000 (24hStore)",
+    "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
+    "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
     "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
-    "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
     "Apple iPhone Duo 256GB: 63,990,000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3,899,000 (Nguyễn Kim)",
     "Samsung Galaxy Tab A11 64GB: 3,490,000 (24hStore)",
-    "Samsung Galaxy Tab A11 Plus 128GB: 7,290,000 (24hStore)",
-    "Xiaomi Redmi Note 17 128GB: 4,490,000 (24hStore)",
-    "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)"
+    "Xiaomi Redmi Note 17 128GB: 4,490,000 (24hStore)"
    ]
   }
  ]
