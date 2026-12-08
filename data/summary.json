@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:27:35+00:00",
+ "generated_at": "2026-12-08T11:16:38+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,17 +33,26 @@
      "rows": [
       [
        [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/47791940928"
+        "9gag-meme-emailer",
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47998879776"
        ],
-       2,
+       4,
+       1,
+       "Deploy Pages lỗi lúc 13:01 08/12"
+      ],
+      [
+       [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+       ],
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       0,
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/47887042529"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/48000049007"
        ],
        2,
        0,
@@ -52,9 +61,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47835548122"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/47986997618"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
@@ -72,7 +81,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/47972199964"
        ],
-       4,
+       2,
        0,
        "bình thường"
       ],
@@ -106,18 +115,9 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/47906442617"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/48005399747"
        ],
        2,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/47883258958"
-       ],
-       4,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 13:01 08/12 (1/4 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
     "gold-price-emailer: bình thường (0/2 lỗi)",
-    "tech-price-mailer: bình thường (0/2 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/2 lỗi)",
     "interest-rate-emailer: bình thường (0/2 lỗi)",
     "currency-rate-emailer: bình thường (0/2 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
-    "9gag-meme-emailer: bình thường (0/4 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
@@ -394,7 +394,7 @@
         ],
         [
          "2026-12-08",
-         137000000
+         136500000
         ]
        ]
       },
@@ -643,7 +643,7 @@
         ],
         [
          "2026-12-08",
-         137000000
+         136500000
         ]
        ]
       },
@@ -892,7 +892,7 @@
         ],
         [
          "2026-12-08",
-         137000000
+         136500000
         ]
        ]
       }
@@ -918,26 +918,26 @@
      "rows": [
       [
        "SJC",
-       137000000,
-       -0.72
+       136500000,
+       -1.09
       ],
       [
        "PNJ",
-       137000000,
-       -0.72
+       136500000,
+       -1.09
       ],
       [
        "DOJI",
-       137000000,
-       -0.72
+       136500000,
+       -1.09
       ]
      ]
     }
    ],
    "text": [
-    "SJC: 137,000,000 VND",
-    "PNJ: 137,000,000 VND",
-    "DOJI: 137,000,000 VND"
+    "SJC: 136,500,000 VND",
+    "PNJ: 136,500,000 VND",
+    "DOJI: 136,500,000 VND"
    ]
   },
   {
@@ -3239,22 +3239,6 @@
      "rows": [
       [
        [
-        "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB)",
-        "https://hoanghapc.vn/ram-ddr5-kingmax-horizon-64gb-6000mhz"
-       ],
-       "19.990.000",
-       -28.6
-      ],
-      [
-       [
-        "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN",
-        "https://hoanghapc.vn/vga-gigabyte-rtx-5060-gaming-oc-8g"
-       ],
-       "12.490.000",
-       -26.5
-      ],
-      [
-       [
         "VGA GIGABYTE RADEON RX 6500 XT EAGLE 4G (GDDR6, 64-bit, HDMI +DP, 1x6-pin)",
         "https://hoanghapc.vn/vga-gigabyte-radeon-rx-6500-xt-eagle-4g"
        ],
@@ -3263,19 +3247,35 @@
       ],
       [
        [
-        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
-        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
+        "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen)",
+        "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-um3406ga-qd075w.html"
        ],
-       "37.999.000",
-       -21.5
+       "32.990.000",
+       -17.5
       ],
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+        "Mainboard ASUS TUF GAMING X870-PLUS WIFI",
+        "https://hacom.vn/mainboard-asus-tuf-gaming-x870-plus-wifi"
        ],
-       "11.999.000",
-       -20.0
+       "8.599.000",
+       -12.0
+      ],
+      [
+       [
+        "Mainboard ASUS PRIME Z890-P-CSM DDR5",
+        "https://hacom.vn/mainboard-asus-prime-z890-p-csm-mbas0873"
+       ],
+       "6.599.000",
+       -10.9
+      ],
+      [
+       [
+        "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home)",
+        "https://memoryzone.com.vn/laptop-lenovo-loq-15irh11e-83y9003wvn"
+       ],
+       "29.500.000",
+       -10.3
       ]
      ]
     },
@@ -3307,6 +3307,22 @@
       ],
       [
        [
+        "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G)",
+        "https://www.anphatpc.com.vn/vga-asus-prime-rtx-5070-ti-16gb-gddr7.html"
+       ],
+       "48.399.000",
+       27.4
+      ],
+      [
+       [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "14.999.000",
+       25.0
+      ],
+      [
+       [
         "Laptop ASUS TUF Gaming F16 FX608JHI-TU210W (Intel Core i5-14450HX | RTX 5050 8GB | 16 inch FHD + 144Hz | 16GB | 512GB | Win 11 | Xám)",
         "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-f16-fx608jhi-tu210w.html"
        ],
@@ -3315,43 +3331,27 @@
       ],
       [
        [
-        "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms)",
-        "https://hoanghapc.vn/man-hinh-asrock-cl27ffa"
+        "Ổ Cứng HDD SEAGATE IronWolf 8TB 3.5 inch, 7200RPM, SATA III, 256MB Cache (ST8000VN004)",
+        "https://hacom.vn/o-cung-hdd-seagate-ironwolf-8tb-3.5-inch-7200rpm-sata-iii-256mb-cache"
        ],
-       "3.000.000",
-       11.1
-      ],
-      [
-       [
-        "HDD WD Ultrastar DC HA340 8TB 3.5 inch SATA III 256MB Cache 7200RPM WUS721208BLE6L4",
-        "https://memoryzone.com.vn/hdd-wd-ultrastar-dc-ha340-8tb-3-5-inch-sata-iii-256mb-cache-7200rpm-wus721208ble6l4"
-       ],
-       "12.550.000",
-       4.7
-      ],
-      [
-       [
-        "Ổ Cứng HDD Seagate Ironwolf 8TB (3.5 inch, Sata3 6Gb/s, 256MB Cache, 7200rpm)",
-        "https://hoanghapc.vn/seagate-ironwolf-nas-8tb"
-       ],
-       "12.490.000",
-       4.1
+       "14.599.000",
+       21.8
       ]
      ]
     }
    ],
    "empty_text": null,
    "text": [
-    "RAM DDR5 KINGMAX HORIZON 64GB 6000MHz (2x32GB): 19.990.000 (-28.6%)",
-    "VGA GIGABYTE GEFORCE RTX 5060 GAMING OC 8G (GDDR7, 128-bit, HDMI+DP, 1x8-pin) - 3 FAN: 12.490.000 (-26.5%)",
     "VGA GIGABYTE RADEON RX 6500 XT EAGLE 4G (GDDR6, 64-bit, HDMI +DP, 1x6-pin): 3.990.000 (-23.3%)",
-    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 37.999.000 (-21.5%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen): 32.990.000 (-17.5%)",
+    "Mainboard ASUS TUF GAMING X870-PLUS WIFI: 8.599.000 (-12.0%)",
+    "Mainboard ASUS PRIME Z890-P-CSM DDR5: 6.599.000 (-10.9%)",
+    "Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, RTX 3050 6GB, RAM 16GB DDR5, SSD 512GB, 15.3 Inch IPS WUXGA 165hz 100% sRGB, Win 11 Home): 29.500.000 (-10.3%)",
     "Laptop ASUS Vivobook X1404VA-EB609W (Intel Core 3 Processor 100U | 14 inch FHD 60Hz | 8GB | 512GB | Win 11 | Bạc): 21.990.000 (+46.6%)",
+    "VGA Asus Prime RTX 5070 Ti 16GB GDDR7 (PRIME-RTX5070TI-16G): 48.399.000 (+27.4%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 14.999.000 (+25.0%)",
     "Laptop ASUS TUF Gaming F16 FX608JHI-TU210W (Intel Core i5-14450HX | RTX 5050 8GB | 16 inch FHD + 144Hz | 16GB | 512GB | Win 11 | Xám): 47.990.000 (+23.1%)",
-    "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms): 3.000.000 (+11.1%)",
-    "HDD WD Ultrastar DC HA340 8TB 3.5 inch SATA III 256MB Cache 7200RPM WUS721208BLE6L4: 12.550.000 (+4.7%)",
-    "Ổ Cứng HDD Seagate Ironwolf 8TB (3.5 inch, Sata3 6Gb/s, 256MB Cache, 7200rpm): 12.490.000 (+4.1%)"
+    "Ổ Cứng HDD SEAGATE IronWolf 8TB 3.5 inch, 7200RPM, SATA III, 256MB Cache (ST8000VN004): 14.599.000 (+21.8%)"
    ]
   },
   {
