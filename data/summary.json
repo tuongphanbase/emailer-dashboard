@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:47:22+00:00",
+ "generated_at": "2026-12-10T14:50:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "3 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,30 +33,21 @@
      "rows": [
       [
        [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/48297907361"
-       ],
-       4,
-       1,
-       "Deploy Pages lỗi lúc 19:04 09/12"
-      ],
-      [
-       [
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/48389967366"
        ],
-       2,
+       4,
        1,
        "Deploy Pages lỗi lúc 02:47 10/12"
       ],
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/48302245504"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
        ],
-       2,
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       0,
+       "không chạy lần nào"
       ],
       [
        [
@@ -70,9 +61,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/48409083619"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/48570216804"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
@@ -87,10 +78,19 @@
       ],
       [
        [
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/48466296170"
+       ],
+       2,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/48452762850"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -99,7 +99,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/48475969904"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -108,7 +108,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/48452706998"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -125,15 +125,15 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 19:04 09/12 (1/4 lỗi)",
-    "9gag-meme-emailer: Deploy Pages lỗi lúc 02:47 10/12 (1/2 lỗi)",
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 02:47 10/12 (1/4 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
     "gold-price-emailer: bình thường (0/2 lỗi)",
-    "tech-price-mailer: bình thường (0/2 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/2 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
-    "interest-rate-emailer: bình thường (0/2 lỗi)",
-    "currency-rate-emailer: bình thường (0/2 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
+    "interest-rate-emailer: bình thường (0/1 lỗi)",
+    "currency-rate-emailer: bình thường (0/1 lỗi)",
     "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
@@ -3555,11 +3555,11 @@
       ],
       [
        [
-        "Laptop ASUS ROG Strix G16 G614PP-TS112W (AMD Ryzen 9 8940HX | RTX 5070 | 16 inch WQXGA 300Hz | 16GB | 512GB | Win 11 | Xám)",
-        "https://www.anphatpc.com.vn/laptop-asus-rog-strix-g16-g614pp-ts112w.html"
+        "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms)",
+        "https://hoanghapc.vn/man-hinh-asrock-cl27ffa"
        ],
-       "62.990.000",
-       11.9
+       "3.000.000",
+       11.1
       ]
      ]
     }
@@ -3575,7 +3575,7 @@
     "RAM Laptop Kingston (KVR56S46BS8-16/KVR56S46BS8-16WP) 16GB (1x16GB) DDR5 5600MHz: 10.999.000 (+22.3%)",
     "Ổ Cứng HDD SEAGATE IronWolf 8TB 3.5 inch, 7200RPM, SATA III, 256MB Cache (ST8000VN004): 14.599.000 (+21.8%)",
     "RAM Laptop KINGSTON (KVR56S46BS6-8) 8GB (1x8GB) DDR5 5600MHz: 5.999.000 (+20.2%)",
-    "Laptop ASUS ROG Strix G16 G614PP-TS112W (AMD Ryzen 9 8940HX | RTX 5070 | 16 inch WQXGA 300Hz | 16GB | 512GB | Win 11 | Xám): 62.990.000 (+11.9%)"
+    "Màn hình ASRock CL27FFA (27 inch/ FHD/ IPS/ 120Hz/ 1ms): 3.000.000 (+11.1%)"
    ]
   },
   {
