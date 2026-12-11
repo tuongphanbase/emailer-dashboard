@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:47:00+00:00",
+ "generated_at": "2026-12-11T23:40:57+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -36,18 +36,18 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/48719084813"
        ],
-       2,
+       4,
        1,
        "Deploy Pages lỗi lúc 12:13 11/12"
       ],
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/48822508594"
        ],
+       2,
        0,
-       0,
-       "không chạy lần nào"
+       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
       ],
       [
        [
@@ -70,9 +70,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/48722924324"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/48896158286"
        ],
-       2,
+       3,
        0,
        "bình thường"
       ],
@@ -90,7 +90,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/48742202764"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -99,7 +99,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/48767443011"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -108,16 +108,16 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/48742168470"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/48686952901"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/48829856917"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "9gag-meme-emailer: Deploy Pages lỗi lúc 12:13 11/12 (1/2 lỗi)",
-    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 12:13 11/12 (1/4 lỗi)",
+    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/2 lỗi)",
     "tech-price-mailer: bình thường (0/2 lỗi)",
-    "house-price-emailer: bình thường (0/2 lỗi)",
+    "house-price-emailer: bình thường (0/3 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
-    "interest-rate-emailer: bình thường (0/2 lỗi)",
-    "currency-rate-emailer: bình thường (0/2 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/1 lỗi)"
+    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
+    "interest-rate-emailer: bình thường (0/1 lỗi)",
+    "currency-rate-emailer: bình thường (0/1 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
