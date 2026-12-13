@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:52:15+00:00",
+ "generated_at": "2026-12-13T21:51:37+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,7 +34,7 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/48991644742"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/49120452073"
        ],
        2,
        0,
@@ -54,14 +54,14 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49091189773"
        ],
-       4,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49073931997"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49165120210"
        ],
        2,
        0,
@@ -81,7 +81,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49077118387"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -90,7 +90,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49087337532"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -99,16 +99,16 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49077119545"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49047962654"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49119325727"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ],
@@ -127,13 +127,13 @@
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/2 lỗi)",
-    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "tech-price-mailer: bình thường (0/2 lỗi)",
     "house-price-emailer: bình thường (0/2 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
-    "interest-rate-emailer: bình thường (0/2 lỗi)",
-    "currency-rate-emailer: bình thường (0/2 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/1 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
+    "interest-rate-emailer: bình thường (0/1 lỗi)",
+    "currency-rate-emailer: bình thường (0/1 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
     "9gag-meme-emailer: bình thường (0/2 lỗi)"
    ]
   },
