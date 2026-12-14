@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:23:56+00:00",
+ "generated_at": "2026-12-14T14:53:53+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -88,9 +88,9 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49182747192"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49313117923"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ],
@@ -131,7 +131,7 @@
     "house-price-emailer: bình thường (0/2 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/2 lỗi)",
-    "interest-rate-emailer: bình thường (0/1 lỗi)",
+    "interest-rate-emailer: bình thường (0/2 lỗi)",
     "currency-rate-emailer: bình thường (0/2 lỗi)",
     "apps-gone-free-emailer: bình thường (0/1 lỗi)",
     "9gag-meme-emailer: bình thường (0/2 lỗi)"
