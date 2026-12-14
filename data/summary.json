@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:51:37+00:00",
+ "generated_at": "2026-12-14T14:23:56+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,25 +34,25 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/49120452073"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
        ],
-       2,
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       0,
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49102391810"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49199396223"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49091189773"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49189892609"
        ],
        2,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49165120210"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49301364496"
        ],
        2,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49069015379"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49209089098"
        ],
        2,
        0,
@@ -79,16 +79,16 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49077118387"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49260964984"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49087337532"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49182747192"
        ],
        1,
        0,
@@ -97,16 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49077119545"
-       ],
-       1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49119325727"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49260978113"
        ],
        2,
        0,
@@ -114,8 +105,17 @@
       ],
       [
        [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49217630475"
+       ],
+       1,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49080421773"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49201262664"
        ],
        2,
        0,
@@ -125,15 +125,15 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/2 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
+    "gold-price-emailer: bình thường (0/1 lỗi)",
     "tech-price-mailer: bình thường (0/2 lỗi)",
     "house-price-emailer: bình thường (0/2 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
     "interest-rate-emailer: bình thường (0/1 lỗi)",
-    "currency-rate-emailer: bình thường (0/1 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
+    "currency-rate-emailer: bình thường (0/2 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/1 lỗi)",
     "9gag-meme-emailer: bình thường (0/2 lỗi)"
    ]
   },
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-13",
+   "as_of": "2026-12-14",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -415,6 +415,10 @@
         [
          "2026-12-13",
          136000000
+        ],
+        [
+         "2026-12-14",
+         136000000
         ]
        ]
       },
@@ -683,6 +687,10 @@
         ],
         [
          "2026-12-13",
+         136000000
+        ],
+        [
+         "2026-12-14",
          136000000
         ]
        ]
@@ -953,6 +961,10 @@
         [
          "2026-12-13",
          136000000
+        ],
+        [
+         "2026-12-14",
+         136000000
         ]
        ]
       }
@@ -1005,7 +1017,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-13 13:32",
+   "as_of": "2026-12-14 17:04",
    "blocks": [
     {
      "type": "tiles",
@@ -1013,8 +1025,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26075.18,
-       "change_pct": -0.04,
+       "value": 26075.64,
+       "change_pct": 0.0,
        "period": "24h",
        "points": [
         [
@@ -1276,13 +1288,17 @@
         [
          "2026-12-13",
          26075.18
+        ],
+        [
+         "2026-12-14",
+         26075.64
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 28145.02,
-       "change_pct": -0.04,
+       "value": 28131.4,
+       "change_pct": -0.05,
        "period": "24h",
        "points": [
         [
@@ -1544,13 +1560,17 @@
         [
          "2026-12-13",
          28145.02
+        ],
+        [
+         "2026-12-14",
+         28131.4
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 161.63,
-       "change_pct": -0.04,
+       "value": 161.56,
+       "change_pct": -0.05,
        "period": "24h",
        "points": [
         [
@@ -1812,13 +1832,17 @@
         [
          "2026-12-13",
          161.63
+        ],
+        [
+         "2026-12-14",
+         161.56
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3894.38,
-       "change_pct": -0.09,
+       "value": 3898.9,
+       "change_pct": 0.12,
        "period": "24h",
        "points": [
         [
@@ -2080,13 +2104,17 @@
         [
          "2026-12-13",
          3894.38
+        ],
+        [
+         "2026-12-14",
+         3898.9
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.67,
-       "change_pct": -0.05,
+       "value": 19.68,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -2348,13 +2376,17 @@
         [
          "2026-12-13",
          19.67
+        ],
+        [
+         "2026-12-14",
+         19.68
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33697.96,
-       "change_pct": -0.03,
+       "value": 33690.76,
+       "change_pct": -0.02,
        "period": "24h",
        "points": [
         [
@@ -2616,13 +2648,17 @@
         [
          "2026-12-13",
          33697.96
+        ],
+        [
+         "2026-12-14",
+         33690.76
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20114.57,
-       "change_pct": -0.03,
+       "value": 20111.73,
+       "change_pct": -0.01,
        "period": "24h",
        "points": [
         [
@@ -2884,13 +2920,17 @@
         [
          "2026-12-13",
          20114.57
+        ],
+        [
+         "2026-12-14",
+         20111.73
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 17000.2,
-       "change_pct": -0.1,
+       "value": 17011.39,
+       "change_pct": 0.07,
        "period": "24h",
        "points": [
         [
@@ -3152,6 +3192,10 @@
         [
          "2026-12-13",
          17000.2
+        ],
+        [
+         "2026-12-14",
+         17011.39
         ]
        ]
       }
@@ -3159,14 +3203,14 @@
     }
    ],
    "text": [
-    "USD: 26,075.18 (-0.04%)",
-    "EUR: 28,145.02 (-0.04%)",
-    "JPY: 161.63 (-0.04%)",
-    "CNY: 3,894.38 (-0.09%)",
-    "KRW: 19.67 (-0.05%)",
-    "GBP: 33,697.96 (-0.03%)",
-    "SGD: 20,114.57 (-0.03%)",
-    "AUD: 17,000.2 (-0.1%)"
+    "USD: 26,075.64 (+0.0%)",
+    "EUR: 28,131.4 (-0.05%)",
+    "JPY: 161.56 (-0.05%)",
+    "CNY: 3,898.9 (+0.12%)",
+    "KRW: 19.68 (+0.02%)",
+    "GBP: 33,690.76 (-0.02%)",
+    "SGD: 20,111.73 (-0.01%)",
+    "AUD: 17,011.39 (+0.07%)"
    ]
   },
   {
@@ -3174,7 +3218,7 @@
    "title": "Chứng khoán",
    "icon": "📈",
    "ok": true,
-   "as_of": "2026-12-11 15:08",
+   "as_of": "2026-12-14 17:04",
    "blocks": [
     {
      "type": "tiles",
@@ -3265,90 +3309,78 @@
        ]
       },
       {
-       "label": "VCB",
-       "value": 48000.0,
-       "change_pct": -2.74,
+       "label": "VIC",
+       "value": 245000.0,
+       "change_pct": -1.01,
        "period": "24h",
        "points": [
         [
-         "2026-11-13",
-         53800.0
-        ],
-        [
          "2026-11-16",
-         53200.0
-        ],
-        [
-         "2026-11-17",
-         52100.0
+         248000.0
         ],
         [
          "2026-11-18",
-         50800.0
+         245000.0
         ],
         [
          "2026-11-19",
-         50800.0
+         240000.0
         ],
         [
          "2026-11-20",
-         50200.0
+         241900.0
         ],
         [
          "2026-11-23",
-         50300.0
+         245700.0
         ],
         [
          "2026-11-25",
-         50000.0
+         245400.0
         ],
         [
          "2026-11-26",
-         48950.0
+         230000.0
         ],
         [
          "2026-11-27",
-         49200.0
+         235000.0
         ],
         [
          "2026-11-30",
-         49700.0
+         230000.0
         ],
         [
          "2026-12-01",
-         50300.0
+         237000.0
         ],
         [
          "2026-12-02",
-         49500.0
+         237700.0
         ],
         [
          "2026-12-03",
-         49200.0
-        ],
-        [
-         "2026-12-04",
-         49800.0
+         236000.0
         ],
         [
          "2026-12-07",
-         49650.0
+         237500.0
         ],
         [
          "2026-12-08",
-         47700.0
+         238500.0
         ],
         [
          "2026-12-09",
-         49350.0
+         245000.0
         ],
         [
          "2026-12-10",
-         48650.0
+         247500.0
         ],
         [
-         "2026-12-11",
-         48000.0
+         "2026-12-14",
+         245000.0
         ]
        ]
       }
@@ -3378,14 +3410,14 @@
        -14.97
       ],
       [
-       "CMG",
-       22250.0,
-       14.4
+       "AVC",
+       35100.0,
+       -14.18
       ],
       [
-       "CRV",
-       24250.0,
-       -13.39
+       "PHS",
+       9700.0,
+       -14.16
       ],
       [
        "DCL",
@@ -3393,9 +3425,9 @@
        -13.33
       ],
       [
-       "TMS",
-       33850.0,
-       11.35
+       "DNW",
+       29000.0,
+       -12.12
       ]
      ]
     }
@@ -3408,9 +3440,8 @@
     "SCR: 4,040.0 (—)",
     "C4G: 4,900.0 (—)",
     "FCN: 11,300.0 (—)",
-    "VCB: 48,000.0 (-2.74%)"
-   ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: FIC"
+    "VIC: 245,000.0 (-1.01%)"
+   ]
   },
   {
    "id": "interest",
@@ -3543,14 +3574,6 @@
       ],
       [
        [
-        "VGA GIGABYTE RADEON RX 6500 XT EAGLE 4G (GDDR6, 64-bit, HDMI +DP, 1x6-pin)",
-        "https://hoanghapc.vn/vga-gigabyte-radeon-rx-6500-xt-eagle-4g"
-       ],
-       "3.990.000",
-       -23.3
-      ],
-      [
-       [
         "Mainboard GIGABYTE TRX50 AI TOP (AMD TRX50, Socket sTR5, E-ATX, 8 khe RAM DDR5)",
         "https://hoanghapc.vn/mainboard-gigabyte-trx50-ai-top"
        ],
@@ -3572,6 +3595,14 @@
        ],
        "2.600.000",
        -13.3
+      ],
+      [
+       [
+        "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11)",
+        "https://gearvn.com/products/laptop-acer-swift-go-ai-oled-sfg14-75-765m-14-fhd-oled-u7-258v-32lp-512gb-win"
+       ],
+       "36.490.000",
+       -6.4
       ]
      ]
     },
@@ -3639,10 +3670,10 @@
    "empty_text": null,
    "text": [
     "Bo mạch chủ ASUS TUF Gaming Z890-PLUS WIFI (DDR5): 8.990.000 (-28.0%)",
-    "VGA GIGABYTE RADEON RX 6500 XT EAGLE 4G (GDDR6, 64-bit, HDMI +DP, 1x6-pin): 3.990.000 (-23.3%)",
     "Mainboard GIGABYTE TRX50 AI TOP (AMD TRX50, Socket sTR5, E-ATX, 8 khe RAM DDR5): 26.990.000 (-15.7%)",
     "Nguồn Segotep GM1250W 1250W ATX 3.0 (80 Plus Gold | PCIE 5.0): 3.000.000 (-14.3%)",
     "Ổ cứng SSD Lexar NQ710 500GB M.2 PCIe Gen4 x4 (Đọc 4400MB/s - Ghi 1700MB/s): 2.600.000 (-13.3%)",
+    "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 36.490.000 (-6.4%)",
     "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 14.999.000 (+25.0%)",
     "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 68.969.000 (+15.0%)",
     "Laptop HP EliteBook 6 G1i 13 BQ9M7PT (Intel Core Ultra 7 265U | 16GB | 512GB | 13.3 inch WUXGA | Win 11 Pro | Bạc): 39.990.000 (+11.4%)",
@@ -3655,7 +3686,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-13 05:00",
+   "as_of": "2026-12-14 04:05",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3690,16 +3721,6 @@
         "https://24hstore.vn/iphone-17-pro-max/iphone-17-pro-max-256gb-p11584"
        ],
        31990000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
-       ],
-       36590000,
        "24hStore",
        4,
        0.0
@@ -3756,6 +3777,16 @@
       ],
       [
        [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36590000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
         "Apple iPhone Duo 256GB",
         "https://24hstore.vn/iphone-duo/iphone-duo-256gb-p12570"
        ],
@@ -3777,24 +3808,24 @@
       [
        [
         "Samsung Galaxy A08 64GB",
-        "https://www.nguyenkim.com/dien-thoai-samsung-galaxy-a08-4g-helio-g99-4gb-64gb-67-hd-green-sm-a085fzgdxxv-SMA085FZGDXXV"
+        "https://www.nguyenkim.com/dien-thoai-samsung-galaxy-a08-4g-helio-g99-4gb-64gb-67-hd-silver-sm-a085fzsdxxv-SMA085FZSDXXV"
        ],
        3899000,
        "Nguyễn Kim",
        3,
-       0.0
+       -2.28
       ]
      ]
     }
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
-    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPad Air M4 2026 11 128GB: 17,490,000 (24hStore)",
     "Apple iPad Air M4 2026 11 256GB: 20,490,000 (24hStore)",
     "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
     "Apple iPhone 17 256GB: 24,990,000 (MediaMart)",
+    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
     "Apple iPhone Duo 256GB: 62,990,000 (24hStore)",
     "Oppo A6C 64GB: 4,190,000 (Hoàng Hà Mobile)",
     "Samsung Galaxy A08 64GB: 3,899,000 (Nguyễn Kim)"
