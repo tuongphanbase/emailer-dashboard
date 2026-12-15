@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:04:01+00:00",
+ "generated_at": "2026-12-15T19:50:31+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "2 bot cần xem lại · 24 giờ qua",
+   "note": "3 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -42,17 +42,26 @@
       ],
       [
        [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/49321609511"
+        "9gag-meme-emailer",
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49605773252"
        ],
-       2,
+       4,
+       1,
+       "Deploy Pages lỗi lúc 00:42 16/12"
+      ],
+      [
+       [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+       ],
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       0,
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49358754172"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49560606651"
        ],
        1,
        0,
@@ -61,7 +70,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49376170049"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49576784982"
        ],
        2,
        0,
@@ -72,7 +81,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49534399558"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
@@ -90,7 +99,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49534268294"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -106,16 +115,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49415943529"
-       ],
-       1,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49423079820"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49595427957"
        ],
        2,
        0,
@@ -126,15 +126,15 @@
    ],
    "text": [
     "phone-tablet-price-emailer: Deploy Pages lỗi lúc 17:25 15/12 (1/2 lỗi)",
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 00:42 16/12 (1/4 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/0 lỗi)",
     "gold-price-emailer: bình thường (0/1 lỗi)",
     "tech-price-mailer: bình thường (0/2 lỗi)",
-    "house-price-emailer: bình thường (0/3 lỗi)",
+    "house-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/1 lỗi)",
-    "interest-rate-emailer: bình thường (0/2 lỗi)",
+    "interest-rate-emailer: bình thường (0/1 lỗi)",
     "currency-rate-emailer: bình thường (0/1 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/1 lỗi)",
-    "9gag-meme-emailer: bình thường (0/2 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
@@ -976,7 +976,7 @@
         ],
         [
          "2026-12-15",
-         135500000
+         135000000
         ]
        ]
       }
@@ -1012,8 +1012,8 @@
       ],
       [
        "DOJI",
-       135500000,
-       -0.37
+       135000000,
+       -0.74
       ]
      ]
     }
@@ -1021,7 +1021,7 @@
    "text": [
     "SJC: 135,500,000 VND",
     "PNJ: 135,500,000 VND",
-    "DOJI: 135,500,000 VND"
+    "DOJI: 135,000,000 VND"
    ]
   },
   {
@@ -3675,11 +3675,11 @@
      "rows": [
       [
        [
-        "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen)",
-        "https://www.anphatpc.com.vn/laptop-asus-zenbook-14-um3406ga-qd075w.html"
+        "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám)",
+        "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a16-fa608uhi-tu121w.html"
        ],
-       "39.990.000",
-       21.2
+       "48.990.000",
+       9.9
       ],
       [
        [
@@ -3723,7 +3723,7 @@
     "Mainboard GIGABYTE TRX50 AI TOP (AMD TRX50, Socket sTR5, E-ATX, 8 khe RAM DDR5): 26.990.000 (-15.7%)",
     "Nguồn Segotep GM1250W 1250W ATX 3.0 (80 Plus Gold | PCIE 5.0): 3.000.000 (-14.3%)",
     "Ổ cứng SSD Lexar NQ710 500GB M.2 PCIe Gen4 x4 (Đọc 4400MB/s - Ghi 1700MB/s): 2.600.000 (-13.3%)",
-    "Laptop ASUS Zenbook 14 UM3406GA-QD075W (AMD Ryzen AI 7 445 | AMD Radeon | 14 inch WUXGA OLED | 16GB | 512GB | Win 11 | Đen): 39.990.000 (+21.2%)",
+    "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám): 48.990.000 (+9.9%)",
     "VGA GIGABYTE AORUS GEFORCE RTX 5090 MASTER 32G (GDDR7, 512-bit, HDMI +DP, 1x16-pin): 219.900.000 (+4.7%)",
     "VGA MSI GEFORCE RTX 5090 32G SUPRIM SOC (GDDR7, 512-bit, HDMI +DP, 1x16-pin): 219.900.000 (+4.7%)",
     "VGA ASUS TUF GAMING GEFORCE RTX 5090 32GB GDDR7 OC EDITION (512-bit, HDMI+DP, 1x16-pin): 219.900.000 (+4.7%)",
