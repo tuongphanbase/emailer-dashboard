@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:59:20+00:00",
+ "generated_at": "2026-12-16T11:55:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "3 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,19 +33,10 @@
      "rows": [
       [
        [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49518407912"
-       ],
-       2,
-       1,
-       "Deploy Pages lỗi lúc 17:25 15/12"
-      ],
-      [
-       [
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49605773252"
        ],
-       2,
+       4,
        1,
        "Deploy Pages lỗi lúc 00:42 16/12"
       ],
@@ -61,18 +52,18 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49560606651"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49740435849"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49576784982"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49756246413"
        ],
-       2,
+       4,
        0,
        "bình thường"
       ],
@@ -87,10 +78,19 @@
       ],
       [
        [
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49732105745"
+       ],
+       2,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49709085643"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
@@ -108,16 +108,16 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49709087137"
        ],
-       2,
+       1,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49595427957"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49747514674"
        ],
-       1,
+       2,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 17:25 15/12 (1/2 lỗi)",
-    "9gag-meme-emailer: Deploy Pages lỗi lúc 00:42 16/12 (1/2 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 00:42 16/12 (1/4 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/1 lỗi)",
-    "tech-price-mailer: bình thường (0/2 lỗi)",
+    "gold-price-emailer: bình thường (0/2 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/2 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/1 lỗi)",
     "interest-rate-emailer: bình thường (0/2 lỗi)",
-    "currency-rate-emailer: bình thường (0/2 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/1 lỗi)"
+    "currency-rate-emailer: bình thường (0/1 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -423,6 +423,10 @@
         [
          "2026-12-15",
          135500000
+        ],
+        [
+         "2026-12-16",
+         135500000
         ]
        ]
       },
@@ -699,6 +703,10 @@
         ],
         [
          "2026-12-15",
+         135500000
+        ],
+        [
+         "2026-12-16",
          135500000
         ]
        ]
@@ -977,6 +985,10 @@
         [
          "2026-12-15",
          135000000
+        ],
+        [
+         "2026-12-16",
+         135500000
         ]
        ]
       }
@@ -1003,17 +1015,17 @@
       [
        "SJC",
        135500000,
-       -0.37
+       0.0
       ],
       [
        "PNJ",
        135500000,
-       -0.37
+       0.0
       ],
       [
        "DOJI",
-       135000000,
-       -0.74
+       135500000,
+       0.37
       ]
      ]
     }
@@ -1021,7 +1033,7 @@
    "text": [
     "SJC: 135,500,000 VND",
     "PNJ: 135,500,000 VND",
-    "DOJI: 135,000,000 VND"
+    "DOJI: 135,500,000 VND"
    ]
   },
   {
@@ -3667,14 +3679,6 @@
       ],
       [
        [
-        "Mainboard GIGABYTE TRX50 AI TOP (AMD TRX50, Socket sTR5, E-ATX, 8 khe RAM DDR5)",
-        "https://hoanghapc.vn/mainboard-gigabyte-trx50-ai-top"
-       ],
-       "26.990.000",
-       -15.7
-      ],
-      [
-       [
         "Nguồn Segotep GM1250W 1250W ATX 3.0 (80 Plus Gold | PCIE 5.0)",
         "https://hoanghapc.vn/nguon-segotep-gm1250w-1250w-atx-3-0"
        ],
@@ -3683,11 +3687,19 @@
       ],
       [
        [
-        "Ổ cứng SSD Lexar NQ710 500GB M.2 PCIe Gen4 x4 (Đọc 4400MB/s - Ghi 1700MB/s)",
-        "https://hoanghapc.vn/o-cung-ssd-lexar-nq710-500gb"
+        "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home)",
+        "https://memoryzone.com.vn/laptop-msi-modern-14s-g3mg-003vn"
        ],
-       "2.600.000",
-       -13.3
+       "25.500.000",
+       -5.5
+      ],
+      [
+       [
+        "ASUS ExpertBook P3 PM3606CHA-MB0082W",
+        "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
+       ],
+       "24.490.000",
+       -4.7
       ]
      ]
     },
@@ -3711,6 +3723,22 @@
      "rows": [
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "14.999.000",
+       25.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "68.969.000",
+       15.0
+      ],
+      [
+       [
         "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám)",
         "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a16-fa608uhi-tu121w.html"
        ],
@@ -3732,22 +3760,6 @@
        ],
        "219.900.000",
        4.7
-      ],
-      [
-       [
-        "VGA ASUS TUF GAMING GEFORCE RTX 5090 32GB GDDR7 OC EDITION (512-bit, HDMI+DP, 1x16-pin)",
-        "https://hoanghapc.vn/vga-asus-tuf-gaming-geforce-rtx-5090-32gb-gddr7-oc-edition"
-       ],
-       "219.900.000",
-       4.7
-      ],
-      [
-       [
-        "VGA ASUS ROG ASTRAL GEFORCE RTX 5090 32GB GDDR7 OC EDITION (512-bit, HDMI+DP, 1x16-pin)",
-        "https://hoanghapc.vn/vga-asus-astral-geforce-rtx-5090-32gb-gddr7-oc-edition"
-       ],
-       "219.900.000",
-       4.7
       ]
      ]
     }
@@ -3756,14 +3768,14 @@
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
     "Bo mạch chủ ASUS TUF Gaming Z890-PLUS WIFI (DDR5): 8.990.000 (-28.0%)",
-    "Mainboard GIGABYTE TRX50 AI TOP (AMD TRX50, Socket sTR5, E-ATX, 8 khe RAM DDR5): 26.990.000 (-15.7%)",
     "Nguồn Segotep GM1250W 1250W ATX 3.0 (80 Plus Gold | PCIE 5.0): 3.000.000 (-14.3%)",
-    "Ổ cứng SSD Lexar NQ710 500GB M.2 PCIe Gen4 x4 (Đọc 4400MB/s - Ghi 1700MB/s): 2.600.000 (-13.3%)",
+    "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
+    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 14.999.000 (+25.0%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 68.969.000 (+15.0%)",
     "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám): 48.990.000 (+9.9%)",
     "VGA GIGABYTE AORUS GEFORCE RTX 5090 MASTER 32G (GDDR7, 512-bit, HDMI +DP, 1x16-pin): 219.900.000 (+4.7%)",
-    "VGA MSI GEFORCE RTX 5090 32G SUPRIM SOC (GDDR7, 512-bit, HDMI +DP, 1x16-pin): 219.900.000 (+4.7%)",
-    "VGA ASUS TUF GAMING GEFORCE RTX 5090 32GB GDDR7 OC EDITION (512-bit, HDMI+DP, 1x16-pin): 219.900.000 (+4.7%)",
-    "VGA ASUS ROG ASTRAL GEFORCE RTX 5090 32GB GDDR7 OC EDITION (512-bit, HDMI+DP, 1x16-pin): 219.900.000 (+4.7%)"
+    "VGA MSI GEFORCE RTX 5090 32G SUPRIM SOC (GDDR7, 512-bit, HDMI +DP, 1x16-pin): 219.900.000 (+4.7%)"
    ]
   },
   {
@@ -3771,7 +3783,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-15 10:25",
+   "as_of": "2026-12-16 06:13",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
