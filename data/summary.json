@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:21:08+00:00",
+ "generated_at": "2026-12-17T19:47:03+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,16 +43,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49991439723"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50130130464"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50028568695"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50120162695"
        ],
        6,
        0,
@@ -61,25 +61,25 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50056655131"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50140611175"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49993829190"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50121419978"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50016215276"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50094534780"
        ],
        4,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50031348216"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50106417226"
        ],
        4,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50016252973"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50094529922"
        ],
        4,
        0,
@@ -106,9 +106,9 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49995540344"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50131229823"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -126,14 +126,14 @@
    ],
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/3 lỗi)",
+    "gold-price-emailer: bình thường (0/4 lỗi)",
     "tech-price-mailer: bình thường (0/6 lỗi)",
-    "house-price-emailer: bình thường (0/4 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "house-price-emailer: bình thường (0/5 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/6 lỗi)",
     "vn-stock-price-emailer: bình thường (0/4 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/4 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/3 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
     "9gag-meme-emailer: bình thường (0/6 lỗi)"
    ]
   },
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -431,6 +431,10 @@
         [
          "2026-12-17",
          135500000
+        ],
+        [
+         "2026-12-18",
+         135500000
         ]
        ]
       },
@@ -715,6 +719,10 @@
         ],
         [
          "2026-12-17",
+         135500000
+        ],
+        [
+         "2026-12-18",
          135500000
         ]
        ]
@@ -1001,6 +1009,10 @@
         [
          "2026-12-17",
          135500000
+        ],
+        [
+         "2026-12-18",
+         135500000
         ]
        ]
       }
@@ -1053,7 +1065,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-17 16:03",
+   "as_of": "2026-12-17 22:55",
    "blocks": [
     {
      "type": "tiles",
@@ -3483,6 +3495,11 @@
        -14.16
       ],
       [
+       "CRE",
+       3990.0,
+       14.0
+      ],
+      [
        "DCL",
        21450.0,
        -13.33
@@ -3491,11 +3508,6 @@
        "CMG",
        22300.0,
        -10.08
-      ],
-      [
-       "NVB",
-       18500.0,
-       9.47
       ]
      ]
     }
@@ -3579,7 +3591,7 @@
      "rows": [
       [
        "European Central Bank",
-       "2.65%"
+       null
       ],
       [
        "Bank of England",
@@ -3643,11 +3655,27 @@
       ],
       [
        [
-        "Bo mạch chủ ASUS TUF Gaming Z890-PLUS WIFI (DDR5)",
-        "https://gearvn.com/products/bo-mach-chu-asus-tuf-gaming-z890-plus-wifi-ddr5"
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
        ],
-       "8.990.000",
-       -28.0
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5090-32gb-gddr7-oc.html"
+       ],
+       "200.000.000",
+       -7.2
       ],
       [
        [
@@ -3656,22 +3684,6 @@
        ],
        "25.500.000",
        -5.5
-      ],
-      [
-       [
-        "ASUS ExpertBook P3 PM3606CHA-MB0082W",
-        "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
-       ],
-       "24.490.000",
-       -4.7
-      ],
-      [
-       [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
-       ],
-       "525.000.000",
-       -4.5
       ]
      ]
     },
@@ -3739,10 +3751,10 @@
    "empty_text": null,
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
-    "Bo mạch chủ ASUS TUF Gaming Z890-PLUS WIFI (DDR5): 8.990.000 (-28.0%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
+    "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING): 200.000.000 (-7.2%)",
     "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
-    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
     "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
@@ -3755,7 +3767,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-17 06:45",
+   "as_of": "2026-12-17 18:10",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -3791,7 +3803,7 @@
        ],
        31990000,
        "24hStore",
-       5,
+       4,
        0.0
       ],
       [
@@ -3801,7 +3813,7 @@
        ],
        36990000,
        "24hStore",
-       5,
+       4,
        1.09
       ],
       [
@@ -3811,7 +3823,7 @@
        ],
        39490000,
        "24hStore",
-       5,
+       4,
        0.0
       ],
       [
@@ -3823,26 +3835,6 @@
        "24hStore",
        3,
        0.0
-      ],
-      [
-       [
-        "Apple iPhone 15 128GB",
-        "https://24hstore.vn/iphone-15-moi/iphone-15-128gb-p8980"
-       ],
-       19490000,
-       "24hStore",
-       3,
-       0.0
-      ],
-      [
-       [
-        "Apple iPhone 17 256GB",
-        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
-       ],
-       26290000,
-       "24hStore",
-       3,
-       5.2
       ],
       [
        [
@@ -3883,6 +3875,26 @@
        "24hStore",
        3,
        -1.15
+      ],
+      [
+       [
+        "Samsung Galaxy Tab A11 Plus 128GB",
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-plus-5g-6gb-128gb-p12150"
+       ],
+       7290000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Samsung Galaxy Tab S10 Lite 128GB",
+        "https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s10-lite-wifi.html"
+       ],
+       8990000,
+       "CellphoneS",
+       3,
+       0.0
       ]
      ]
     }
@@ -3892,12 +3904,12 @@
     "Apple iPhone 18 Pro 256GB: 36,990,000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
-    "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
-    "Apple iPhone 17 256GB: 26,290,000 (24hStore)",
     "Apple iPhone 17 Pro 256GB: 29,490,000 (24hStore)",
     "Apple iPhone Duo 256GB: 62,990,000 (24hStore)",
     "Samsung Galaxy A08 64GB: 3,899,000 (Nguyễn Kim)",
-    "Samsung Galaxy Tab A11 64GB: 3,450,000 (24hStore)"
+    "Samsung Galaxy Tab A11 64GB: 3,450,000 (24hStore)",
+    "Samsung Galaxy Tab A11 Plus 128GB: 7,290,000 (24hStore)",
+    "Samsung Galaxy Tab S10 Lite 128GB: 8,990,000 (CellphoneS)"
    ]
   }
  ]
