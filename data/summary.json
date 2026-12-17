@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:16:24+00:00",
+ "generated_at": "2026-12-17T06:10:33+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,25 +43,25 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49868523188"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49941437335"
        ],
-       2,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49885445336"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/49954067973"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49936431875"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/49985203480"
        ],
        3,
        0,
@@ -72,14 +72,14 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49908493390"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49920612382"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/49960969796"
        ],
        3,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49931058745"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/49967754327"
        ],
        3,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49920611396"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/49960960753"
        ],
        3,
        0,
@@ -106,18 +106,18 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49874252265"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/49944002539"
        ],
-       2,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49898063596"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/49970780585"
        ],
-       4,
+       6,
        0,
        "bình thường"
       ]
@@ -126,15 +126,15 @@
    ],
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/2 lỗi)",
-    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "gold-price-emailer: bình thường (0/3 lỗi)",
+    "tech-price-mailer: bình thường (0/6 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/3 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/2 lỗi)",
-    "9gag-meme-emailer: bình thường (0/4 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/3 lỗi)",
+    "9gag-meme-emailer: bình thường (0/6 lỗi)"
    ]
   },
   {
@@ -1053,7 +1053,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-17 05:26",
+   "as_of": "2026-12-17 09:38",
    "blocks": [
     {
      "type": "tiles",
@@ -1061,8 +1061,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26036.55,
-       "change_pct": 0.12,
+       "value": 26034.18,
+       "change_pct": 0.11,
        "period": "24h",
        "points": [
         [
@@ -1339,14 +1339,14 @@
         ],
         [
          "2026-12-17",
-         26036.55
+         26034.18
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 28004.18,
-       "change_pct": 0.14,
+       "value": 27836.09,
+       "change_pct": -0.46,
        "period": "24h",
        "points": [
         [
@@ -1623,14 +1623,14 @@
         ],
         [
          "2026-12-17",
-         28004.18
+         27836.09
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 160.84,
-       "change_pct": 0.05,
+       "value": 160.6,
+       "change_pct": -0.11,
        "period": "24h",
        "points": [
         [
@@ -1907,14 +1907,14 @@
         ],
         [
          "2026-12-17",
-         160.84
+         160.6
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3881.82,
-       "change_pct": 0.04,
+       "value": 3878.82,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -2191,14 +2191,14 @@
         ],
         [
          "2026-12-17",
-         3881.82
+         3878.82
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.42,
-       "change_pct": -1.07,
+       "value": 19.23,
+       "change_pct": -2.05,
        "period": "24h",
        "points": [
         [
@@ -2475,14 +2475,14 @@
         ],
         [
          "2026-12-17",
-         19.42
+         19.23
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33429.09,
-       "change_pct": -0.04,
+       "value": 33232.8,
+       "change_pct": -0.62,
        "period": "24h",
        "points": [
         [
@@ -2759,14 +2759,14 @@
         ],
         [
          "2026-12-17",
-         33429.09
+         33232.8
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20026.22,
-       "change_pct": 0.03,
+       "value": 19974.02,
+       "change_pct": -0.23,
        "period": "24h",
        "points": [
         [
@@ -3043,14 +3043,14 @@
         ],
         [
          "2026-12-17",
-         20026.22
+         19974.02
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16761.11,
-       "change_pct": -0.27,
+       "value": 16643.62,
+       "change_pct": -0.97,
        "period": "24h",
        "points": [
         [
@@ -3327,7 +3327,7 @@
         ],
         [
          "2026-12-17",
-         16761.11
+         16643.62
         ]
        ]
       }
@@ -3335,14 +3335,14 @@
     }
    ],
    "text": [
-    "USD: 26,036.55 (+0.12%)",
-    "EUR: 28,004.18 (+0.14%)",
-    "JPY: 160.84 (+0.05%)",
-    "CNY: 3,881.82 (+0.04%)",
-    "KRW: 19.42 (-1.07%)",
-    "GBP: 33,429.09 (-0.04%)",
-    "SGD: 20,026.22 (+0.03%)",
-    "AUD: 16,761.11 (-0.27%)"
+    "USD: 26,034.18 (+0.11%)",
+    "EUR: 27,836.09 (-0.46%)",
+    "JPY: 160.6 (-0.11%)",
+    "CNY: 3,878.82 (-0.04%)",
+    "KRW: 19.23 (-2.05%)",
+    "GBP: 33,232.8 (-0.62%)",
+    "SGD: 19,974.02 (-0.23%)",
+    "AUD: 16,643.62 (-0.97%)"
    ]
   },
   {
@@ -3473,19 +3473,14 @@
      ],
      "rows": [
       [
-       "VVS",
-       62100.0,
-       14.36
-      ],
-      [
        "PHS",
        9700.0,
        -14.16
       ],
       [
-       "PNJ",
-       14550.0,
-       14.12
+       "NVB",
+       17700.0,
+       13.46
       ],
       [
        "DCL",
@@ -3493,9 +3488,14 @@
        -13.33
       ],
       [
-       "AAS",
-       12100.0,
-       13.08
+       "PNJ",
+       15350.0,
+       12.87
+      ],
+      [
+       "VVS",
+       64400.0,
+       10.84
       ]
      ]
     }
@@ -3510,7 +3510,7 @@
     "FCN: 11,300.0 (—)",
     "SZG: 32,500.0 (—)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: DSP, VFC"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: AAS, DSP, VFC"
   },
   {
    "id": "interest",
@@ -3695,14 +3695,6 @@
      "rows": [
       [
        [
-        "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám)",
-        "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a16-fa608uhi-tu121w.html"
-       ],
-       "48.990.000",
-       9.9
-      ],
-      [
-       [
         "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11)",
         "https://gearvn.com/products/laptop-acer-swift-go-ai-oled-sfg14-75-765m-14-fhd-oled-u7-258v-32lp-512gb-win"
        ],
@@ -3732,6 +3724,14 @@
        ],
        "16.490.000",
        6.5
+      ],
+      [
+       [
+        "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11)",
+        "https://gearvn.com/products/laptop-acer-swift-go-14-ai-sfg14-i71-70rp"
+       ],
+       "48.990.000",
+       6.1
       ]
      ]
     }
@@ -3743,11 +3743,11 @@
     "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
-    "Laptop ASUS TUF Gaming A16 FA608UHI-TU121W (AMD Ryzen 7 260 | 16GB | 512GB | RTX 5050 | 16 inch FHD + 144Hz | Win 11 | Xám): 48.990.000 (+9.9%)",
     "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
-    "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11): 16.490.000 (+6.5%)"
+    "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11): 16.490.000 (+6.5%)",
+    "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 48.990.000 (+6.1%)"
    ]
   },
   {
