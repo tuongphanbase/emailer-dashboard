@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:10:33+00:00",
+ "generated_at": "2026-12-17T06:36:16+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,9 +43,9 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49941437335"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/49991439723"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -72,7 +72,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/49908493390"
        ],
-       3,
+       2,
        0,
        "bình thường"
       ],
@@ -126,10 +126,10 @@
    ],
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/3 lỗi)",
+    "gold-price-emailer: bình thường (0/4 lỗi)",
     "tech-price-mailer: bình thường (0/6 lỗi)",
     "house-price-emailer: bình thường (0/3 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/3 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/2 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
