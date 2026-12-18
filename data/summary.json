@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:47:03+00:00",
+ "generated_at": "2026-12-18T00:43:44+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "blocks": [
     {
      "type": "table",
@@ -33,6 +33,15 @@
      "rows": [
       [
        [
+        "9gag-meme-emailer",
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50165040680"
+       ],
+       6,
+       1,
+       "Deploy Pages lỗi lúc 04:44 18/12"
+      ],
+      [
+       [
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/49996630894"
        ],
@@ -43,7 +52,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50130130464"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50174795405"
        ],
        4,
        0,
@@ -52,16 +61,16 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50120162695"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50171257115"
        ],
-       6,
+       8,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50140611175"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50191806739"
        ],
        5,
        0,
@@ -72,23 +81,23 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50121419978"
        ],
-       6,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50094534780"
-       ],
        4,
        0,
        "bình thường"
       ],
       [
        [
+        "vn-stock-price-emailer",
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50185707217"
+       ],
+       5,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50106417226"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50156884380"
        ],
        4,
        0,
@@ -97,27 +106,18 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50094529922"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50185706510"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50131229823"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50175006586"
        ],
        4,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50048031086"
-       ],
-       6,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 04:44 18/12 (1/6 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/4 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/8 lỗi)",
     "house-price-emailer: bình thường (0/5 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/6 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
-    "currency-rate-emailer: bình thường (0/4 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
-    "9gag-meme-emailer: bình thường (0/6 lỗi)"
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)"
    ]
   },
   {
@@ -1065,7 +1065,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-17 22:55",
+   "as_of": "2026-12-18 06:43",
    "blocks": [
     {
      "type": "tiles",
@@ -1352,6 +1352,10 @@
         [
          "2026-12-17",
          26034.18
+        ],
+        [
+         "2026-12-18",
+         26034.18
         ]
        ]
       },
@@ -1635,6 +1639,10 @@
         ],
         [
          "2026-12-17",
+         27836.09
+        ],
+        [
+         "2026-12-18",
          27836.09
         ]
        ]
@@ -1920,6 +1928,10 @@
         [
          "2026-12-17",
          160.6
+        ],
+        [
+         "2026-12-18",
+         160.6
         ]
        ]
       },
@@ -2203,6 +2215,10 @@
         ],
         [
          "2026-12-17",
+         3878.82
+        ],
+        [
+         "2026-12-18",
          3878.82
         ]
        ]
@@ -2488,6 +2504,10 @@
         [
          "2026-12-17",
          19.23
+        ],
+        [
+         "2026-12-18",
+         19.23
         ]
        ]
       },
@@ -2771,6 +2791,10 @@
         ],
         [
          "2026-12-17",
+         33232.8
+        ],
+        [
+         "2026-12-18",
          33232.8
         ]
        ]
@@ -3056,6 +3080,10 @@
         [
          "2026-12-17",
          19974.02
+        ],
+        [
+         "2026-12-18",
+         19974.02
         ]
        ]
       },
@@ -3340,6 +3368,10 @@
         [
          "2026-12-17",
          16643.62
+        ],
+        [
+         "2026-12-18",
+         16643.62
         ]
        ]
       }
@@ -3591,7 +3623,7 @@
      "rows": [
       [
        "European Central Bank",
-       null
+       "2.65%"
       ],
       [
        "Bank of England",
@@ -3655,35 +3687,35 @@
       ],
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
-       ],
-       "11.999.000",
-       -20.0
-      ],
-      [
-       [
-        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
-        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
-       ],
-       "59.999.000",
-       -13.0
-      ],
-      [
-       [
-        "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING)",
-        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5090-32gb-gddr7-oc.html"
-       ],
-       "200.000.000",
-       -7.2
-      ],
-      [
-       [
         "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home)",
         "https://memoryzone.com.vn/laptop-msi-modern-14s-g3mg-003vn"
        ],
        "25.500.000",
        -5.5
+      ],
+      [
+       [
+        "ASUS ExpertBook P3 PM3606CHA-MB0082W",
+        "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
+       ],
+       "24.490.000",
+       -4.7
+      ],
+      [
+       [
+        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
+        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
+       ],
+       "525.000.000",
+       -4.5
+      ],
+      [
+       [
+        "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa)",
+        "https://thinkpro.vn/man-hinh/lenovo-l27q-4a-67bfgac6vn-27inch-qhd-2560x1440-4ms-100hz-350cdm2-ips-loa"
+       ],
+       "4.469.000",
+       -2.2
       ]
      ]
     },
@@ -3751,10 +3783,10 @@
    "empty_text": null,
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
-    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
-    "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING): 200.000.000 (-7.2%)",
     "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
+    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
+    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
+    "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa): 4.469.000 (-2.2%)",
     "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
@@ -3874,7 +3906,7 @@
        3450000,
        "24hStore",
        3,
-       -1.15
+       0.0
       ],
       [
        [
