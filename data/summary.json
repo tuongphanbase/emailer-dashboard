@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:43:44+00:00",
+ "generated_at": "2026-12-18T05:54:09+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -52,16 +52,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50174795405"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50204882909"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50171257115"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50233937498"
        ],
        8,
        0,
@@ -72,7 +72,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50191806739"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -88,7 +88,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50185707217"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50215574210"
        ],
        5,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50156884380"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50196780996"
        ],
        4,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50185706510"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50215671563"
        ],
        5,
        0,
@@ -115,9 +115,9 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50175006586"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50205184781"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ]
@@ -127,14 +127,14 @@
    "text": [
     "9gag-meme-emailer: Deploy Pages lỗi lúc 04:44 18/12 (1/6 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
-    "gold-price-emailer: bình thường (0/4 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/8 lỗi)",
-    "house-price-emailer: bình thường (0/5 lỗi)",
+    "house-price-emailer: bình thường (0/4 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/4 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/5 lỗi)"
    ]
   },
   {
@@ -434,7 +434,7 @@
         ],
         [
          "2026-12-18",
-         135500000
+         136000000
         ]
        ]
       },
@@ -723,7 +723,7 @@
         ],
         [
          "2026-12-18",
-         135500000
+         136000000
         ]
        ]
       },
@@ -1038,13 +1038,13 @@
      "rows": [
       [
        "SJC",
-       135500000,
-       0.0
+       136000000,
+       0.37
       ],
       [
        "PNJ",
-       135500000,
-       0.0
+       136000000,
+       0.37
       ],
       [
        "DOJI",
@@ -1055,8 +1055,8 @@
     }
    ],
    "text": [
-    "SJC: 135,500,000 VND",
-    "PNJ: 135,500,000 VND",
+    "SJC: 136,000,000 VND",
+    "PNJ: 136,000,000 VND",
     "DOJI: 135,500,000 VND"
    ]
   },
@@ -1065,7 +1065,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-18 06:43",
+   "as_of": "2026-12-18 10:15",
    "blocks": [
     {
      "type": "tiles",
@@ -1073,8 +1073,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26034.18,
-       "change_pct": -0.01,
+       "value": 26071.97,
+       "change_pct": 0.15,
        "period": "24h",
        "points": [
         [
@@ -1355,14 +1355,14 @@
         ],
         [
          "2026-12-18",
-         26034.18
+         26071.97
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27836.09,
-       "change_pct": -0.6,
+       "value": 27933.15,
+       "change_pct": 0.35,
        "period": "24h",
        "points": [
         [
@@ -1643,14 +1643,14 @@
         ],
         [
          "2026-12-18",
-         27836.09
+         27933.15
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 160.6,
-       "change_pct": -0.15,
+       "value": 161.38,
+       "change_pct": 0.49,
        "period": "24h",
        "points": [
         [
@@ -1931,14 +1931,14 @@
         ],
         [
          "2026-12-18",
-         160.6
+         161.38
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3878.82,
-       "change_pct": -0.08,
+       "value": 3883.79,
+       "change_pct": 0.13,
        "period": "24h",
        "points": [
         [
@@ -2219,14 +2219,14 @@
         ],
         [
          "2026-12-18",
-         3878.82
+         3883.79
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.23,
-       "change_pct": -0.99,
+       "value": 19.41,
+       "change_pct": 0.97,
        "period": "24h",
        "points": [
         [
@@ -2507,14 +2507,14 @@
         ],
         [
          "2026-12-18",
-         19.23
+         19.41
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33232.8,
-       "change_pct": -0.59,
+       "value": 33318.98,
+       "change_pct": 0.26,
        "period": "24h",
        "points": [
         [
@@ -2795,14 +2795,14 @@
         ],
         [
          "2026-12-18",
-         33232.8
+         33318.98
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 19974.02,
-       "change_pct": -0.26,
+       "value": 20025.87,
+       "change_pct": 0.26,
        "period": "24h",
        "points": [
         [
@@ -3083,14 +3083,14 @@
         ],
         [
          "2026-12-18",
-         19974.02
+         20025.87
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16643.62,
-       "change_pct": -0.7,
+       "value": 16782.55,
+       "change_pct": 0.83,
        "period": "24h",
        "points": [
         [
@@ -3371,7 +3371,7 @@
         ],
         [
          "2026-12-18",
-         16643.62
+         16782.55
         ]
        ]
       }
@@ -3379,14 +3379,14 @@
     }
    ],
    "text": [
-    "USD: 26,034.18 (-0.01%)",
-    "EUR: 27,836.09 (-0.6%)",
-    "JPY: 160.6 (-0.15%)",
-    "CNY: 3,878.82 (-0.08%)",
-    "KRW: 19.23 (-0.99%)",
-    "GBP: 33,232.8 (-0.59%)",
-    "SGD: 19,974.02 (-0.26%)",
-    "AUD: 16,643.62 (-0.7%)"
+    "USD: 26,071.97 (+0.15%)",
+    "EUR: 27,933.15 (+0.35%)",
+    "JPY: 161.38 (+0.49%)",
+    "CNY: 3,883.79 (+0.13%)",
+    "KRW: 19.41 (+0.97%)",
+    "GBP: 33,318.98 (+0.26%)",
+    "SGD: 20,025.87 (+0.26%)",
+    "AUD: 16,782.55 (+0.83%)"
    ]
   },
   {
@@ -3517,19 +3517,9 @@
      ],
      "rows": [
       [
-       "RGG",
-       34600.0,
-       -14.99
-      ],
-      [
        "PHS",
        9700.0,
        -14.16
-      ],
-      [
-       "CRE",
-       3990.0,
-       14.0
       ],
       [
        "DCL",
@@ -3537,9 +3527,19 @@
        -13.33
       ],
       [
-       "CMG",
-       22300.0,
-       -10.08
+       "CRE",
+       3950.0,
+       12.86
+      ],
+      [
+       "SJG",
+       22200.0,
+       -11.9
+      ],
+      [
+       "THD",
+       61200.0,
+       9.87
       ]
      ]
     }
@@ -3554,7 +3554,7 @@
     "FCN: 11,300.0 (—)",
     "SZG: 32,500.0 (—)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: BAB, DSP, VFC"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: BAB, VFC"
   },
   {
    "id": "interest",
@@ -3711,11 +3711,11 @@
       ],
       [
        [
-        "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa)",
-        "https://thinkpro.vn/man-hinh/lenovo-l27q-4a-67bfgac6vn-27inch-qhd-2560x1440-4ms-100hz-350cdm2-ips-loa"
+        "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN",
+        "https://memoryzone.com.vn/ram-laptop-adata-premier-8gb-ddr4-3200mhz-1x8gb-ad4s32008g22-sgn"
        ],
-       "4.469.000",
-       -2.2
+       "1.650.000",
+       -2.4
       ]
      ]
     },
@@ -3786,7 +3786,7 @@
     "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
-    "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa): 4.469.000 (-2.2%)",
+    "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN: 1.650.000 (-2.4%)",
     "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
