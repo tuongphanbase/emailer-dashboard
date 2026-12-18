@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:47:31+00:00",
+ "generated_at": "2026-12-18T17:44:40+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -36,7 +36,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50165040680"
        ],
-       6,
+       8,
        1,
        "Deploy Pages lỗi lúc 04:44 18/12"
       ],
@@ -52,7 +52,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50249748430"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50317132900"
        ],
        5,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50233937498"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50301270769"
        ],
        10,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50265721691"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50351445625"
        ],
        5,
        0,
@@ -88,34 +88,34 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50215574210"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50332703831"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50239894203"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50302869272"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50215671563"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50332687352"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50250901949"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50317625506"
        ],
        5,
        0,
@@ -125,15 +125,15 @@
     }
    ],
    "text": [
-    "9gag-meme-emailer: Deploy Pages lỗi lúc 04:44 18/12 (1/6 lỗi)",
+    "9gag-meme-emailer: Deploy Pages lỗi lúc 04:44 18/12 (1/8 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/10 lỗi)",
     "house-price-emailer: bình thường (0/5 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
-    "interest-rate-emailer: bình thường (0/6 lỗi)",
-    "currency-rate-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)"
    ]
   },
@@ -723,7 +723,7 @@
         ],
         [
          "2026-12-18",
-         136000000
+         135500000
         ]
        ]
       },
@@ -1043,8 +1043,8 @@
       ],
       [
        "PNJ",
-       136000000,
-       0.37
+       135500000,
+       0.0
       ],
       [
        "DOJI",
@@ -1056,7 +1056,7 @@
    ],
    "text": [
     "SJC: 136,000,000 VND",
-    "PNJ: 136,000,000 VND",
+    "PNJ: 135,500,000 VND",
     "DOJI: 136,000,000 VND"
    ]
   },
@@ -1065,7 +1065,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-18 10:15",
+   "as_of": "2026-12-18 22:59",
    "blocks": [
     {
      "type": "tiles",
@@ -3522,24 +3522,24 @@
        -14.16
       ],
       [
+       "CRE",
+       3990.0,
+       14.0
+      ],
+      [
+       "PRT",
+       8200.0,
+       13.89
+      ],
+      [
        "DCL",
        21450.0,
        -13.33
       ],
       [
-       "CRE",
-       3950.0,
-       12.86
-      ],
-      [
        "SJG",
        22200.0,
        -11.9
-      ],
-      [
-       "THD",
-       61200.0,
-       9.87
       ]
      ]
     }
@@ -3554,7 +3554,7 @@
     "FCN: 11,300.0 (—)",
     "SZG: 32,500.0 (—)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: BAB, VFC"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: VFC"
   },
   {
    "id": "interest",
@@ -3586,9 +3586,24 @@
        5.4
       ],
       [
+       "MB Bank",
+       6.3,
+       6.2
+      ],
+      [
        "Techcombank",
        6.25,
        6.25
+      ],
+      [
+       "TPBank",
+       6.2,
+       5.5
+      ],
+      [
+       "VPBank",
+       6.2,
+       6.2
       ],
       [
        "Vietcombank",
@@ -3631,7 +3646,7 @@
       ],
       [
        "Bank of Japan",
-       "1.25%"
+       "1.50%"
       ],
       [
        "People's Bank of China",
@@ -3646,10 +3661,11 @@
    ],
    "text": [
     "Sacombank: 6.5%",
+    "MB Bank: 6.3%",
     "Techcombank: 6.25%",
-    "Vietcombank: 5.4%",
-    "BIDV: 5.4%",
-    "VietinBank: 5.4%"
+    "TPBank: 6.2%",
+    "VPBank: 6.2%",
+    "Vietcombank: 5.4%"
    ]
   },
   {
@@ -3687,35 +3703,35 @@
       ],
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5090-32gb-gddr7-oc.html"
+       ],
+       "200.000.000",
+       -7.2
+      ],
+      [
+       [
         "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home)",
         "https://memoryzone.com.vn/laptop-msi-modern-14s-g3mg-003vn"
        ],
        "25.500.000",
        -5.5
-      ],
-      [
-       [
-        "ASUS ExpertBook P3 PM3606CHA-MB0082W",
-        "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
-       ],
-       "24.490.000",
-       -4.7
-      ],
-      [
-       [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
-       ],
-       "525.000.000",
-       -4.5
-      ],
-      [
-       [
-        "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN",
-        "https://memoryzone.com.vn/ram-laptop-adata-premier-8gb-ddr4-3200mhz-1x8gb-ad4s32008g22-sgn"
-       ],
-       "1.650.000",
-       -2.4
       ]
      ]
     },
@@ -3783,10 +3799,10 @@
    "empty_text": null,
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
+    "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING): 200.000.000 (-7.2%)",
     "Laptop MSI Modern 14S G3MG-003VN (Core 5 320, Intel Graphics, RAM 16GB DDR5, SSD 1TB, 14 Inch IPS FHD+ 120Hz, Win 11 Home): 25.500.000 (-5.5%)",
-    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
-    "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN: 1.650.000 (-2.4%)",
     "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
