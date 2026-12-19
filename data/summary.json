@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:43:10+00:00",
+ "generated_at": "2026-12-19T12:25:39+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,7 +43,7 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/50239491744"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/50451806079"
        ],
        2,
        0,
@@ -52,7 +52,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50428246008"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50459067022"
        ],
        5,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50446502549"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50483830305"
        ],
        7,
        0,
@@ -70,7 +70,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50354381946"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50450484960"
        ],
        4,
        0,
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50435681735"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50470903906"
        ],
        5,
        0,
@@ -88,16 +88,16 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50425955537"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50461008205"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50435822736"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50470906553"
        ],
        5,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50428599604"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50460917949"
        ],
        5,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50434786473"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50480301598"
        ],
        8,
        0,
@@ -131,7 +131,7 @@
     "house-price-emailer: bình thường (0/7 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/8 lỗi)"
@@ -1024,7 +1024,7 @@
         ],
         [
          "2026-12-19",
-         136000000
+         135500000
         ]
        ]
       }
@@ -1060,8 +1060,8 @@
       ],
       [
        "DOJI",
-       136000000,
-       0.0
+       135500000,
+       -0.37
       ]
      ]
     }
@@ -1069,7 +1069,7 @@
    "text": [
     "SJC: 135,500,000 VND",
     "PNJ: 135,500,000 VND",
-    "DOJI: 136,000,000 VND"
+    "DOJI: 135,500,000 VND"
    ]
   },
   {
@@ -1077,7 +1077,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-19 10:09",
+   "as_of": "2026-12-19 16:29",
    "blocks": [
     {
      "type": "tiles",
@@ -1086,7 +1086,7 @@
       {
        "label": "USD",
        "value": 26026.4,
-       "change_pct": -0.03,
+       "change_pct": -0.17,
        "period": "24h",
        "points": [
         [
@@ -1378,7 +1378,7 @@
       {
        "label": "EUR",
        "value": 27827.74,
-       "change_pct": -0.03,
+       "change_pct": -0.38,
        "period": "24h",
        "points": [
         [
@@ -1670,7 +1670,7 @@
       {
        "label": "JPY",
        "value": 160.95,
-       "change_pct": 0.22,
+       "change_pct": -0.26,
        "period": "24h",
        "points": [
         [
@@ -1962,7 +1962,7 @@
       {
        "label": "CNY",
        "value": 3878.56,
-       "change_pct": -0.01,
+       "change_pct": -0.13,
        "period": "24h",
        "points": [
         [
@@ -2254,7 +2254,7 @@
       {
        "label": "KRW",
        "value": 19.37,
-       "change_pct": 0.71,
+       "change_pct": -0.25,
        "period": "24h",
        "points": [
         [
@@ -2546,7 +2546,7 @@
       {
        "label": "GBP",
        "value": 33257.21,
-       "change_pct": 0.07,
+       "change_pct": -0.19,
        "period": "24h",
        "points": [
         [
@@ -2838,7 +2838,7 @@
       {
        "label": "SGD",
        "value": 19986.94,
-       "change_pct": 0.06,
+       "change_pct": -0.19,
        "period": "24h",
        "points": [
         [
@@ -3130,7 +3130,7 @@
       {
        "label": "AUD",
        "value": 16815.92,
-       "change_pct": 1.04,
+       "change_pct": 0.2,
        "period": "24h",
        "points": [
         [
@@ -3423,14 +3423,14 @@
     }
    ],
    "text": [
-    "USD: 26,026.4 (-0.03%)",
-    "EUR: 27,827.74 (-0.03%)",
-    "JPY: 160.95 (+0.22%)",
-    "CNY: 3,878.56 (-0.01%)",
-    "KRW: 19.37 (+0.71%)",
-    "GBP: 33,257.21 (+0.07%)",
-    "SGD: 19,986.94 (+0.06%)",
-    "AUD: 16,815.92 (+1.04%)"
+    "USD: 26,026.4 (-0.17%)",
+    "EUR: 27,827.74 (-0.38%)",
+    "JPY: 160.95 (-0.26%)",
+    "CNY: 3,878.56 (-0.13%)",
+    "KRW: 19.37 (-0.25%)",
+    "GBP: 33,257.21 (-0.19%)",
+    "SGD: 19,986.94 (-0.19%)",
+    "AUD: 16,815.92 (+0.2%)"
    ]
   },
   {
@@ -3747,35 +3747,35 @@
       ],
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5090-32gb-gddr7-oc.html"
+       ],
+       "200.000.000",
+       -7.2
+      ],
+      [
+       [
         "ASUS ExpertBook P3 PM3606CHA-MB0082W",
         "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
        ],
        "24.490.000",
        -4.7
-      ],
-      [
-       [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
-       ],
-       "525.000.000",
-       -4.5
-      ],
-      [
-       [
-        "Laptop Acer Nitro ProPanel ANV15-52-50RB NH.QUASV.002 (Intel Core 5 processor 210H | RTX 4050 6GB | 15.6 inch FHD 180Hz | 16GB | 512GB | Win 11 | Đen)",
-        "https://www.anphatpc.com.vn/laptop-acer-nitro-propanel-anv15-52-50rb-nh.quasv.002.html"
-       ],
-       "32.490.000",
-       -3.0
-      ],
-      [
-       [
-        "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN",
-        "https://memoryzone.com.vn/ram-laptop-adata-premier-8gb-ddr4-3200mhz-1x8gb-ad4s32008g22-sgn"
-       ],
-       "1.650.000",
-       -2.4
       ]
      ]
     },
@@ -3799,43 +3799,43 @@
      "rows": [
       [
        [
-        "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11)",
-        "https://gearvn.com/products/laptop-acer-swift-go-ai-oled-sfg14-75-765m-14-fhd-oled-u7-258v-32lp-512gb-win"
+        "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11)",
+        "https://gearvn.com/products/laptop-acer-swift-go-14-ai-sfg14-i71-70rp"
        ],
-       "38.990.000",
-       6.9
-      ],
-      [
-       [
-        "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-aspire-lite-15-al15-53p-56qh"
-       ],
-       "17.490.000",
-       6.7
+       "47.990.000",
+       3.9
       ],
       [
        [
         "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11)",
         "https://gearvn.com/products/laptop-acer-aspire-lite-15-al15-53p-56ec-core-5-120u-8gb-512gb-15-6-fhd-ips"
        ],
-       "19.490.000",
-       6.6
+       "18.990.000",
+       3.8
+      ],
+      [
+       [
+        "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11)",
+        "https://gearvn.com/products/laptop-acer-aspire-lite-15-al15-53p-56qh"
+       ],
+       "16.990.000",
+       3.7
       ],
       [
        [
         "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11)",
         "https://gearvn.com/products/laptop-acer-aspire-lite-15-al15-411p-r1cm-ryzen-5-3500u-8gb-256gb"
        ],
-       "16.490.000",
-       6.5
+       "15.990.000",
+       3.2
       ],
       [
        [
-        "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-swift-go-14-ai-sfg14-i71-70rp"
+        "Laptop Acer Swift Go 14 AI SFG14-75-5264 (Ultra 5-226V/ 16GB/ 512GB/ 14.0\" FHD+ OLED/ Win 11)",
+        "https://gearvn.com/products/laptop-acer-swift-go-14-ai-sfg14-75-5264"
        ],
-       "48.990.000",
-       6.1
+       "25.990.000",
+       2.0
       ]
      ]
     }
@@ -3843,15 +3843,15 @@
    "empty_text": null,
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
+    "VGA Asus ROG Astral RTX 5090 32GB GDDR7 OC (ROG-ASTRAL-RTX5090-O32G-GAMING): 200.000.000 (-7.2%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 24.490.000 (-4.7%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
-    "Laptop Acer Nitro ProPanel ANV15-52-50RB NH.QUASV.002 (Intel Core 5 processor 210H | RTX 4050 6GB | 15.6 inch FHD 180Hz | 16GB | 512GB | Win 11 | Đen): 32.490.000 (-3.0%)",
-    "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN: 1.650.000 (-2.4%)",
-    "Laptop Acer Swift Go AI OLED SFG14-75-765M (Ultra 7-258V/ 32GB/ 512GB/ 14\" FHD+ OLED/ Win11): 38.990.000 (+6.9%)",
-    "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 17.490.000 (+6.7%)",
-    "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 19.490.000 (+6.6%)",
-    "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11): 16.490.000 (+6.5%)",
-    "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 48.990.000 (+6.1%)"
+    "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 47.990.000 (+3.9%)",
+    "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 18.990.000 (+3.8%)",
+    "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 16.990.000 (+3.7%)",
+    "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11): 15.990.000 (+3.2%)",
+    "Laptop Acer Swift Go 14 AI SFG14-75-5264 (Ultra 5-226V/ 16GB/ 512GB/ 14.0\" FHD+ OLED/ Win 11): 25.990.000 (+2.0%)"
    ]
   },
   {
@@ -3859,7 +3859,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-18 17:59",
+   "as_of": "2026-12-19 05:50",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
