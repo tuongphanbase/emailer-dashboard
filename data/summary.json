@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:24:06+00:00",
+ "generated_at": "2026-12-19T05:43:10+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -36,7 +36,7 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50375952977"
        ],
-       10,
+       8,
        1,
        "Send RAM/SSD/Laptop Price Email lỗi lúc 02:52 19/12"
       ],
@@ -125,7 +125,7 @@
     }
    ],
    "text": [
-    "tech-price-mailer: Send RAM/SSD/Laptop Price Email lỗi lúc 02:52 19/12 (1/10 lỗi)",
+    "tech-price-mailer: Send RAM/SSD/Laptop Price Email lỗi lúc 02:52 19/12 (1/8 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "house-price-emailer: bình thường (0/7 lỗi)",
