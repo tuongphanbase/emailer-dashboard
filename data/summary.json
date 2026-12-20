@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:14:30+00:00",
+ "generated_at": "2026-12-20T05:38:41+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -52,9 +52,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50542223237"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50585664171"
        ],
-       6,
+       8,
        0,
        "bình thường"
       ],
@@ -106,9 +106,9 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50559316127"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50586188213"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -127,13 +127,13 @@
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/6 lỗi)",
-    "tech-price-mailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/8 lỗi)",
     "house-price-emailer: bình thường (0/5 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/5 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/6 lỗi)",
     "9gag-meme-emailer: bình thường (0/8 lỗi)"
    ]
   },
@@ -3799,6 +3799,14 @@
       ],
       [
        [
+        "Nguồn máy tính Gigabyte P650SS ICE 650W 80 Plus Silver GP-P650SS-ICE",
+        "https://memoryzone.com.vn/nguon-may-tinh-gigabyte-p650ss-ice-650w-80-plus-silver-gp-p650ss-ice"
+       ],
+       "1.100.000",
+       -7.6
+      ],
+      [
+       [
         "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
         "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
        ],
@@ -3812,14 +3820,6 @@
        ],
        "1.650.000",
        -2.4
-      ],
-      [
-       [
-        "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa)",
-        "https://thinkpro.vn/man-hinh/lenovo-l27q-4a-67bfgac6vn-27inch-qhd-2560x1440-4ms-100hz-350cdm2-ips-loa"
-       ],
-       "4.469.000",
-       -2.2
       ]
      ]
     },
@@ -3888,9 +3888,9 @@
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
     "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15.9%)",
+    "Nguồn máy tính Gigabyte P650SS ICE 650W 80 Plus Silver GP-P650SS-ICE: 1.100.000 (-7.6%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
     "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN: 1.650.000 (-2.4%)",
-    "Lenovo L27q-4A 67BFGAC6VN (27Inch/ QHD (2560x1440)/ 4ms/ 100HZ/ 350cd/m2/ IPS/ Loa): 4.469.000 (-2.2%)",
     "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11): 20.990.000 (+5.5%)",
     "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 47.990.000 (+3.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 18.990.000 (+3.8%)",
