@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:54:47+00:00",
+ "generated_at": "2026-12-20T05:14:30+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,7 +43,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50555015437"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50574420823"
        ],
        6,
        0,
@@ -54,16 +54,16 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50542223237"
        ],
-       8,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50539968938"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50582188068"
        ],
-       8,
+       5,
        0,
        "bình thường"
       ],
@@ -79,7 +79,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50547536756"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50563721067"
        ],
        5,
        0,
@@ -88,7 +88,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50542810804"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50560464175"
        ],
        5,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50547522754"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50563727570"
        ],
        5,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50542503365"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50559316127"
        ],
        5,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50537165283"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50571893205"
        ],
        8,
        0,
@@ -127,8 +127,8 @@
    "text": [
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/6 lỗi)",
-    "tech-price-mailer: bình thường (0/8 lỗi)",
-    "house-price-emailer: bình thường (0/8 lỗi)",
+    "tech-price-mailer: bình thường (0/6 lỗi)",
+    "house-price-emailer: bình thường (0/5 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
@@ -1089,7 +1089,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-20 05:24",
+   "as_of": "2026-12-20 08:14",
    "blocks": [
     {
      "type": "tiles",
@@ -1097,8 +1097,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26026.4,
-       "change_pct": -0.17,
+       "value": 26020.27,
+       "change_pct": -0.2,
        "period": "24h",
        "points": [
         [
@@ -1387,14 +1387,14 @@
         ],
         [
          "2026-12-20",
-         26026.4
+         26020.27
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27827.74,
-       "change_pct": -0.38,
+       "value": 27811.17,
+       "change_pct": -0.44,
        "period": "24h",
        "points": [
         [
@@ -1683,14 +1683,14 @@
         ],
         [
          "2026-12-20",
-         27827.74
+         27811.17
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 160.95,
-       "change_pct": -0.26,
+       "value": 160.9,
+       "change_pct": -0.29,
        "period": "24h",
        "points": [
         [
@@ -1979,14 +1979,14 @@
         ],
         [
          "2026-12-20",
-         160.95
+         160.9
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3878.56,
-       "change_pct": -0.13,
+       "value": 3875.8,
+       "change_pct": -0.21,
        "period": "24h",
        "points": [
         [
@@ -2275,14 +2275,14 @@
         ],
         [
          "2026-12-20",
-         3878.56
+         3875.8
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.37,
-       "change_pct": -0.25,
+       "value": 19.38,
+       "change_pct": -0.19,
        "period": "24h",
        "points": [
         [
@@ -2571,14 +2571,14 @@
         ],
         [
          "2026-12-20",
-         19.37
+         19.38
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33257.21,
-       "change_pct": -0.19,
+       "value": 33245.69,
+       "change_pct": -0.22,
        "period": "24h",
        "points": [
         [
@@ -2867,14 +2867,14 @@
         ],
         [
          "2026-12-20",
-         33257.21
+         33245.69
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 19986.94,
-       "change_pct": -0.19,
+       "value": 19982.44,
+       "change_pct": -0.22,
        "period": "24h",
        "points": [
         [
@@ -3163,14 +3163,14 @@
         ],
         [
          "2026-12-20",
-         19986.94
+         19982.44
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16815.92,
-       "change_pct": 0.2,
+       "value": 16807.03,
+       "change_pct": 0.15,
        "period": "24h",
        "points": [
         [
@@ -3459,7 +3459,7 @@
         ],
         [
          "2026-12-20",
-         16815.92
+         16807.03
         ]
        ]
       }
@@ -3467,14 +3467,14 @@
     }
    ],
    "text": [
-    "USD: 26,026.4 (-0.17%)",
-    "EUR: 27,827.74 (-0.38%)",
-    "JPY: 160.95 (-0.26%)",
-    "CNY: 3,878.56 (-0.13%)",
-    "KRW: 19.37 (-0.25%)",
-    "GBP: 33,257.21 (-0.19%)",
-    "SGD: 19,986.94 (-0.19%)",
-    "AUD: 16,815.92 (+0.2%)"
+    "USD: 26,020.27 (-0.2%)",
+    "EUR: 27,811.17 (-0.44%)",
+    "JPY: 160.9 (-0.29%)",
+    "CNY: 3,875.8 (-0.21%)",
+    "KRW: 19.38 (-0.19%)",
+    "GBP: 33,245.69 (-0.22%)",
+    "SGD: 19,982.44 (-0.22%)",
+    "AUD: 16,807.03 (+0.15%)"
    ]
   },
   {
