@@ -20,6 +20,28 @@ its status, the last email it sent, and a button to run it now.
 The "last email" line reads a `latest.json` file from each bot's repo; bots
 that don't write one show "no latest.json yet".
 
+## When a bot gets nothing
+
+A bot that fetched nothing no longer sends an empty email. Instead it leaves
+a note on its GitHub Actions run, an annotation titled `bot-status`:
+
+```
+::error title=bot-status::Không lấy được giá vàng nào (0 dòng), không gửi email.
+::warning title=bot-status::2/7 nguồn lỗi: Vietcombank, ACB.
+```
+
+- `error`: the run got nothing, so no email went out. The dashboard shows
+  **Không có tin** (or **Lỗi** if the run itself failed) in red, with the
+  bot's message under its name.
+- `warning`: the email went out, but some sources failed. The dashboard
+  shows **Thiếu nguồn** in yellow, with the message.
+
+The page reads these notes from the run's check annotations (one or two
+extra GitHub API calls per new run; a finished run is looked up once and kept
+in the browser). The top line counts the bots that need a look. Bots that
+also write `docs/latest.json` (reddit, 9gag, phone prices) still show
+**Không gửi email** when its `status` isn't `ok` / `no new ...`.
+
 ## Pages
 
 - `index.html` — the bot dashboard, with the **Thị trường** (markets) charts below it

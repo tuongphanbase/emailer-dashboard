@@ -84,6 +84,10 @@
 .mail-line .ico{color:var(--text-tertiary);flex-shrink:0;display:inline-flex;}
 .mail-line .subj{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .mail-line.empty{display:none;}
+.note-line{font-size:12px;margin-top:3px;line-height:1.4;overflow-wrap:anywhere;}
+.note-line.failure{color:var(--danger);}
+.note-line.warning{color:var(--warning);}
+.note-line:empty{display:none;}
 
 .cat{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--text);white-space:nowrap;}
 .cat .dot{width:8px;height:8px;border-radius:2px;flex-shrink:0;background:var(--text-tertiary);}
@@ -363,9 +367,10 @@ function applyFilter(){
 
   const total = REPOS ? REPOS.length : 0;
   const healthy = document.querySelectorAll('.status-cell.success').length;
+  const problems = document.querySelectorAll('.status-cell.failure, .status-cell.warning').length;
   const countText = visible === total ? `${total} bot` : `${visible} / ${total} bot`;
   const listCount = document.getElementById('listCount');
-  if(listCount) listCount.textContent = `${countText} · ${healthy} chạy tốt ở lần gần nhất`;
+  if(listCount) listCount.textContent = `${countText} · ${healthy} chạy tốt ở lần gần nhất` + (problems ? ` · ${problems} cần xem` : '');
 
   const emptyState = document.getElementById('emptyState');
   const tableCard = document.querySelector('.table-card');
@@ -497,6 +502,7 @@ function rowSkeleton(repo){
     <div class="cell-bot">
       <div class="name"><a href="https://github.com/${OWNER}/${repo.name}" target="_blank" rel="noopener">${repo.name}</a></div>
       <div class="meta"><span class="skeleton" style="width:110px"></span></div>
+      <div class="note-line" id="note-line-${repo.name}"></div>
       <div class="mail-line empty" id="mail-line-${repo.name}" tabindex="0" role="button" aria-expanded="false"><span class="ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span><span class="subj"></span></div>
     </div>
     <div class="cat col-cat ${cat}"><span class="dot"></span>${CATEGORY_LABELS[repo.category] || repo.category || '—'}</div>
@@ -552,18 +558,87 @@ async function fetchBotWarning(repo){
   }
 }
 
+/* A bot leaves a "bot-status" annotation on its run when it got nothing
+   (level failure: no email was sent) or when some sources failed (warning).
+   A finished run's annotations never change, so each run is looked up once
+   and kept in localStorage. */
+const NOTE_TITLE = 'bot-status';
+
+function ghHeaders(){
+  const headers = { 'Accept': 'application/vnd.github+json' };
+  const token = localStorage.getItem('gh_pat');
+  if(token) headers['Authorization'] = `Bearer ${token}`;
+  return headers;
+}
+
+async function ghJson(url){
+  let res = await fetch(url, { headers: ghHeaders() });
+  if(res.status === 401 && localStorage.getItem('gh_pat')) res = await fetch(url, { headers: { 'Accept': 'application/vnd.github+json' }});
+  if(!res.ok) throw new Error(`${res.status}`);
+  return res.json();
+}
+
+function pickNote(annotations){
+  const mine = annotations.filter(a => a.title === NOTE_TITLE);
+  const worst = mine.find(a => a.annotation_level === 'failure') || mine.find(a => a.annotation_level === 'warning');
+  if(!worst) return null;
+  const level = worst.annotation_level === 'failure' ? 'failure' : 'warning';
+  return { level, message: mine.filter(a => a.annotation_level === worst.annotation_level).map(a => a.message).join(' ') };
+}
+
+async function fetchRunNote(repo, run){
+  if(!run || run.status !== 'completed' || !run.check_suite_id) return null;
+  const key = `bot_note_${run.id}`;
+  const cached = localStorage.getItem(key);
+  if(cached !== null) return JSON.parse(cached);
+  try{
+    const suite = await ghJson(`https://api.github.com/repos/${OWNER}/${repo.name}/check-suites/${run.check_suite_id}/check-runs`);
+    let annotations = [];
+    for(const cr of suite.check_runs || []){
+      if(cr.output && cr.output.annotations_count){
+        annotations = annotations.concat(await ghJson(`https://api.github.com/repos/${OWNER}/${repo.name}/check-runs/${cr.id}/annotations`));
+      }
+    }
+    const note = pickNote(annotations);
+    try{ localStorage.setItem(key, JSON.stringify(note)); }catch(e){ /* storage full: just look again next time */ }
+    return note;
+  }catch(e){
+    return null;
+  }
+}
+
+// Keep the newest few hundred cached run notes; older runs are never shown again.
+(function pruneRunNotes(){
+  try{
+    const keys = Object.keys(localStorage).filter(k => k.startsWith('bot_note_'));
+    keys.sort((a, b) => Number(b.slice(9)) - Number(a.slice(9)));
+    keys.slice(300).forEach(k => localStorage.removeItem(k));
+  }catch(e){ /* no storage: nothing to prune */ }
+})();
+
+function statusWithNote(info, note, warning){
+  if(note && note.level === 'failure') return {cls:'failure', label: info.cls === 'failure' ? 'Lỗi' : 'Không có tin'};
+  if(info.cls !== 'success') return info;
+  if(note) return {cls:'warning', label:'Thiếu nguồn'};
+  if(warning) return {cls:'warning', label:'Không gửi email'};
+  return info;
+}
+
 async function loadRepo(repo){
   const row = document.getElementById(`row-${repo.name}`);
   try{
     const [runs, warning] = await Promise.all([fetchRuns(repo), fetchBotWarning(repo)]);
     const latest = runs[0];
-    let info = conclusionInfo(latest);
-    if(warning && info.cls === 'success') info = {cls:'warning', label:'Không gửi email'};
+    const note = await fetchRunNote(repo, latest);
+    const info = statusWithNote(conclusionInfo(latest), note, warning);
+    const noteEl = document.getElementById(`note-line-${repo.name}`);
+    noteEl.className = `note-line ${note ? note.level : (warning && info.cls === 'warning' ? 'warning' : '')}`;
+    noteEl.textContent = note ? note.message : (warning && info.cls === 'warning' ? `Bot báo: ${warning}` : '');
     row.querySelector('.meta').textContent = latest ? `#${latest.run_number} · ${EVENT_LABELS[latest.event] || latest.event}` : 'chưa có lần chạy nào';
     const statusCell = row.querySelector('.status-cell');
     statusCell.className = `tag status-cell ${info.cls}`;
     statusCell.textContent = info.label;
-    statusCell.title = warning ? `Bot báo: ${warning}` : '';
+    statusCell.title = note ? note.message : (warning ? `Bot báo: ${warning}` : '');
     row.querySelector('.cell-time').textContent = latest ? timeAgo(latest.run_started_at || latest.created_at) : '—';
     row.querySelector('.history').innerHTML = historyBars(runs);
     row.dataset.statusSort = ({failure:0, warning:1, pending:1, unknown:2, success:3})[info.cls] ?? 2;
