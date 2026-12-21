@@ -32,16 +32,13 @@ Environment:
 
 import json
 import os
-import smtplib
-import ssl
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
-from email.mime.multipart import MIMEMultipart
-from email.mime.text import MIMEText
 from html import escape
 from zoneinfo import ZoneInfo
 
+import botkit
 import summary_sources  # noqa: F401  (registers the sources)
 from summary_core import OWNER, SOURCES
 
@@ -200,28 +197,15 @@ def build_email(summary):
 
 
 def cmd_send():
-    sender = os.environ.get("GMAIL_ADDRESS")
-    app_password = os.environ.get("GMAIL_APP_PASSWORD")
-    recipient = os.environ.get("SUMMARY_RECIPIENT")
-    missing = [n for n, v in [("GMAIL_ADDRESS", sender), ("GMAIL_APP_PASSWORD", app_password),
-                              ("SUMMARY_RECIPIENT", recipient)] if not v]
-    if missing:
-        print(f"Missing required environment variables: {', '.join(missing)}", file=sys.stderr)
-        sys.exit(1)
+    sender, app_password, recipient = botkit.require_env(
+        "GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "SUMMARY_RECIPIENT")
 
     with open(SUMMARY_FILE, encoding="utf-8") as f:
         summary = json.load(f)
     subject, html, text = build_email(summary)
 
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = sender
-    msg["To"] = recipient
-    msg.attach(MIMEText(text, "plain", "utf-8"))
-    msg.attach(MIMEText(html, "html", "utf-8"))
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as server:
-        server.login(sender, app_password)
-        server.send_message(msg)
+    msg = botkit.build_email(subject, sender, recipient, text, html, charset="utf-8")
+    botkit.send_email(msg, sender, app_password)
     print(f"Sent to {recipient}!")
 
 

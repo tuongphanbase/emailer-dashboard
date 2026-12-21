@@ -112,3 +112,26 @@ new source needs no change to either.
 To preview the email locally without sending it:
 `python daily_summary.py collect && python daily_summary.py preview`
 (writes `email_preview.html`).
+
+## botkit: code shared by the emailer bots
+
+`botkit.py` holds what every bot used to have its own copy of: sending the
+email through Gmail, checking the required environment variables, reading the
+email that the `generate` step saved, fetching a page with retries (and the
+certifi / `ALLOW_INSECURE_SSL_FALLBACK` TLS handling), and saving state files.
+
+This repo has the original. Each bot repo has an identical `botkit.py` next to
+its main script, so each bot still runs on its own. To change something:
+
+1. Edit `botkit.py` here and run `python -m unittest discover tests`.
+2. With the bot repos cloned next to this one, run
+   `python tools/sync_botkit.py ..` (or `--check` to only see which bots are
+   behind). It copies `botkit.py` and `tests/test_botkit.py` into every bot
+   and updates the checksum on the first line.
+3. Commit and push each repo.
+
+A bot's copy edited by hand fails that bot's `test_botkit.py` (the checksum no
+longer matches), as a reminder to make the change here instead.
+
+Sending retries the connection and login up to 3 times, but never the send
+itself, so a dropped connection can't deliver the same email twice.
