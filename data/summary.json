@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:47:28+00:00",
+ "generated_at": "2026-12-21T21:08:16+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -36,7 +36,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50774546696"
        ],
-       14,
+       12,
        1,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -45,7 +45,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50774554396"
        ],
-       19,
+       17,
        2,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -54,7 +54,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50774541809"
        ],
-       10,
+       8,
        1,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -63,7 +63,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50774550211"
        ],
-       11,
+       9,
        1,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -79,25 +79,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50759412126"
-       ],
-       10,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50726579192"
-       ],
-       22,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50739270108"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50864690991"
        ],
        9,
        0,
@@ -105,19 +87,37 @@
       ],
       [
        [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50724391234"
+        "tech-price-mailer",
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50785122818"
        ],
-       10,
+       20,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "currency-rate-emailer",
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50822129092"
+       ],
+       7,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50891139924"
+       ],
+       9,
        0,
        "bình thường"
       ],
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50717961339"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50814264383"
        ],
-       17,
+       13,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "house-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/14 lỗi)",
-    "phone-tablet-price-emailer: Check sources lỗi lúc 16:53 21/12 (2/19 lỗi)",
-    "vn-stock-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/10 lỗi)",
-    "interest-rate-emailer: Check sources lỗi lúc 16:53 21/12 (1/11 lỗi)",
+    "house-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/12 lỗi)",
+    "phone-tablet-price-emailer: Check sources lỗi lúc 16:53 21/12 (2/17 lỗi)",
+    "vn-stock-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/8 lỗi)",
+    "interest-rate-emailer: Check sources lỗi lúc 16:53 21/12 (1/9 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/11 lỗi)",
-    "gold-price-emailer: bình thường (0/10 lỗi)",
-    "tech-price-mailer: bình thường (0/22 lỗi)",
-    "currency-rate-emailer: bình thường (0/9 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/10 lỗi)",
-    "9gag-meme-emailer: bình thường (0/17 lỗi)"
+    "gold-price-emailer: bình thường (0/9 lỗi)",
+    "tech-price-mailer: bình thường (0/20 lỗi)",
+    "currency-rate-emailer: bình thường (0/7 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/9 lỗi)",
+    "9gag-meme-emailer: bình thường (0/13 lỗi)"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -447,6 +447,10 @@
         [
          "2026-12-21",
          135500000
+        ],
+        [
+         "2026-12-22",
+         135500000
         ]
        ]
       },
@@ -747,6 +751,10 @@
         ],
         [
          "2026-12-21",
+         135500000
+        ],
+        [
+         "2026-12-22",
          135500000
         ]
        ]
@@ -1049,6 +1057,10 @@
         [
          "2026-12-21",
          135500000
+        ],
+        [
+         "2026-12-22",
+         135500000
         ]
        ]
       }
@@ -1101,7 +1113,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-21 12:58",
+   "as_of": "2026-12-21 21:27",
    "blocks": [
     {
      "type": "tiles",
@@ -3654,9 +3666,9 @@
        -14.16
       ],
       [
-       "PRT",
-       8200.0,
-       13.89
+       "DSP",
+       15100.0,
+       -13.71
       ],
       [
        "DCL",
@@ -3669,9 +3681,9 @@
        -11.9
       ],
       [
-       "VIT",
-       22500.0,
-       -10.0
+       "PRT",
+       7300.0,
+       -10.98
       ]
      ]
     }
@@ -3768,6 +3780,10 @@
       }
      ],
      "rows": [
+      [
+       "US Federal Reserve",
+       "4.25%"
+      ],
       [
        "European Central Bank",
        null
@@ -3887,11 +3903,11 @@
      "rows": [
       [
        [
-        "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB",
-        "https://gearvn.com/products/card-man-hinh-gigabyte-geforce-rtx-5060-windforce-max-oc-8gb"
+        "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2",
+        "https://hoanghapc.vn/ram-ddr4-hiksemi-armor-16gb-3200mhz-black"
        ],
-       "16.990.000",
-       6.3
+       "2.800.000",
+       19.1
       ],
       [
        [
@@ -3935,7 +3951,7 @@
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25.5%)",
     "Laptop ASUS Vivobook S14 S3407AA-SF032W (Core Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14 WUXGA OLED | Win 11 | Xám): 27.990.000 (-17.7%)",
     "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15.9%)",
-    "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB: 16.990.000 (+6.3%)",
+    "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19.1%)",
     "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold: 1.679.000 (+6.3%)",
     "Nguồn Máy Tính ASUS TUF Gaming 850W Gold EVO ATX 3.1 Black: 2.590.000 (+6.2%)",
     "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11): 20.990.000 (+5.5%)",
