@@ -102,23 +102,34 @@ def _pct_text(pct, note=None):
 def csv_history(opt):
     """Any CSV of time,key,value rows -> tiles with sparklines.
     Options: repo, path, ref, key_col, value_col, time_col, time_format, limit, unit, keys,
-    movers, max_move_pct (a bigger 24h change is a price adjustment, not a real move)."""
+    movers, max_move_pct (a bigger 24h change is a price adjustment, not a real move),
+    stale_days (keys with no row this many days before the newest row are left out; default 3),
+    max_base_age_hours (the 24h change needs a value at most this old; default 96)."""
     text = fetch_file(opt["repo"], opt["path"], ref=opt.get("ref", "main"))
     if not text:
         return empty(f"chưa có {opt['path']}")
     series = parse_history_csv(text, opt["key_col"], opt["value_col"], opt.get("time_col", "timestamp"),
                                opt.get("time_format", "%Y-%m-%d %H:%M"))
-    keys = opt.get("keys") or list(series)
+    # A key the bot stopped tracking (a stock that left its top-N watchlist) keeps its
+    # last old rows in the file. Leave such keys out of the tiles, the movers and the
+    # note, or the section shows month-old prices as today's.
+    newest = max((p[-1][0] for p in series.values() if p), default=None)
+    stale_after = timedelta(days=float(opt.get("stale_days", 3)))
+    current = [k for k, p in series.items() if p and p[-1][0] >= newest - stale_after]
+    keys = opt.get("keys") or current
     keys = [k for k in keys if k in series][: int(opt.get("limit", 8))]
     digits = int(opt.get("decimals", 2))
-    changes = {k: pct_change(p) for k, p in series.items()}
+    # The 24h change compares with the last value 1 to 4 days back (4 covers a weekend);
+    # an older one would show a week's change labelled "24h".
+    max_age = float(opt.get("max_base_age_hours", 96))
+    changes = {k: pct_change(series[k], max_age_hours=max_age) for k in current}
     # A change no trading day allows means the history holds a price adjustment
     # (bonus shares, split: 28000 -> 28000/1.3), so it is not shown as a move.
     max_move = opt.get("max_move_pct")
     adjusted = [k for k, c in changes.items() if c is not None and max_move is not None and abs(c) > float(max_move)]
     for k in adjusted:
         changes[k] = None
-    items = [{"label": k, "value": round(series[k][-1][1], digits), "change_pct": changes[k],
+    items = [{"label": k, "value": round(series[k][-1][1], digits), "change_pct": changes.get(k),
               "period": "24h", "points": [[d, round(v, digits)] for d, v in daily_last(series[k])]} for k in keys]
     for i in items:
         if i["label"] in adjusted:

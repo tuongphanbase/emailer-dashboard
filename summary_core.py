@@ -83,12 +83,16 @@ def daily_last(points, days=HISTORY_DAYS):
     return [[d, v] for d, v in list(by_day.items())[-days:]]
 
 
-def pct_change(points, hours=24):
-    """% change from the value ~`hours` before the latest point to the latest."""
+def pct_change(points, hours=24, max_age_hours=None):
+    """% change from the value ~`hours` before the latest point to the latest.
+    With max_age_hours, a value older than that is no base: a series with a gap
+    of a week has no 24h change, rather than the week's change shown as one."""
     if len(points) < 2:
         return None
     latest_ts, latest = points[-1]
-    earlier = [v for ts, v in points if ts <= latest_ts - timedelta(hours=hours)]
+    oldest = latest_ts - timedelta(hours=max_age_hours) if max_age_hours is not None else None
+    earlier = [v for ts, v in points
+               if ts <= latest_ts - timedelta(hours=hours) and (oldest is None or ts >= oldest)]
     base = earlier[-1] if earlier else None
     if not base:
         return None

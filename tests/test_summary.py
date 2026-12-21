@@ -186,6 +186,44 @@ class Sources(unittest.TestCase):
         self.assertNotIn("-19.", html + text)
         self.assertIn("điều chỉnh giá", html)
 
+    def test_tickers_the_bot_stopped_tracking_are_left_out(self):
+        # vn-stock-price-emailer tracks the top 250 stocks; one that drops out keeps
+        # its old rows at the top of price_history.csv. They were shown as today's
+        # tiles (one point, month-old price) and set the section's as_of.
+        stocks = ("timestamp,ticker,close\n"
+                  f"{d(40)} 09:56,KOS,7220\n{d(30)} 15:05,PLC,21400\n"
+                  f"{d(1)} 15:00,VIC,100\n{d(1)} 15:00,FPT,90\n"
+                  f"{d(0)} 15:00,VIC,105\n{d(0)} 15:00,FPT,99\n")
+        summary_sources.fetch_file = lambda repo, path, **k: stocks
+        s = self.run_source("stocks")
+        self.assertEqual([i["label"] for i in s["blocks"][0]["items"]], ["VIC", "FPT"])
+        self.assertEqual(s["as_of"], f"{d(0)} 15:00")
+        self.assertEqual([m[0] for m in s["blocks"][1]["rows"]], ["FPT", "VIC"])
+        # A ticker named in config.json is still shown, just with no change.
+        s = self.run_source("stocks", keys=["KOS", "VIC"])
+        self.assertEqual([(i["label"], i["change_pct"]) for i in s["blocks"][0]["items"]],
+                         [("KOS", None), ("VIC", 5.0)])
+
+    def test_a_change_across_a_long_gap_is_not_a_24h_move(self):
+        # PHS had rows 11 days apart; its -14% over those days was listed as the
+        # biggest "24 giờ" move.
+        stocks = ("timestamp,ticker,close\n"
+                  f"{d(11)} 15:00,PHS,11300\n{d(3)} 15:00,VIC,100\n"
+                  f"{d(0)} 15:00,PHS,9700\n{d(0)} 15:00,VIC,102\n")
+        summary_sources.fetch_file = lambda repo, path, **k: stocks
+        s = self.run_source("stocks")
+        items = {i["label"]: i["change_pct"] for i in s["blocks"][0]["items"]}
+        self.assertEqual(items, {"PHS": None, "VIC": 2.0})  # 3 days back (a weekend) still counts
+        self.assertEqual([m[0] for m in s["blocks"][1]["rows"]], ["VIC"])
+        self.assertNotIn("note", s)  # nor is it taken for a price adjustment
+
+    def test_pct_change_max_age(self):
+        from datetime import datetime
+        t = datetime(2026, 12, 18, 15, 0)
+        pts = [(t - timedelta(days=11), 113.0), (t, 97.0)]
+        self.assertEqual(summary_core.pct_change(pts), -14.16)
+        self.assertIsNone(summary_core.pct_change(pts, max_age_hours=96))
+
     def test_text_shows_a_dash_when_there_is_no_change_yet(self):
         summary_sources.fetch_file = lambda repo, path, **k: "timestamp,currency,rate\n" f"{d(0)} 09:00,USD,25641.03\n"
         s = self.run_source("currency")
