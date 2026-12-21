@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:22:49+00:00",
+ "generated_at": "2026-12-21T00:27:25+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,7 +43,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50644082292"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50691820444"
        ],
        5,
        0,
@@ -52,7 +52,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50626494509"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50669341119"
        ],
        6,
        0,
@@ -61,9 +61,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50654745491"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50682013370"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -79,34 +79,34 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50657643724"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50698122374"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50655056000"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50700037187"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50657667164"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50698237973"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50649058243"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50696484183"
        ],
        5,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50650472313"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50678607330"
        ],
        8,
        0,
@@ -128,11 +128,11 @@
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/2 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/6 lỗi)",
-    "house-price-emailer: bình thường (0/6 lỗi)",
+    "house-price-emailer: bình thường (0/5 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "currency-rate-emailer: bình thường (0/6 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/8 lỗi)"
    ]
@@ -142,7 +142,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-20",
+   "as_of": "2026-12-21",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -443,6 +443,10 @@
         [
          "2026-12-20",
          135500000
+        ],
+        [
+         "2026-12-21",
+         135500000
         ]
        ]
       },
@@ -739,6 +743,10 @@
         ],
         [
          "2026-12-20",
+         135500000
+        ],
+        [
+         "2026-12-21",
          135500000
         ]
        ]
@@ -1037,6 +1045,10 @@
         [
          "2026-12-20",
          135500000
+        ],
+        [
+         "2026-12-21",
+         135500000
         ]
        ]
       }
@@ -1089,7 +1101,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-21 00:36",
+   "as_of": "2026-12-21 07:03",
    "blocks": [
     {
      "type": "tiles",
@@ -3823,35 +3835,35 @@
       ],
       [
        [
-        "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home)",
-        "https://memoryzone.com.vn/laptop-msi-cyborg-15-max-c13we-422vn"
+        "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen)",
+        "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn390w.html"
        ],
-       "34.900.000",
-       -15.9
+       "25.590.000",
+       -31.7
       ],
       [
        [
-        "Nguồn máy tính Gigabyte P650SS ICE 650W 80 Plus Silver GP-P650SS-ICE",
-        "https://memoryzone.com.vn/nguon-may-tinh-gigabyte-p650ss-ice-650w-80-plus-silver-gp-p650ss-ice"
+        "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc)",
+        "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb935w.html"
        ],
-       "1.100.000",
-       -7.6
+       "18.990.000",
+       -25.5
       ],
       [
        [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
        ],
-       "525.000.000",
-       -4.5
+       "11.999.000",
+       -20.0
       ],
       [
        [
-        "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN",
-        "https://memoryzone.com.vn/ram-laptop-adata-premier-8gb-ddr4-3200mhz-1x8gb-ad4s32008g22-sgn"
+        "Laptop ASUS Vivobook S14 S3407AA-SF032W (Core Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14 WUXGA OLED | Win 11 | Xám)",
+        "https://www.anphatpc.com.vn/laptop-asus-vivobook-s14-s3407aa-sf032w.html"
        ],
-       "1.650.000",
-       -2.4
+       "27.990.000",
+       -17.7
       ]
      ]
     },
@@ -3873,6 +3885,14 @@
       }
      ],
      "rows": [
+      [
+       [
+        "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold",
+        "https://www.anphatpc.com.vn/nguon-may-tinh-antec-g850-850w-80-plus-gold.html"
+       ],
+       "1.679.000",
+       6.3
+      ],
       [
        [
         "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11)",
@@ -3904,14 +3924,6 @@
        ],
        "16.990.000",
        3.7
-      ],
-      [
-       [
-        "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-aspire-lite-15-al15-411p-r1cm-ryzen-5-3500u-8gb-256gb"
-       ],
-       "15.990.000",
-       3.2
       ]
      ]
     }
@@ -3919,15 +3931,15 @@
    "empty_text": null,
    "text": [
     "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
-    "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15.9%)",
-    "Nguồn máy tính Gigabyte P650SS ICE 650W 80 Plus Silver GP-P650SS-ICE: 1.100.000 (-7.6%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 525.000.000 (-4.5%)",
-    "RAM Laptop ADATA Premier 8GB DDR4 3200MHz 1.2v AD4S32008G22-SGN: 1.650.000 (-2.4%)",
+    "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen): 25.590.000 (-31.7%)",
+    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25.5%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
+    "Laptop ASUS Vivobook S14 S3407AA-SF032W (Core Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14 WUXGA OLED | Win 11 | Xám): 27.990.000 (-17.7%)",
+    "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold: 1.679.000 (+6.3%)",
     "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11): 20.990.000 (+5.5%)",
     "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 47.990.000 (+3.9%)",
     "Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5-120U/ 16GB/ 512GB/ 15.6\" FHD IPS/ Win 11): 18.990.000 (+3.8%)",
-    "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 16.990.000 (+3.7%)",
-    "Laptop Acer Aspire Lite 15 AL15-411P-R1CM (Ryzen 5-3500U/ 8GB/ 256GB/ 15.6\" FHD IPS/ Win 11): 15.990.000 (+3.2%)"
+    "Laptop Acer Aspire Lite 15 AL15-53P-56QH (Core 5-120U/ 8GB/ 512GB/ 15.6\" FHD/ Win 11): 16.990.000 (+3.7%)"
    ]
   },
   {
