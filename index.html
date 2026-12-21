@@ -285,11 +285,19 @@ async function loadConfig(){
     renderAll();
     updateLastRefreshed();
 
-    setInterval(() => {
+    // Refresh every 5 minutes, but only while the tab is visible: without a token GitHub
+    // allows 60 API calls an hour, and 10 bots every 5 minutes would use them up.
+    let lastRefresh = Date.now();
+    const refreshNow = () => {
+      lastRefresh = Date.now();
       REPOS.forEach(loadRepo);
       REPOS.forEach(loadLatestEmail);
       updateLastRefreshed();
-    }, 5 * 60 * 1000);
+    };
+    setInterval(() => { if(!document.hidden) refreshNow(); }, 5 * 60 * 1000);
+    document.addEventListener('visibilitychange', () => {
+      if(!document.hidden && Date.now() - lastRefresh > 5 * 60 * 1000) refreshNow();
+    });
   }catch(e){
     board.innerHTML = `<div class="load-error">Không đọc được config.json (${escapeHtml(e.message)}). File này phải nằm cùng thư mục với index.html.</div>`;
   }
@@ -454,9 +462,7 @@ function timeAgo(iso){
 }
 
 function escapeHtml(str){
-  const div = document.createElement('div');
-  div.textContent = str;
-  return div.innerHTML;
+  return String(str ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
 const EVENT_LABELS = { schedule: 'theo lịch', workflow_dispatch: 'chạy tay', push: 'sau khi push', workflow_run: 'sau workflow khác' };
@@ -517,9 +523,15 @@ async function fetchRuns(repo){
   const url = repo.workflow
     ? `https://api.github.com/repos/${OWNER}/${repo.name}/actions/workflows/${repo.workflow}/runs?per_page=10`
     : `https://api.github.com/repos/${OWNER}/${repo.name}/actions/runs?per_page=10`;
-  const res = await fetch(url, { headers: { 'Accept': 'application/vnd.github+json' }});
+  const headers = { 'Accept': 'application/vnd.github+json' };
+  const token = localStorage.getItem('gh_pat');
+  if(token) headers['Authorization'] = `Bearer ${token}`;
+  let res = await fetch(url, { headers });
+  // A bad or expired token makes every read fail; fall back to anonymous reads.
+  if(res.status === 401 && token) res = await fetch(url, { headers: { 'Accept': 'application/vnd.github+json' }});
   const remaining = res.headers.get('x-ratelimit-remaining');
   if(remaining) rateInfo.textContent = `GitHub API còn ${remaining} lượt gọi trong giờ này.`;
+  if(res.status === 403 && remaining === '0') throw new Error('hết lượt gọi GitHub API, dán token để có thêm');
   if(!res.ok) throw new Error(`${res.status}`);
   const data = await res.json();
   return data.workflow_runs || [];
@@ -558,7 +570,9 @@ async function loadRepo(repo){
     row.dataset.timeSort = latest ? new Date(latest.run_started_at || latest.created_at).getTime() : 0;
     const btn = row.querySelector('.run-btn');
     btn.disabled = false;
-    btn.addEventListener('click', () => triggerRun(repo, btn));
+    // onclick, not addEventListener: loadRepo runs again every 5 minutes, and stacked
+    // listeners would start the workflow once per refresh on a single click.
+    btn.onclick = () => triggerRun(repo, btn);
   }catch(e){
     row.querySelector('.meta').textContent = `không tải được (${e.message})`;
     const statusCell = row.querySelector('.status-cell');
