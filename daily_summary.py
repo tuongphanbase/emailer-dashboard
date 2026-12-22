@@ -18,7 +18,7 @@ and email a single morning digest.
 
 Sources live in summary_sources.py and return generic blocks (charts, tiles,
 tables; see summary_core.py), so the email and the dashboard draw a new
-source without any change. Each section degrades gracefully if its data
+source without any change. The email's charts are inline PNGs (botchart.py). Each section degrades gracefully if its data
 isn't there yet.
 
 Environment:
@@ -30,6 +30,7 @@ Environment:
   TIMEZONE            optional, default Asia/Ho_Chi_Minh
 """
 
+import base64
 import json
 import os
 import sys
@@ -38,6 +39,7 @@ from datetime import datetime, timezone
 from html import escape
 from zoneinfo import ZoneInfo
 
+import botchart
 import botkit
 import summary_sources  # noqa: F401  (registers the sources)
 from summary_core import OWNER, SOURCES
@@ -45,7 +47,7 @@ from summary_core import OWNER, SOURCES
 TZ = ZoneInfo(os.environ.get("TIMEZONE") or "Asia/Ho_Chi_Minh")
 SUMMARY_FILE = os.path.join("data", "summary.json")
 CONFIG_FILE = "config.json"
-DEFAULT_SOURCES = ["gold", "currency", "stocks", "interest", "tech", "phones"]
+DEFAULT_SOURCES = ["gold", "currency", "stocks", "interest", "fuel", "tech", "phones", "air"]
 
 
 def load_source_config(path=CONFIG_FILE):
@@ -100,13 +102,13 @@ def fmt_num(v, decimals=0):
     return s.replace(",", "_").replace(".", ",").replace("_", ".")  # Vietnamese style 1.234.567,89
 
 
-def fmt_change(pct, note=None):
+def fmt_change(pct, note=None, good="up"):
+    """A change with its colour: green is good news, a fall for things to buy."""
     if pct is None:
         return f'<span style="color:#6E7581;">{escape(note or "—")}</span>'
-    if pct > 0:
-        return f'<span style="color:#1A7F4B;">&#9650; {pct:+.2f}%</span>'
-    if pct < 0:
-        return f'<span style="color:#C6362B;">&#9660; {pct:+.2f}%</span>'
+    if pct:
+        colour = "#1A7F4B" if (pct > 0) == (good == "up") else "#C6362B"
+        return f'<span style="color:{colour};">{"&#9650;" if pct > 0 else "&#9660;"} {botchart.signed(pct)}%</span>'
     return '<span style="color:#6E7581;">0,00%</span>'
 
 
@@ -115,7 +117,7 @@ def fmt_change(pct, note=None):
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif"
 TH = 'style="text-align:left; padding:7px 10px; font-size:12px; color:#596170; font-weight:600; background:#F7F8FA; border-bottom:1px solid #E2E4E8;"'
 THR = TH.replace('text-align:left;', 'text-align:right;')
-TD = 'style="padding:7px 10px; font-size:13px; color:#1D2129; border-bottom:1px solid #E2E4E8;"'
+TD = 'style="padding:7px 10px; overflow-wrap:anywhere; font-size:13px; color:#1D2129; border-bottom:1px solid #E2E4E8;"'
 TDR = 'style="padding:7px 10px; font-size:13px; color:#1D2129; border-bottom:1px solid #E2E4E8; text-align:right; white-space:nowrap;"'
 
 
@@ -138,48 +140,99 @@ def unavailable(s):
     return f'<p style="color:#6E7581; font-size:13px; margin:4px 0;">Chưa có dữ liệu ({escape(s.get("reason", "?"))}).</p>'
 
 
-def fmt_cell(value, kind):
+def fmt_cell(value, kind, good="up"):
     """One table cell as email HTML, by column kind."""
     if kind == "change":
-        return fmt_change(value)
+        return fmt_change(value, good=good)
     if kind == "link":
         text, url = (value + ["", ""])[:2] if isinstance(value, list) else (value, "")
         return f'<a href="{escape(url)}" style="color:#1D2129;">{escape(str(text))}</a>' if url else escape(str(text))
     if kind == "num" and isinstance(value, (int, float)):
-        return fmt_num(value, 2 if abs(value) < 100 and value != int(value) else 0)
+        return fmt_num(value, 2 if abs(value) < 1000 and value != int(value) else 0)
     return escape(str(value)) if value not in (None, "") else "—"
 
 
+CHART_PANELS = 4  # rows per section, so the email stays readable
+SAME_LINE_PCT = 0.5  # series this close to one already drawn are named instead
+
+
+def _same_line(a, b):
+    """True when two panels would draw the same line at the same price, such as
+    SJC, PNJ and DOJI gold bars."""
+    first, second = dict(a["points"]), dict(b["points"])
+    days = first.keys() & second.keys()
+    if len(days) < 0.8 * max(len(first), len(second)):
+        return False
+    gap = sum(abs(first[d] - second[d]) for d in days)
+    return max(gap / len(days), abs(a["last"] - b["last"])) <= abs(a["last"]) * SAME_LINE_PCT / 100
+
+
+def section_chart(section):
+    """The section's history (chart series, and tiles that carry points) as one
+    inline image. Returns botchart.email_chart()'s {"png", "html", "text"}, or
+    None when the section has no history to draw."""
+    panels = []
+    for block in section.get("blocks", []):
+        if block["type"] == "chart":
+            named = [(s["name"], s["points"]) for s in block["series"]]
+        elif block["type"] == "tiles":
+            named = [(i["label"], i.get("points") or []) for i in block["items"]]
+        else:
+            continue
+        for name, points in named:
+            days = botchart.daily_last(points)
+            unit = {"VND": "đ", "AQI": ""}.get(block.get("unit"), block.get("unit") or "")
+            whole = all(float(v).is_integer() for _, v in days) or (days and abs(days[-1][1]) >= 1000)
+            panels.append(botchart.panel(name, days, unit=unit, decimals=0 if whole else 2,
+                                         step=block.get("step", False), good=block.get("good", "up"),
+                                         change=block.get("change", True)))
+    drawn, same = [], {}
+    for panel in botchart.enough(panels):
+        twin = next((p for p in drawn if _same_line(p, panel)), None)
+        if twin:
+            same.setdefault(twin["title"], []).append(panel["title"])
+        else:
+            drawn.append(panel)
+    note = " ".join(f"{', '.join(names)} gần như trùng với {title}." for title, names in same.items())
+    return botchart.email_chart(f"chart-{section['id']}", drawn[:CHART_PANELS], note=note) if drawn else None
+
+
 def block_html(block):
-    """Email HTML for one generic block. Charts become a table of the latest
-    values (email clients cannot draw them); the dashboard draws the chart."""
+    """Email HTML for one generic block. Chart series are drawn by section_chart()."""
     kind = block["type"]
     if kind == "table":
         cols = block["columns"]
         right = tuple(i for i, c in enumerate(cols) if c["kind"] in ("num", "change"))
         cap = f'<div style="font-size:13px; font-weight:600; color:#596170; margin-top:8px;">{escape(block["caption"])}</div>' if block.get("caption") else ""
         return cap + email_table([c["label"] for c in cols],
-                                 [[fmt_cell(v, c["kind"]) for v, c in zip(r, cols)] for r in block["rows"]], right)
+                                 [[fmt_cell(v, c["kind"], block.get("good", "up")) for v, c in zip(r, cols)] for r in block["rows"]], right)
     if kind == "tiles":
         return email_table(["", block.get("unit") or "Giá trị", "Thay đổi"],
-                           [[escape(i["label"]), fmt_cell(i["value"], "num"), fmt_change(i.get("change_pct"), i.get("note"))]
+                           [[escape(i["label"]), fmt_cell(i["value"], "num"), fmt_change(i.get("change_pct"), i.get("note"), block.get("good", "up"))]
                             for i in block["items"]], (1, 2))
-    return ""  # charts: shown on the dashboard only
+    return ""  # charts: see section_chart()
 
 
 def build_email(summary):
-    parts, text = [], []
+    """(subject, html, text, images); images go to botkit.build_email(inline_images=...)."""
+    parts, text, images = [], [], []
     for s in summary.get("sections", []):
         title = escape(s["title"])  # section icons are not drawn: headings stay plain text
         if not s.get("ok"):
             parts.append(email_section(title, unavailable(s)))
             continue
+        chart = section_chart(s)
         inner = "".join(block_html(b) for b in s.get("blocks", []))
+        if chart:
+            inner = chart["html"] + inner
+            if chart["png"]:
+                images.append((f"chart-{s['id']}", chart["png"], f"{s['id']}.png"))
         if not inner:
             inner = f'<p style="color:#6E7581; font-size:13px; margin:4px 0;">{escape(s.get("empty_text") or "Không có gì mới.")}</p>'
         note = " · ".join(x for x in (s.get("note"), f"Cập nhật {s['as_of']}" if s.get("as_of") else None) if x)
         parts.append(email_section(title, inner, note or None))
-        text += [s["title"].upper()] + [f"  {line}" for line in s.get("text", [])] + [""]
+        text += [s["title"].upper()] + [f"  {line}" for line in s.get("text", [])]
+        text += [f"  {line}" for line in (chart["text"] if chart else [])] + [""]
 
     now = datetime.now(TZ)
     dashboard = os.environ.get("DASHBOARD_URL") or f"https://{OWNER}.github.io/emailer-dashboard/"
@@ -193,7 +246,7 @@ def build_email(summary):
 <a href="{escape(dashboard)}prices.html" style="color:#3B5BDB;">Giá hôm nay</a></p>
 </div></body></html>"""
     subject = f"Tổng hợp buổi sáng - {now.strftime('%d/%m/%Y')}"
-    return subject, html, "\n".join([subject, ""] + text + [f"Biểu đồ: {dashboard}"])
+    return subject, html, "\n".join([subject, ""] + text + [f"Biểu đồ: {dashboard}"]), images
 
 
 def cmd_send():
@@ -202,9 +255,9 @@ def cmd_send():
 
     with open(SUMMARY_FILE, encoding="utf-8") as f:
         summary = json.load(f)
-    subject, html, text = build_email(summary)
+    subject, html, text, images = build_email(summary)
 
-    msg = botkit.build_email(subject, sender, recipient, text, html, charset="utf-8")
+    msg = botkit.build_email(subject, sender, recipient, text, html, charset="utf-8", inline_images=images)
     botkit.send_email(msg, sender, app_password)
     print(f"Sent to {recipient}!")
 
@@ -223,7 +276,9 @@ def main():
         cmd_send()
     else:  # write the email to email_preview.html without sending
         with open(SUMMARY_FILE, encoding="utf-8") as f:
-            _, html, _ = build_email(json.load(f))
+            _, html, _, images = build_email(json.load(f))
+        for cid, png, _ in images:  # a browser does not know cid: addresses
+            html = html.replace(f"cid:{cid}", "data:image/png;base64," + base64.b64encode(png).decode())
         with open("email_preview.html", "w", encoding="utf-8") as f:
             f.write(html)
         print("Wrote email_preview.html")

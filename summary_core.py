@@ -10,7 +10,10 @@ without knowing where it came from:
 
     chart(series)          a line chart; series = [{"name", "points": [[date, value]]}]
     tiles(items)           small cards; item = {"label", "value", "change_pct", "period", "points"},
-                           plus "note" shown in place of a missing change_pct
+                           plus "note" shown in place of a missing change_pct.
+                           Optional keys on the block, for the email's chart: "step"
+                           (a value holds until the next one), "good": "down" (a fall is
+                           good news), "change": False (no change since the first day)
     table(columns, rows)   a table; column = {"label", "kind"} with kind
                            "text" | "num" | "change" | "link" (cell = [text, url])
 

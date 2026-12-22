@@ -57,8 +57,8 @@ The **Daily Summary** workflow (`.github/workflows/daily-summary.yml`) runs
 `daily_summary.py`:
 
 - **Every 3 hours** it collects the latest data from the emailer repos (gold,
-  exchange rates, VN stocks, interest rates, RAM/SSD/laptop prices, phone
-  prices) into `data/summary.json`. The dashboard pages draw it.
+  exchange rates, VN stocks, interest rates, fuel, RAM/SSD/laptop and phone
+  prices, air quality) into `data/summary.json`. The dashboard pages draw it.
 - **Every morning at 7:45 (Vietnam time)** it also sends one summary email
   with all of the above.
 
@@ -75,6 +75,9 @@ account. `data/summary.json` only contains public market prices.
 Sections with no data yet show "chưa có dữ liệu" in both the email and the
 charts. Charts fill in as history builds up.
 
+The email has the charts too: up to 4 rows per section with history, as
+inline PNGs drawn by `botchart.py` (Gmail removes SVG and scripts).
+
 ## Adding a data source
 
 Sources are listed in `config.json` → `summary_sources` and run in parallel.
@@ -86,9 +89,9 @@ new source needs no change to either.
   `time,key,value`, add an entry like this:
 
   ```json
-  {"source": "csv_history", "id": "oil", "title": "Giá xăng", "icon": "⛽",
-   "repo": "fuel-price-emailer", "path": "history.csv",
-   "key_col": "product", "value_col": "price", "limit": 6, "unit": "VND"}
+  {"source": "csv_history", "id": "coffee", "title": "Giá cà phê", "icon": "☕",
+   "repo": "coffee-price-emailer", "path": "history.csv",
+   "key_col": "region", "value_col": "price", "limit": 6, "unit": "VND"}
   ```
 
 - **Anything else:** add a function to `summary_sources.py`:
@@ -129,6 +132,13 @@ its main script, so each bot still runs on its own. To change something:
    behind). It copies `botkit.py` and `tests/test_botkit.py` into every bot
    and updates the checksum on the first line.
 3. Commit and push each repo.
+
+`botchart.py` is shared the same way: it draws the price-history chart in the
+emails of the bots listed in `CHART_BOTS` in `tools/sync_botkit.py`, and in the
+morning summary. The same command copies it and `tests/test_botchart.py`. It
+needs `matplotlib`; without it the emails go out with the numbers in words. It
+also holds the number format of the emails (`fmt`, `signed`: 26.056,81), and the
+colour rule: green is a rise for things you own, a fall for things you buy.
 
 A bot's copy edited by hand fails that bot's `test_botkit.py` (the checksum no
 longer matches), as a reminder to make the change here instead.

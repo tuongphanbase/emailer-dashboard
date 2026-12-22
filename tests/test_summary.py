@@ -31,6 +31,12 @@ FILES = {
         f"{d(1)} 08:00,USD,26000\n{d(1)} 08:00,EUR,30000\n{d(0)} 09:00,USD,26260\n{d(0)} 09:00,EUR,29700\n",
     ("vn-stock-price-emailer", "price_history.csv"):
         f"timestamp,ticker,close\n{d(1)} 15:00,VIC,100\n{d(0)} 15:00,VIC,110\n{d(0)} 15:00,FPT,90\n",
+    ("fuel-price-emailer", "history.csv"):
+        "timestamp,product,price,price_zone2\n"
+        f"{d(12)} 15:10,Xăng E10 RON 95-III,18000,18360\n{d(12)} 15:10,Dầu cũ,15000,15300\n"
+        f"{d(5)} 15:10,Xăng E10 RON 95-III,18900,19270\n{d(5)} 15:10,\"DO 0,05S-II\",22180,22620\n",
+    ("air-quality-emailer", "aqi_history.csv"):
+        f"date,city,aqi\n{d(1)},Hà Nội,95\n{d(1)},TP.HCM,60\n{d(0)},Hà Nội,168\n{d(0)},TP.HCM,72\n",
     ("interest-rate-emailer", "last_rates.json"): json.dumps({
         "central_banks": {"SBV": {"policy": "4.50%"}},
         "commercial_banks": {"A": [{"term": "12 tháng", "online": "5,9", "counter": "5,5"}],
@@ -102,6 +108,7 @@ class Sources(unittest.TestCase):
         self.assertEqual(gold["blocks"][1]["rows"][0], ["SJC 1L", 120_000_000, 0.84])
         cur = self.run_source("currency")["blocks"][0]["items"]
         self.assertEqual([(i["label"], i["change_pct"]) for i in cur], [("USD", 1.0), ("EUR", -1.0)])
+        self.assertEqual(self.run_source("interest")["blocks"][1]["rows"], [["SBV", "4,50%"]])
         rates = self.run_source("interest")["blocks"][0]["rows"]
         self.assertEqual([r[0] for r in rates], ["B", "A"])  # highest online rate first
         tech = self.run_source("tech")["blocks"]
@@ -109,6 +116,42 @@ class Sources(unittest.TestCase):
         phones = self.run_source("phones")["blocks"][0]["rows"]
         self.assertEqual(len(phones), 1)  # models in one shop only are left out
         self.assertEqual(phones[0][1:], [19_000_000, "Tiki", 2, -5.0])
+
+    def test_fuel_prices_hold_until_the_next_table(self):
+        s = self.run_source("fuel")
+        block = s["blocks"][0]
+        # "Dầu cũ" left the price table, so it is not shown at its old price.
+        self.assertEqual([(i["label"], i["value"], i["change_pct"]) for i in block["items"]],
+                         [("Xăng E10 RON 95-III", 18900, 5.0), ("DO 0,05S-II", 22180, None)])
+        self.assertEqual(block["items"][1]["note"], "kỳ đầu")
+        chart = daily_summary.section_chart({"id": "fuel", "blocks": s["blocks"]})
+        self.assertIn(f"Xăng E10 RON 95-III: 18.900 đ, ▲ +5,0% so với {d(12)[8:]}/{d(12)[5:7]}", chart["text"][0])
+        self.assertEqual(len(chart["text"]), 2)
+
+    def test_air_quality_shows_the_level_and_no_change(self):
+        s = self.run_source("air")
+        self.assertEqual([(i["label"], i["value"], i["note"]) for i in s["blocks"][0]["items"]],
+                         [("Hà Nội", 168, "Xấu"), ("TP.HCM", 72, "Trung bình")])
+        chart = daily_summary.section_chart({"id": "air", "blocks": s["blocks"]})
+        self.assertIn("Hà Nội: 168, từ ", chart["text"][0])
+        self.assertNotIn("%", chart["text"][0])
+
+    def test_brands_at_the_same_price_get_one_line(self):
+        days = [(d(n), 135_000_000 + n * 100_000) for n in range(9, -1, -1)]
+        near = [(day, v + 200_000) for day, v in days]
+        far = [(day, v * 1.1) for day, v in days]
+        block = summary_core.chart([{"name": n, "points": p} for n, p in
+                                    (("SJC", days), ("PNJ", days), ("DOJI", near), ("Nhẫn", far))], "VND")
+        chart = daily_summary.section_chart({"id": "gold", "blocks": [block]})
+        self.assertEqual([line.split(":")[0] for line in chart["text"]], ["- SJC", "- Nhẫn"])
+        self.assertIn("PNJ, DOJI gần như trùng với SJC.", chart["html"])
+
+    def test_a_fall_is_green_only_for_things_to_buy(self):
+        self.assertIn("#1A7F4B", daily_summary.fmt_change(-5.0, good="down"))
+        self.assertIn("#C6362B", daily_summary.fmt_change(-5.0))
+        self.assertIn("-5,00%", daily_summary.fmt_change(-5.0))
+        for name in ("tech", "phones", "fuel"):
+            self.assertTrue(all(b.get("good") == "down" for b in self.run_source(name)["blocks"]), name)
 
     def test_missing_data_is_not_an_error(self):
         summary_sources.fetch_file = lambda *a, **k: None
@@ -181,8 +224,9 @@ class Sources(unittest.TestCase):
         hdb = s["blocks"][0]["items"][0]
         self.assertEqual((hdb["label"], hdb["change_pct"], hdb["note"]), ("HDB", None, "điều chỉnh giá"))
         self.assertIn("HDB", s["note"])
-        self.assertEqual(s["text"][0], "HDB: 22,400.0 (điều chỉnh giá)")
-        _, html, text = daily_summary.build_email({"sections": [{"id": "stocks", "title": "Chứng khoán", **s}]})
+        self.assertEqual(s["text"][0], "HDB: 22.400 (điều chỉnh giá)")
+        _, html, text, _ = daily_summary.build_email({"sections": [{"id": "stocks", "title": "Chứng khoán", **s}]})
+        self.assertNotIn("-19,", html + text)
         self.assertNotIn("-19.", html + text)
         self.assertIn("điều chỉnh giá", html)
 
@@ -227,11 +271,11 @@ class Sources(unittest.TestCase):
     def test_text_shows_a_dash_when_there_is_no_change_yet(self):
         summary_sources.fetch_file = lambda repo, path, **k: "timestamp,currency,rate\n" f"{d(0)} 09:00,USD,25641.03\n"
         s = self.run_source("currency")
-        self.assertEqual(s["text"], ["USD: 25,641.03 (—)"])
-        _, _, text = daily_summary.build_email({"sections": [{"id": "currency", "title": "Tỷ giá", **s}]})
+        self.assertEqual(s["text"], ["USD: 25.641,03 (—)"])
+        _, _, text, _ = daily_summary.build_email({"sections": [{"id": "currency", "title": "Tỷ giá", **s}]})
         self.assertNotIn("None", text)
         summary_sources.fetch_file = fake_fetch
-        self.assertEqual(self.run_source("currency")["text"][0], "USD: 26,260.0 (+1.0%)")
+        self.assertEqual(self.run_source("currency")["text"][0], "USD: 26.260 (+1%)")
 
 
 class ConfigAndEmail(unittest.TestCase):
@@ -260,11 +304,27 @@ class ConfigAndEmail(unittest.TestCase):
         finally:
             summary_sources.fetch_file, summary_sources.fetch_runs = orig, orig_runs
         sections.append({"id": "x", "title": "Broken", "ok": False, "reason": "lỗi: boom"})
-        subject, html, text = daily_summary.build_email({"sections": sections})
+        subject, html, text, _ = daily_summary.build_email({"sections": sections})
         self.assertIn("Tổng hợp buổi sáng", subject)
         for needle in ("Tình trạng các bot", "currency-rate-emailer", "Giá vàng", "120.000.000", "USD", "https://x.vn/ssd", "Apple iPhone 16 128GB", "lỗi: boom"):
             self.assertIn(needle, html)
         self.assertIn("GIÁ VÀNG", text)
+
+    def test_email_draws_the_history_as_inline_images(self):
+        points = [["2026-12-01", 100], ["2026-12-02", 110]]
+        sections = [
+            {"id": "gold", "title": "Giá vàng", "ok": True,
+             "blocks": [summary_core.chart([{"name": "SJC", "points": points}], "VND")]},
+            {"id": "stocks", "title": "Chứng khoán", "ok": True,
+             "blocks": [summary_core.tiles([{"label": "VIC", "value": 1, "change_pct": None, "points": points[:1]}], "VND")]},
+            {"id": "tech", "title": "Linh kiện", "ok": True, "blocks": []},
+        ]
+        _, html, text, images = daily_summary.build_email({"sections": sections})
+        self.assertEqual([i[0] for i in images], ["chart-gold"])  # one point is no chart
+        self.assertTrue(images[0][1].startswith(b"\x89PNG"))
+        self.assertIn('src="cid:chart-gold"', html)
+        self.assertNotIn("chart-stocks", html)
+        self.assertIn("SJC: 110 đ, ▲ +10,0% so với 01/12", text)
 
 
 if __name__ == "__main__":

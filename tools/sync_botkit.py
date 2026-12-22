@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Copy botkit.py (and tests/test_botkit.py) from this repo into every bot.
+"""Copy botkit.py and botchart.py (with their tests) from this repo into the bots.
 
 Usage, from the emailer-dashboard folder, with the bot repos cloned next to it:
 
     python tools/sync_botkit.py ..           # stamp the checksum, copy to every bot
     python tools/sync_botkit.py .. --check   # only report which copies differ
 
-The bots are the repos in BOTS below, plus any folder passed with --add.
+botkit.py goes to the repos in BOTS below, plus any folder passed with --add.
+botchart.py (the history chart) goes to the repos in CHART_BOTS.
 A bot folder that isn't cloned is skipped and named in the output.
 
-The first line of botkit.py is "# botkit-sha256: <hash of the rest>".
-tests/test_botkit.py checks it, so a copy edited by hand fails its tests.
+The first line of each file is "# botkit-sha256: <hash of the rest>" (or
+"# botchart-sha256: ..."). tests/test_botkit.py and tests/test_botchart.py
+check it, so a copy edited by hand fails its tests.
 """
 import argparse
 import hashlib
@@ -19,9 +21,6 @@ import shutil
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCE = os.path.join(HERE, "botkit.py")
-TEST_SOURCE = os.path.join(HERE, "tests", "test_botkit.py")
-HEADER = "# botkit-sha256: "
 
 # The bots that use botkit. Add a repo here once it imports botkit.
 BOTS = [
@@ -37,17 +36,32 @@ BOTS = [
     "vn-stock-price-emailer",
 ]
 
+# The bots that draw a history chart. air-quality-emailer and
+# fuel-price-emailer do not use botkit, so they are only in this list.
+CHART_BOTS = [
+    "air-quality-emailer",
+    "currency-rate-emailer",
+    "fuel-price-emailer",
+    "gold-price-emailer",
+    "house-price-emailer",
+    "interest-rate-emailer",
+    "phone-tablet-price-emailer",
+    "tech-price-mailer",
+    "vn-stock-price-emailer",
+]
+
 
 def body_hash(body):
     return hashlib.sha256(body.encode("utf-8")).hexdigest()
 
 
-def stamp(text):
+def stamp(text, module="botkit"):
     """Return text with its first line set to the checksum of the rest."""
+    header = f"# {module}-sha256: "
     first, _, rest = text.partition("\n")
-    if not first.startswith(HEADER):
+    if not first.startswith(header):
         rest = text
-    return f"{HEADER}{body_hash(rest)}\n{rest}"
+    return f"{header}{body_hash(rest)}\n{rest}"
 
 
 def read(path):
@@ -67,20 +81,25 @@ def main(argv=None):
     parser.add_argument("--add", action="append", default=[], help="another bot folder name")
     args = parser.parse_args(argv)
 
-    source = stamp(read(SOURCE))
-    test_source = read(TEST_SOURCE)
-    if not args.check and source != read(SOURCE):
-        write(SOURCE, source)
-        print("emailer-dashboard/botkit.py: checksum updated")
+    shared = {}  # module -> [(path inside a bot, text)]
+    for module in ("botkit", "botchart"):
+        source_path = os.path.join(HERE, f"{module}.py")
+        source = stamp(read(source_path), module)
+        if not args.check and source != read(source_path):
+            write(source_path, source)
+            print(f"emailer-dashboard/{module}.py: checksum updated")
+        test_name = os.path.join("tests", f"test_{module}.py")
+        shared[module] = [(f"{module}.py", source), (test_name, read(os.path.join(HERE, test_name)))]
 
     differ = 0
-    for bot in BOTS + args.add:
+    kit_bots = BOTS + args.add
+    for bot in kit_bots + [b for b in CHART_BOTS if b not in kit_bots]:
         folder = os.path.join(args.root, bot)
         if not os.path.isdir(folder):
             print(f"{bot}: not cloned, skipped")
             continue
-        targets = [(os.path.join(folder, "botkit.py"), source),
-                   (os.path.join(folder, "tests", "test_botkit.py"), test_source)]
+        files = (shared["botkit"] if bot in kit_bots else []) + (shared["botchart"] if bot in CHART_BOTS else [])
+        targets = [(os.path.join(folder, name), text) for name, text in files]
         changed = [p for p, text in targets if not os.path.exists(p) or read(p) != text]
         if not changed:
             print(f"{bot}: up to date")

@@ -33,6 +33,7 @@ def _local_time(iso):
 # run finished green but no email went out, which the run list alone can't show.
 QUIET_STATUSES = {"ok", "no new posts", "no new memes"}
 STATUS_TEXT = {
+    "source failed": "không đọc được nguồn dữ liệu, không gửi được email",
     "blocked by Reddit - API credentials needed":
         "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)",
 }
@@ -93,9 +94,20 @@ def health(opt):
             "text": [f"{r[0][0]}: {r[3]} ({r[2] or 0}/{r[1] or 0} lỗi)" for r in rows]}
 
 
+def _num(value):
+    """26056.8 -> "26.056,8", 20340 -> "20.340", the way the emails write numbers."""
+    if not isinstance(value, (int, float)):
+        return str(value)
+    return f"{value:,}".removesuffix(".0").translate(str.maketrans(",.", ".,"))
+
+
+def _signed(value):
+    return ("+" if value >= 0 else "") + _num(value)
+
+
 def _pct_text(pct, note=None):
-    """A change for the plain-text email: "+1.5%", or the note / "—" when there is none."""
-    return f"{pct:+}%" if pct is not None else (note or "—")
+    """A change for the plain-text email: "+1,5%", or the note / "—" when there is none."""
+    return f"{_signed(pct)}%" if pct is not None else (note or "—")
 
 
 @source("csv_history", "Lịch sử", icon="📈")
@@ -137,7 +149,7 @@ def csv_history(opt):
     as_of = max((series[k][-1][0] for k in keys), default=None)
     out = {"ok": bool(items), "as_of": as_of.strftime("%Y-%m-%d %H:%M") if as_of else None,
            "blocks": [tiles(items, opt.get("unit", ""))],
-           "text": [f"{i['label']}: {i['value']:,} ({_pct_text(i['change_pct'], i.get('note'))})" for i in items]}
+           "text": [f"{i['label']}: {_num(i['value'])} ({_pct_text(i['change_pct'], i.get('note'))})" for i in items]}
     if adjusted:
         out["note"] = f"Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: {', '.join(adjusted)}"
     movers = sorted(((k, c, series[k][-1][1]) for k, c in changes.items() if c is not None),
@@ -180,7 +192,7 @@ def gold(opt):
     return {"ok": bool(series), "as_of": dates[-1], "note": "Giá bán, VND/lượng",
             "blocks": [chart(series, "VND"),
                        table([col("Sản phẩm"), col("Giá bán (VND)", "num"), col("So với hôm trước", "change")], rows)],
-            "text": [f"{r[0]}: {r[1]:,.0f} VND" for r in rows if r[1]]}
+            "text": [f"{r[0]}: {_num(r[1])} đ" for r in rows if r[1]]}
 
 
 @source("currency", "Tỷ giá", icon="💱")
@@ -194,6 +206,54 @@ def stocks(opt):
     return csv_history({"repo": "vn-stock-price-emailer", "path": "price_history.csv", "key_col": "ticker",
                         "value_col": "close", "unit": "VND", "decimals": 0, "limit": opt.get("limit", 8),
                         "movers": 5, "max_move_pct": 15, **opt})  # widest daily band: UPCoM ±15% (HNX ±10%, HOSE ±7%)
+
+
+@source("fuel", "Giá xăng dầu", icon="⛽")
+def fuel(opt):
+    """Zone 1 prices from fuel-price-emailer. Its history only gets rows when the
+    price table changes, so a price holds until the next row, and the change is
+    against the table before. Options: limit."""
+    text = fetch_file("fuel-price-emailer", "history.csv")
+    series = {k: p for k, p in parse_history_csv(text or "", "product", "price").items() if p}
+    if not series:
+        return empty("chưa có lịch sử giá xăng dầu")
+    newest = max(p[-1][0] for p in series.values())
+    today = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d")
+    items = []
+    for name, points in series.items():
+        if points[-1][0] != newest:  # no longer in the table
+            continue
+        days = [[d, round(v)] for d, v in daily_last(points)]
+        before, now = days[-2][1] if len(days) > 1 else None, days[-1][1]
+        items.append({"label": name, "value": now, "period": "so với kỳ trước", "note": "kỳ đầu",
+                      "change_pct": round((now - before) / before * 100, 2) if before else None,
+                      "points": days + ([[today, now]] if days[-1][0] < today else [])})
+    items = items[: int(opt.get("limit", 6))]
+    return {"ok": True, "as_of": newest.strftime("%Y-%m-%d %H:%M"),
+            "note": "Giá Vùng 1, đ/lít, thay đổi so với kỳ điều chỉnh trước",
+            "blocks": [{**tiles(items, "VND"), "step": True, "good": "down"}],
+            "text": [f"{i['label']}: {_num(i['value'])} đ ({_pct_text(i['change_pct'], i['note'])})" for i in items]}
+
+
+# US AQI levels, with the names air-quality-emailer uses.
+AQI_LEVELS = [(50, "Tốt"), (100, "Trung bình"), (150, "Kém"), (200, "Xấu"), (300, "Rất xấu"), (float("inf"), "Nguy hại")]
+
+
+@source("air", "Chất lượng không khí", icon="🌫️")
+def air(opt):
+    """The day's highest AQI per city from air-quality-emailer. The last row is
+    the forecast for the day the bot last ran."""
+    text = fetch_file("air-quality-emailer", "aqi_history.csv")
+    series = parse_history_csv(text or "", "city", "aqi", "date", "%Y-%m-%d")
+    items = [{"label": city, "value": round(p[-1][1]), "change_pct": None,
+              "note": next(name for top, name in AQI_LEVELS if p[-1][1] <= top),
+              "points": [[d, round(v)] for d, v in daily_last(p)]} for city, p in series.items() if p]
+    if not items:
+        return empty("chưa có lịch sử chất lượng không khí")
+    return {"ok": True, "as_of": max(i["points"][-1][0] for i in items),
+            "note": "AQI (thang US) cao nhất trong ngày, ngày mới nhất là dự báo",
+            "blocks": [{**tiles(items, "AQI"), "change": False, "good": "down"}],
+            "text": [f"{i['label']}: AQI {i['value']} ({i['note']})" for i in items]}
 
 
 # "12 months", "12M", "12 Tháng", "012 tháng"... - each bank labels it differently
@@ -219,14 +279,14 @@ def interest(opt):
         if t:
             banks.append([bank, _rate(t.get("online")), _rate(t.get("counter"))])
     banks.sort(key=lambda b: b[1] if b[1] is not None else -1, reverse=True)
-    central = [[name, v.get("policy")] for name, v in (data.get("central_banks") or {}).items()]
+    central = [[name, re.sub(r"(\d)\.(\d)", r"\1,\2", str(v.get("policy") or "")) or None] for name, v in (data.get("central_banks") or {}).items()]
     blocks = []
     if banks:
         blocks.append(table([col("Ngân hàng"), col("12 tháng online (%)", "num"), col("Tại quầy (%)", "num")],
                             banks[: int(opt.get("limit", 8))], caption="Lãi suất tiết kiệm 12 tháng"))
     if central:
         blocks.append(table([col("Ngân hàng trung ương"), col("Lãi suất điều hành")], central))
-    return {"ok": bool(blocks), "blocks": blocks, "text": [f"{b[0]}: {b[1]}%" for b in banks[:6]]}
+    return {"ok": bool(blocks), "blocks": blocks, "text": [f"{b[0]}: {_num(b[1])}%" for b in banks[:6]]}
 
 
 @source("tech", "Giá RAM / SSD / Laptop", icon="💻")
@@ -246,10 +306,10 @@ def tech(opt):
     drops = sorted([r for r in rows if r[2] < 0], key=lambda r: r[2])[:n]
     rises = sorted([r for r in rows if r[2] > 0], key=lambda r: -r[2])[:n]
     cols = [col("Sản phẩm", "link"), col("Giá (VND)", "num"), col("7 ngày", "change")]
-    blocks = [table(cols, x, caption=c) for x, c in ((drops, "Giảm giá nhiều nhất"), (rises, "Tăng giá nhiều nhất")) if x]
+    blocks = [{**table(cols, x, caption=c), "good": "down"} for x, c in ((drops, "Giảm giá nhiều nhất"), (rises, "Tăng giá nhiều nhất")) if x]
     return {"ok": True, "note": "Thay đổi giá trong 7 ngày", "blocks": blocks,
             "empty_text": None if blocks else "Không có thay đổi giá trong 7 ngày qua.",
-            "text": [f"{r[0][0]}: {r[1]} ({r[2]:+}%)" for r in drops + rises]}
+            "text": [f"{r[0][0]}: {r[1]} ({_signed(r[2])}%)" for r in drops + rises]}
 
 
 @source("phones", "Giá điện thoại & máy tính bảng", icon="📱")
@@ -271,6 +331,6 @@ def phones(opt):
     rows = [r for _, r in sorted(rows, key=lambda x: -x[0])][: int(opt.get("limit", 10))]
     return {"ok": bool(rows), "as_of": data.get("updated_at", "")[:16].replace("T", " "),
             "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
-            "blocks": [table([col("Model", "link"), col("Rẻ nhất (VND)", "num"), col("Cửa hàng"),
-                              col("Số shop", "num"), col("7 ngày", "change")], rows)],
-            "text": [f"{r[0][0]}: {r[1]:,} ({r[2]})" for r in rows]}
+            "blocks": [{**table([col("Model", "link"), col("Rẻ nhất (VND)", "num"), col("Cửa hàng"),
+                              col("Số shop", "num"), col("7 ngày", "change")], rows), "good": "down"}],
+            "text": [f"{r[0][0]}: {_num(r[1])} ({r[2]})" for r in rows]}

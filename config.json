@@ -37,6 +37,15 @@
       "workflow": "send-currency-rate.yml"
     },
     {
+      "name": "fuel-price-emailer",
+      "category": "price",
+      "workflow": "send-fuel-price.yml"
+    },
+    {
+      "name": "air-quality-emailer",
+      "workflow": "send-air-quality.yml"
+    },
+    {
       "name": "apps-gone-free-emailer",
       "category": "price",
       "workflow": "send-apps-gone-free.yml"
@@ -58,8 +67,10 @@
     "currency",
     "stocks",
     "interest",
+    "fuel",
     "tech",
-    "phones"
+    "phones",
+    "air"
   ],
   "projects": [
     {
