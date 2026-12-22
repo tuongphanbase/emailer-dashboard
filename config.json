@@ -188,10 +188,10 @@
     },
     {
       "repo": "reddit-top-post-emailer",
-      "title": "Reddit nổi bật",
-      "icon": "👽",
+      "title": "Hacker News nổi bật",
+      "icon": "📰",
       "kind": "bot",
-      "description": "Bài nổi bật nhất trong các subreddit bạn chọn."
+      "description": "Bài nhiều điểm nhất trên trang đầu Hacker News, gửi mỗi sáng."
     }
   ]
 }
