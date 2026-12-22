@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:08:16+00:00",
+ "generated_at": "2026-12-22T02:42:51+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -36,7 +36,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50774546696"
        ],
-       12,
+       13,
        1,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -45,7 +45,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50774554396"
        ],
-       17,
+       19,
        2,
        "Check sources lỗi lúc 16:53 21/12"
       ],
@@ -79,16 +79,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50864690991"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50939632175"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50785122818"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50899999318"
        ],
        20,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50822129092"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50911203506"
        ],
        7,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50891139924"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/50952525082"
        ],
        9,
        0,
@@ -115,9 +115,9 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50814264383"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50929559079"
        ],
-       13,
+       15,
        0,
        "bình thường"
       ]
@@ -125,16 +125,16 @@
     }
    ],
    "text": [
-    "house-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/12 lỗi)",
-    "phone-tablet-price-emailer: Check sources lỗi lúc 16:53 21/12 (2/17 lỗi)",
+    "house-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/13 lỗi)",
+    "phone-tablet-price-emailer: Check sources lỗi lúc 16:53 21/12 (2/19 lỗi)",
     "vn-stock-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/8 lỗi)",
     "interest-rate-emailer: Check sources lỗi lúc 16:53 21/12 (1/9 lỗi)",
     "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/11 lỗi)",
-    "gold-price-emailer: bình thường (0/9 lỗi)",
+    "gold-price-emailer: bình thường (0/8 lỗi)",
     "tech-price-mailer: bình thường (0/20 lỗi)",
     "currency-rate-emailer: bình thường (0/7 lỗi)",
     "apps-gone-free-emailer: bình thường (0/9 lỗi)",
-    "9gag-meme-emailer: bình thường (0/13 lỗi)"
+    "9gag-meme-emailer: bình thường (0/15 lỗi)"
    ]
   },
   {
@@ -1113,7 +1113,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-21 21:27",
+   "as_of": "2026-12-22 05:10",
    "blocks": [
     {
      "type": "tiles",
@@ -1416,6 +1416,10 @@
         [
          "2026-12-21",
          26056.81
+        ],
+        [
+         "2026-12-22",
+         26056.81
         ]
        ]
       },
@@ -1715,6 +1719,10 @@
         ],
         [
          "2026-12-21",
+         27836.78
+        ],
+        [
+         "2026-12-22",
          27836.78
         ]
        ]
@@ -2016,6 +2024,10 @@
         [
          "2026-12-21",
          161.19
+        ],
+        [
+         "2026-12-22",
+         161.19
         ]
        ]
       },
@@ -2315,6 +2327,10 @@
         ],
         [
          "2026-12-21",
+         3884.21
+        ],
+        [
+         "2026-12-22",
          3884.21
         ]
        ]
@@ -2616,6 +2632,10 @@
         [
          "2026-12-21",
          19.41
+        ],
+        [
+         "2026-12-22",
+         19.41
         ]
        ]
       },
@@ -2915,6 +2935,10 @@
         ],
         [
          "2026-12-21",
+         33306.81
+        ],
+        [
+         "2026-12-22",
          33306.81
         ]
        ]
@@ -3216,6 +3240,10 @@
         [
          "2026-12-21",
          20010.33
+        ],
+        [
+         "2026-12-22",
+         20010.33
         ]
        ]
       },
@@ -3516,6 +3544,10 @@
         [
          "2026-12-21",
          16843.68
+        ],
+        [
+         "2026-12-22",
+         16843.68
         ]
        ]
       }
@@ -3786,7 +3818,7 @@
       ],
       [
        "European Central Bank",
-       null
+       "2.65%"
       ],
       [
        "Bank of England",
@@ -3843,22 +3875,6 @@
      "rows": [
       [
        [
-        "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400)",
-        "https://www.anphatpc.com.vn/man-hinh-gaming-asus-rog-strix-oled-xg27aqdmg.html"
-       ],
-       "16.999.000",
-       -34.6
-      ],
-      [
-       [
-        "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen)",
-        "https://www.anphatpc.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn390w.html"
-       ],
-       "25.590.000",
-       -31.7
-      ],
-      [
-       [
         "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc)",
         "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb935w.html"
        ],
@@ -3867,11 +3883,11 @@
       ],
       [
        [
-        "Laptop ASUS Vivobook S14 S3407AA-SF032W (Core Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14 WUXGA OLED | Win 11 | Xám)",
-        "https://www.anphatpc.com.vn/laptop-asus-vivobook-s14-s3407aa-sf032w.html"
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
        ],
-       "27.990.000",
-       -17.7
+       "11.999.000",
+       -20.0
       ],
       [
        [
@@ -3880,6 +3896,22 @@
        ],
        "34.900.000",
        -15.9
+      ],
+      [
+       [
+        "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX",
+        "https://memoryzone.com.vn/ssd-biwin-m350-500gb-pcie-gen4-x4-nvme-bm350nn500g-rgx"
+       ],
+       "1.990.000",
+       -13.5
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
       ]
      ]
     },
@@ -3911,6 +3943,22 @@
       ],
       [
        [
+        "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc)",
+        "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-15-al15-53p-56qh-nx.dg3sv.001.html"
+       ],
+       "20.990.000",
+       13.5
+      ],
+      [
+       [
+        "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB",
+        "https://gearvn.com/products/card-man-hinh-gigabyte-geforce-rtx-5060-windforce-max-oc-8gb"
+       ],
+       "16.990.000",
+       6.3
+      ],
+      [
+       [
         "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold",
         "https://www.anphatpc.com.vn/nguon-may-tinh-antec-g850-850w-80-plus-gold.html"
        ],
@@ -3924,38 +3972,22 @@
        ],
        "2.590.000",
        6.2
-      ],
-      [
-       [
-        "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-swift-air-14-ai-sfa14-i31-36gm-core-3-304-12gb-512gb-14-fhd-ips-120hz-pink-win-11"
-       ],
-       "20.990.000",
-       5.5
-      ],
-      [
-       [
-        "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-swift-go-14-ai-sfg14-i71-70rp"
-       ],
-       "47.990.000",
-       3.9
       ]
      ]
     }
    ],
    "empty_text": null,
    "text": [
-    "Màn hình Gaming ASUS ROG Strix OLED XG27AQDMG (27 inch - QHD - OLED - 240Hz - G-SYNC - DisplayHDR 400): 16.999.000 (-34.6%)",
-    "Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (AMD Ryzen 7 155 | RTX 3050 4GB GDDR6 | 15,6-inch FHD | 16GB | 512GB | Windows 11 Home | Đen): 25.590.000 (-31.7%)",
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25.5%)",
-    "Laptop ASUS Vivobook S14 S3407AA-SF032W (Core Ultra 7 355 | 16GB | 512GB | Intel Graphics | 14 WUXGA OLED | Win 11 | Xám): 27.990.000 (-17.7%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
     "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15.9%)",
+    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13.5%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
     "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19.1%)",
+    "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc): 20.990.000 (+13.5%)",
+    "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB: 16.990.000 (+6.3%)",
     "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold: 1.679.000 (+6.3%)",
-    "Nguồn Máy Tính ASUS TUF Gaming 850W Gold EVO ATX 3.1 Black: 2.590.000 (+6.2%)",
-    "Laptop Acer Swift Air 14 AI SFA14-I31-36GM (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Pink/ Win 11): 20.990.000 (+5.5%)",
-    "Laptop Acer Swift Go 14 AI SFG14-I71-70RP (Ultra 7-358H/ 32GB/ 1TB/ 14.0\" 2.8K OLED/ Win 11): 47.990.000 (+3.9%)"
+    "Nguồn Máy Tính ASUS TUF Gaming 850W Gold EVO ATX 3.1 Black: 2.590.000 (+6.2%)"
    ]
   },
   {
@@ -3963,7 +3995,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-21 06:28",
+   "as_of": "2026-12-21 21:22",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -4009,7 +4041,7 @@
        ],
        36590000,
        "24hStore",
-       6,
+       5,
        0.0
       ],
       [
@@ -4019,7 +4051,7 @@
        ],
        39490000,
        "24hStore",
-       6,
+       5,
        0.0
       ],
       [
@@ -4031,46 +4063,6 @@
        "24hStore",
        5,
        0.0
-      ],
-      [
-       [
-        "Apple iPhone 17 256GB",
-        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
-       ],
-       26290000,
-       "24hStore",
-       4,
-       5.2
-      ],
-      [
-       [
-        "Samsung Galaxy A08 64GB",
-        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Silver-DDVNew"
-       ],
-       3890000,
-       "Di Động Việt",
-       4,
-       -0.23
-      ],
-      [
-       [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
-       ],
-       3450000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
-        "Xiaomi Redmi Note 17 128GB",
-        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
-       ],
-       4290000,
-       "24hStore",
-       4,
-       -4.45
       ],
       [
        [
@@ -4091,6 +4083,46 @@
        "24hStore",
        3,
        0.0
+      ],
+      [
+       [
+        "Apple iPhone 16 128GB",
+        "https://24hstore.vn/iphone-16/iphone-16-128gb-p10934"
+       ],
+       21490000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+       ],
+       26290000,
+       "24hStore",
+       3,
+       5.2
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro Max 512GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-512gb-p12567"
+       ],
+       45990000,
+       "24hStore",
+       3,
+       0.0
+      ],
+      [
+       [
+        "Samsung Galaxy A08 64GB",
+        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Silver-DDVNew"
+       ],
+       3890000,
+       "Di Động Việt",
+       3,
+       -0.23
       ]
      ]
     }
@@ -4100,12 +4132,12 @@
     "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
     "Apple iPhone Duo 256GB: 62,990,000 (24hStore)",
-    "Apple iPhone 17 256GB: 26,290,000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3,890,000 (Di Động Việt)",
-    "Samsung Galaxy Tab A11 64GB: 3,450,000 (24hStore)",
-    "Xiaomi Redmi Note 17 128GB: 4,290,000 (24hStore)",
     "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
-    "Apple iPhone 15 128GB: 19,490,000 (24hStore)"
+    "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
+    "Apple iPhone 16 128GB: 21,490,000 (24hStore)",
+    "Apple iPhone 17 256GB: 26,290,000 (24hStore)",
+    "Apple iPhone 18 Pro Max 512GB: 45,990,000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3,890,000 (Di Động Việt)"
    ]
   }
  ]
