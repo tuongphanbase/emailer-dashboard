@@ -34,10 +34,11 @@ BOTS = [
     "reddit-top-post-emailer",
     "tech-price-mailer",
     "vn-stock-price-emailer",
+    "air-quality-emailer",
+    "fuel-price-emailer",
 ]
 
-# The bots that draw a history chart. air-quality-emailer and
-# fuel-price-emailer do not use botkit, so they are only in this list.
+# The bots that draw a history chart.
 CHART_BOTS = [
     "air-quality-emailer",
     "currency-rate-emailer",
