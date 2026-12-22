@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:42:51+00:00",
+ "generated_at": "2026-12-22T07:01:58+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,72 +34,90 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50774546696"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/50992891485"
        ],
-       13,
-       1,
-       "Check sources lỗi lúc 16:53 21/12"
+       16,
+       2,
+       "Check sources lỗi lúc 13:42 22/12"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50774554396"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/50993364595"
        ],
-       19,
+       13,
        2,
-       "Check sources lỗi lúc 16:53 21/12"
+       "Deploy Pages lỗi lúc 13:45 22/12"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50774541809"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/50993425919"
        ],
-       8,
-       1,
-       "Check sources lỗi lúc 16:53 21/12"
+       10,
+       2,
+       "Check sources lỗi lúc 13:45 22/12"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50774550211"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/50994034932"
        ],
-       9,
-       1,
-       "Check sources lỗi lúc 16:53 21/12"
+       10,
+       2,
+       "Check sources lỗi lúc 13:49 22/12"
       ],
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/50747636221"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
        ],
-       11,
+       10,
        0,
-       "bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET)"
+       "không chạy lần nào"
       ],
       [
        [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/50939632175"
        ],
-       8,
+       10,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50899999318"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/50956848073"
        ],
-       20,
+       17,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50911203506"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/50962800582"
+       ],
+       9,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "fuel-price-emailer",
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/50949335705"
        ],
        7,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "air-quality-emailer",
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/50967401634"
+       ],
+       8,
        0,
        "bình thường"
       ],
@@ -115,9 +133,9 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50929559079"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/50974744105"
        ],
-       15,
+       16,
        0,
        "bình thường"
       ]
@@ -125,16 +143,18 @@
     }
    ],
    "text": [
-    "house-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/13 lỗi)",
-    "phone-tablet-price-emailer: Check sources lỗi lúc 16:53 21/12 (2/19 lỗi)",
-    "vn-stock-price-emailer: Check sources lỗi lúc 16:53 21/12 (1/8 lỗi)",
-    "interest-rate-emailer: Check sources lỗi lúc 16:53 21/12 (1/9 lỗi)",
-    "reddit-top-post-emailer: bị Reddit chặn, không gửi được email (cần secret REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET) (0/11 lỗi)",
-    "gold-price-emailer: bình thường (0/8 lỗi)",
-    "tech-price-mailer: bình thường (0/20 lỗi)",
-    "currency-rate-emailer: bình thường (0/7 lỗi)",
+    "house-price-emailer: Check sources lỗi lúc 13:42 22/12 (2/16 lỗi)",
+    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 13:45 22/12 (2/13 lỗi)",
+    "vn-stock-price-emailer: Check sources lỗi lúc 13:45 22/12 (2/10 lỗi)",
+    "interest-rate-emailer: Check sources lỗi lúc 13:49 22/12 (2/10 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/10 lỗi)",
+    "gold-price-emailer: bình thường (0/10 lỗi)",
+    "tech-price-mailer: bình thường (0/17 lỗi)",
+    "currency-rate-emailer: bình thường (0/9 lỗi)",
+    "fuel-price-emailer: bình thường (0/7 lỗi)",
+    "air-quality-emailer: bình thường (0/8 lỗi)",
     "apps-gone-free-emailer: bình thường (0/9 lỗi)",
-    "9gag-meme-emailer: bình thường (0/15 lỗi)"
+    "9gag-meme-emailer: bình thường (0/16 lỗi)"
    ]
   },
   {
@@ -1103,9 +1123,9 @@
     }
    ],
    "text": [
-    "SJC: 135,500,000 VND",
-    "PNJ: 135,500,000 VND",
-    "DOJI: 135,500,000 VND"
+    "SJC: 135.500.000 đ",
+    "PNJ: 135.500.000 đ",
+    "DOJI: 135.500.000 đ"
    ]
   },
   {
@@ -1113,7 +1133,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-22 05:10",
+   "as_of": "2026-12-22 10:24",
    "blocks": [
     {
      "type": "tiles",
@@ -1121,8 +1141,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26056.81,
-       "change_pct": 0.14,
+       "value": 26082.43,
+       "change_pct": 0.24,
        "period": "24h",
        "points": [
         [
@@ -1419,14 +1439,14 @@
         ],
         [
          "2026-12-22",
-         26056.81
+         26082.43
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27836.78,
-       "change_pct": 0.09,
+       "value": 27906.63,
+       "change_pct": 0.34,
        "period": "24h",
        "points": [
         [
@@ -1723,14 +1743,14 @@
         ],
         [
          "2026-12-22",
-         27836.78
+         27906.63
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 161.19,
-       "change_pct": 0.18,
+       "value": 161.32,
+       "change_pct": 0.26,
        "period": "24h",
        "points": [
         [
@@ -2027,14 +2047,14 @@
         ],
         [
          "2026-12-22",
-         161.19
+         161.32
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3884.21,
-       "change_pct": 0.22,
+       "value": 3885.91,
+       "change_pct": 0.26,
        "period": "24h",
        "points": [
         [
@@ -2331,14 +2351,14 @@
         ],
         [
          "2026-12-22",
-         3884.21
+         3885.91
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.41,
-       "change_pct": 0.19,
+       "value": 19.57,
+       "change_pct": 0.97,
        "period": "24h",
        "points": [
         [
@@ -2635,14 +2655,14 @@
         ],
         [
          "2026-12-22",
-         19.41
+         19.57
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33306.81,
-       "change_pct": 0.18,
+       "value": 33331.5,
+       "change_pct": 0.26,
        "period": "24h",
        "points": [
         [
@@ -2939,14 +2959,14 @@
         ],
         [
          "2026-12-22",
-         33306.81
+         33331.5
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20010.33,
-       "change_pct": 0.14,
+       "value": 20043.94,
+       "change_pct": 0.31,
        "period": "24h",
        "points": [
         [
@@ -3243,14 +3263,14 @@
         ],
         [
          "2026-12-22",
-         20010.33
+         20043.94
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16843.68,
-       "change_pct": 0.22,
+       "value": 16920.98,
+       "change_pct": 0.68,
        "period": "24h",
        "points": [
         [
@@ -3547,7 +3567,7 @@
         ],
         [
          "2026-12-22",
-         16843.68
+         16920.98
         ]
        ]
       }
@@ -3555,14 +3575,14 @@
     }
    ],
    "text": [
-    "USD: 26,056.81 (+0.14%)",
-    "EUR: 27,836.78 (+0.09%)",
-    "JPY: 161.19 (+0.18%)",
-    "CNY: 3,884.21 (+0.22%)",
-    "KRW: 19.41 (+0.19%)",
-    "GBP: 33,306.81 (+0.18%)",
-    "SGD: 20,010.33 (+0.14%)",
-    "AUD: 16,843.68 (+0.22%)"
+    "USD: 26.082,43 (+0,24%)",
+    "EUR: 27.906,63 (+0,34%)",
+    "JPY: 161,32 (+0,26%)",
+    "CNY: 3.885,91 (+0,26%)",
+    "KRW: 19,57 (+0,97%)",
+    "GBP: 33.331,5 (+0,26%)",
+    "SGD: 20.043,94 (+0,31%)",
+    "AUD: 16.920,98 (+0,68%)"
    ]
   },
   {
@@ -3570,105 +3590,705 @@
    "title": "Chứng khoán",
    "icon": "📈",
    "ok": true,
-   "as_of": "2026-11-16 13:56",
+   "as_of": "2026-12-22 10:24",
    "blocks": [
     {
      "type": "tiles",
      "unit": "VND",
      "items": [
       {
-       "label": "KOS",
-       "value": 7220.0,
+       "label": "AMY",
+       "value": 47050.0,
        "change_pct": null,
        "period": "24h",
        "points": [
         [
-         "2026-10-16",
-         7220.0
+         "2026-11-22",
+         49100.0
+        ],
+        [
+         "2026-11-23",
+         48000.0
+        ],
+        [
+         "2026-11-25",
+         48000.0
+        ],
+        [
+         "2026-11-26",
+         47800.0
+        ],
+        [
+         "2026-11-27",
+         47400.0
+        ],
+        [
+         "2026-11-30",
+         47000.0
+        ],
+        [
+         "2026-12-01",
+         46000.0
+        ],
+        [
+         "2026-12-02",
+         46200.0
+        ],
+        [
+         "2026-12-04",
+         46100.0
+        ],
+        [
+         "2026-12-07",
+         46000.0
+        ],
+        [
+         "2026-12-08",
+         44500.0
+        ],
+        [
+         "2026-12-09",
+         44600.0
+        ],
+        [
+         "2026-12-10",
+         45500.0
+        ],
+        [
+         "2026-12-11",
+         45200.0
+        ],
+        [
+         "2026-12-15",
+         45250.0
+        ],
+        [
+         "2026-12-16",
+         46500.0
+        ],
+        [
+         "2026-12-18",
+         46600.0
+        ],
+        [
+         "2026-12-21",
+         47000.0
+        ],
+        [
+         "2026-12-22",
+         47050.0
         ]
        ]
       },
       {
-       "label": "VFG",
-       "value": 41800.0,
-       "change_pct": null,
+       "label": "VIC",
+       "value": 242200.0,
+       "change_pct": -0.33,
        "period": "24h",
        "points": [
         [
-         "2026-10-22",
-         41800.0
+         "2026-11-23",
+         245700.0
+        ],
+        [
+         "2026-11-25",
+         245400.0
+        ],
+        [
+         "2026-11-26",
+         230000.0
+        ],
+        [
+         "2026-11-27",
+         235000.0
+        ],
+        [
+         "2026-11-30",
+         230000.0
+        ],
+        [
+         "2026-12-01",
+         237000.0
+        ],
+        [
+         "2026-12-02",
+         237700.0
+        ],
+        [
+         "2026-12-03",
+         236000.0
+        ],
+        [
+         "2026-12-07",
+         237500.0
+        ],
+        [
+         "2026-12-08",
+         238500.0
+        ],
+        [
+         "2026-12-09",
+         245000.0
+        ],
+        [
+         "2026-12-10",
+         247500.0
+        ],
+        [
+         "2026-12-14",
+         245000.0
+        ],
+        [
+         "2026-12-15",
+         244400.0
+        ],
+        [
+         "2026-12-16",
+         243500.0
+        ],
+        [
+         "2026-12-17",
+         243800.0
+        ],
+        [
+         "2026-12-18",
+         243000.0
+        ],
+        [
+         "2026-12-21",
+         243500.0
+        ],
+        [
+         "2026-12-22",
+         242200.0
         ]
        ]
       },
       {
-       "label": "PLC",
-       "value": 21400.0,
-       "change_pct": null,
+       "label": "VHM",
+       "value": 53200.0,
+       "change_pct": -3.97,
        "period": "24h",
        "points": [
         [
-         "2026-10-22",
+         "2026-11-23",
+         61500.0
+        ],
+        [
+         "2026-11-25",
+         61100.0
+        ],
+        [
+         "2026-11-26",
+         59000.0
+        ],
+        [
+         "2026-11-27",
+         59100.0
+        ],
+        [
+         "2026-11-30",
+         58200.0
+        ],
+        [
+         "2026-12-01",
+         59000.0
+        ],
+        [
+         "2026-12-03",
+         55000.0
+        ],
+        [
+         "2026-12-07",
+         52900.0
+        ],
+        [
+         "2026-12-08",
+         52000.0
+        ],
+        [
+         "2026-12-09",
+         55000.0
+        ],
+        [
+         "2026-12-11",
+         54900.0
+        ],
+        [
+         "2026-12-14",
+         57800.0
+        ],
+        [
+         "2026-12-15",
+         58100.0
+        ],
+        [
+         "2026-12-16",
+         57000.0
+        ],
+        [
+         "2026-12-17",
+         55700.0
+        ],
+        [
+         "2026-12-18",
+         55400.0
+        ],
+        [
+         "2026-12-21",
+         53400.0
+        ],
+        [
+         "2026-12-22",
+         53200.0
+        ]
+       ]
+      },
+      {
+       "label": "VCB",
+       "value": 45550.0,
+       "change_pct": -2.46,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-23",
+         50300.0
+        ],
+        [
+         "2026-11-25",
+         50000.0
+        ],
+        [
+         "2026-11-26",
+         48950.0
+        ],
+        [
+         "2026-11-27",
+         49200.0
+        ],
+        [
+         "2026-11-30",
+         49700.0
+        ],
+        [
+         "2026-12-01",
+         50300.0
+        ],
+        [
+         "2026-12-02",
+         49500.0
+        ],
+        [
+         "2026-12-03",
+         49200.0
+        ],
+        [
+         "2026-12-04",
+         49800.0
+        ],
+        [
+         "2026-12-07",
+         49650.0
+        ],
+        [
+         "2026-12-08",
+         47700.0
+        ],
+        [
+         "2026-12-09",
+         49350.0
+        ],
+        [
+         "2026-12-10",
+         48650.0
+        ],
+        [
+         "2026-12-11",
+         48000.0
+        ],
+        [
+         "2026-12-14",
+         47800.0
+        ],
+        [
+         "2026-12-15",
+         47650.0
+        ],
+        [
+         "2026-12-16",
+         47250.0
+        ],
+        [
+         "2026-12-17",
+         46850.0
+        ],
+        [
+         "2026-12-18",
+         46700.0
+        ],
+        [
+         "2026-12-21",
+         45300.0
+        ],
+        [
+         "2026-12-22",
+         45550.0
+        ]
+       ]
+      },
+      {
+       "label": "CTG",
+       "value": 28600.0,
+       "change_pct": -3.05,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-23",
+         30350.0
+        ],
+        [
+         "2026-11-25",
+         30050.0
+        ],
+        [
+         "2026-11-26",
+         29400.0
+        ],
+        [
+         "2026-11-27",
+         29500.0
+        ],
+        [
+         "2026-11-30",
+         29950.0
+        ],
+        [
+         "2026-12-01",
+         30300.0
+        ],
+        [
+         "2026-12-02",
+         30350.0
+        ],
+        [
+         "2026-12-03",
+         30050.0
+        ],
+        [
+         "2026-12-04",
+         30100.0
+        ],
+        [
+         "2026-12-07",
+         30150.0
+        ],
+        [
+         "2026-12-08",
+         29750.0
+        ],
+        [
+         "2026-12-09",
+         29900.0
+        ],
+        [
+         "2026-12-10",
+         29700.0
+        ],
+        [
+         "2026-12-11",
+         29400.0
+        ],
+        [
+         "2026-12-14",
+         29450.0
+        ],
+        [
+         "2026-12-15",
+         29700.0
+        ],
+        [
+         "2026-12-16",
+         29800.0
+        ],
+        [
+         "2026-12-17",
+         29600.0
+        ],
+        [
+         "2026-12-18",
+         29500.0
+        ],
+        [
+         "2026-12-21",
+         28800.0
+        ],
+        [
+         "2026-12-22",
+         28600.0
+        ]
+       ]
+      },
+      {
+       "label": "BID",
+       "value": 24050.0,
+       "change_pct": -3.22,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-23",
+         30100.0
+        ],
+        [
+         "2026-11-25",
+         29800.0
+        ],
+        [
+         "2026-11-26",
+         29100.0
+        ],
+        [
+         "2026-11-27",
+         29350.0
+        ],
+        [
+         "2026-11-30",
+         30200.0
+        ],
+        [
+         "2026-12-02",
+         29900.0
+        ],
+        [
+         "2026-12-03",
+         29600.0
+        ],
+        [
+         "2026-12-04",
+         29900.0
+        ],
+        [
+         "2026-12-07",
+         29350.0
+        ],
+        [
+         "2026-12-08",
+         24500.0
+        ],
+        [
+         "2026-12-09",
+         25100.0
+        ],
+        [
+         "2026-12-10",
+         24750.0
+        ],
+        [
+         "2026-12-11",
+         24500.0
+        ],
+        [
+         "2026-12-14",
+         24300.0
+        ],
+        [
+         "2026-12-15",
+         24800.0
+        ],
+        [
+         "2026-12-16",
+         24550.0
+        ],
+        [
+         "2026-12-17",
+         24400.0
+        ],
+        [
+         "2026-12-18",
+         24850.0
+        ],
+        [
+         "2026-12-21",
+         24100.0
+        ],
+        [
+         "2026-12-22",
+         24050.0
+        ]
+       ]
+      },
+      {
+       "label": "TCB",
+       "value": 19400.0,
+       "change_pct": -3.96,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-23",
+         20750.0
+        ],
+        [
+         "2026-11-25",
+         20700.0
+        ],
+        [
+         "2026-11-26",
+         19650.0
+        ],
+        [
+         "2026-11-27",
+         20150.0
+        ],
+        [
+         "2026-11-30",
+         20350.0
+        ],
+        [
+         "2026-12-01",
+         21600.0
+        ],
+        [
+         "2026-12-02",
+         21200.0
+        ],
+        [
+         "2026-12-03",
+         21000.0
+        ],
+        [
+         "2026-12-04",
          21400.0
+        ],
+        [
+         "2026-12-07",
+         21100.0
+        ],
+        [
+         "2026-12-08",
+         20850.0
+        ],
+        [
+         "2026-12-09",
+         21050.0
+        ],
+        [
+         "2026-12-11",
+         21000.0
+        ],
+        [
+         "2026-12-15",
+         20950.0
+        ],
+        [
+         "2026-12-16",
+         20750.0
+        ],
+        [
+         "2026-12-17",
+         20400.0
+        ],
+        [
+         "2026-12-18",
+         20200.0
+        ],
+        [
+         "2026-12-21",
+         19450.0
+        ],
+        [
+         "2026-12-22",
+         19400.0
         ]
        ]
       },
       {
-       "label": "APH",
-       "value": 7110.0,
-       "change_pct": null,
+       "label": "VPB",
+       "value": 19200.0,
+       "change_pct": -2.78,
        "period": "24h",
        "points": [
         [
-         "2026-10-23",
-         7110.0
-        ]
-       ]
-      },
-      {
-       "label": "SCR",
-       "value": 4040.0,
-       "change_pct": null,
-       "period": "24h",
-       "points": [
+         "2026-11-23",
+         20450.0
+        ],
         [
-         "2026-10-26",
-         4040.0
-        ]
-       ]
-      },
-      {
-       "label": "C4G",
-       "value": 4900.0,
-       "change_pct": null,
-       "period": "24h",
-       "points": [
+         "2026-11-25",
+         20250.0
+        ],
         [
-         "2026-10-27",
-         4900.0
-        ]
-       ]
-      },
-      {
-       "label": "FCN",
-       "value": 11300.0,
-       "change_pct": null,
-       "period": "24h",
-       "points": [
+         "2026-11-26",
+         19700.0
+        ],
         [
-         "2026-11-12",
-         11300.0
-        ]
-       ]
-      },
-      {
-       "label": "SZG",
-       "value": 32500.0,
-       "change_pct": null,
-       "period": "24h",
-       "points": [
+         "2026-11-27",
+         20050.0
+        ],
         [
-         "2026-11-16",
-         32500.0
+         "2026-11-30",
+         20450.0
+        ],
+        [
+         "2026-12-01",
+         20700.0
+        ],
+        [
+         "2026-12-02",
+         20100.0
+        ],
+        [
+         "2026-12-03",
+         20200.0
+        ],
+        [
+         "2026-12-04",
+         20350.0
+        ],
+        [
+         "2026-12-07",
+         20150.0
+        ],
+        [
+         "2026-12-08",
+         19700.0
+        ],
+        [
+         "2026-12-09",
+         20200.0
+        ],
+        [
+         "2026-12-10",
+         20050.0
+        ],
+        [
+         "2026-12-11",
+         19800.0
+        ],
+        [
+         "2026-12-14",
+         19950.0
+        ],
+        [
+         "2026-12-15",
+         20100.0
+        ],
+        [
+         "2026-12-16",
+         19950.0
+        ],
+        [
+         "2026-12-17",
+         19950.0
+        ],
+        [
+         "2026-12-18",
+         19750.0
+        ],
+        [
+         "2026-12-21",
+         18900.0
+        ],
+        [
+         "2026-12-22",
+         19200.0
         ]
        ]
       }
@@ -3693,44 +4313,44 @@
      ],
      "rows": [
       [
-       "PHS",
-       9700.0,
-       -14.16
-      ],
-      [
        "DSP",
        15100.0,
        -13.71
       ],
       [
-       "DCL",
-       21450.0,
-       -13.33
+       "KLB",
+       25900.0,
+       13.1
       ],
       [
-       "SJG",
-       22200.0,
-       -11.9
+       "NVB",
+       15900.0,
+       -12.15
       ],
       [
        "PRT",
        7300.0,
        -10.98
+      ],
+      [
+       "SBH",
+       37500.0,
+       9.97
       ]
      ]
     }
    ],
    "text": [
-    "KOS: 7,220.0 (—)",
-    "VFG: 41,800.0 (—)",
-    "PLC: 21,400.0 (—)",
-    "APH: 7,110.0 (—)",
-    "SCR: 4,040.0 (—)",
-    "C4G: 4,900.0 (—)",
-    "FCN: 11,300.0 (—)",
-    "SZG: 32,500.0 (—)"
+    "AMY: 47.050 (—)",
+    "VIC: 242.200 (-0,33%)",
+    "VHM: 53.200 (-3,97%)",
+    "VCB: 45.550 (-2,46%)",
+    "CTG: 28.600 (-3,05%)",
+    "BID: 24.050 (-3,22%)",
+    "TCB: 19.400 (-3,96%)",
+    "VPB: 19.200 (-2,78%)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: SBH, VFC"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: VGR, BAB"
   },
   {
    "id": "interest",
@@ -3814,19 +4434,19 @@
      "rows": [
       [
        "US Federal Reserve",
-       "4.25%"
+       "4,25%"
       ],
       [
        "European Central Bank",
-       "2.65%"
+       null
       ],
       [
        "Bank of England",
-       "4.00%"
+       "4,00%"
       ],
       [
        "Bank of Japan",
-       "1.50%"
+       "1,50%"
       ],
       [
        "People's Bank of China",
@@ -3834,18 +4454,122 @@
       ],
       [
        "State Bank of Vietnam",
-       "4.50%"
+       "4,50%"
       ]
      ]
     }
    ],
    "text": [
-    "Sacombank: 6.5%",
-    "MB Bank: 6.3%",
-    "Techcombank: 6.25%",
-    "TPBank: 6.2%",
-    "VPBank: 6.2%",
-    "Vietcombank: 5.4%"
+    "Sacombank: 6,5%",
+    "MB Bank: 6,3%",
+    "Techcombank: 6,25%",
+    "TPBank: 6,2%",
+    "VPBank: 6,2%",
+    "Vietcombank: 5,4%"
+   ]
+  },
+  {
+   "id": "fuel",
+   "title": "Giá xăng dầu",
+   "icon": "⛽",
+   "ok": true,
+   "as_of": "2026-12-22 02:39",
+   "note": "Giá Vùng 1, đ/lít, thay đổi so với kỳ điều chỉnh trước",
+   "blocks": [
+    {
+     "type": "tiles",
+     "unit": "VND",
+     "items": [
+      {
+       "label": "Xăng E10 RON 95-V",
+       "value": 20340,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         20340
+        ]
+       ]
+      },
+      {
+       "label": "Xăng E10 RON 95-III",
+       "value": 18040,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         18040
+        ]
+       ]
+      },
+      {
+       "label": "Xăng E5 RON 92-II",
+       "value": 17340,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         17340
+        ]
+       ]
+      },
+      {
+       "label": "DO 0,001S-V",
+       "value": 24280,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         24280
+        ]
+       ]
+      },
+      {
+       "label": "DO 0,05S-II",
+       "value": 22180,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         22180
+        ]
+       ]
+      },
+      {
+       "label": "Dầu hỏa 2-K",
+       "value": 21690,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": null,
+       "points": [
+        [
+         "2026-12-22",
+         21690
+        ]
+       ]
+      }
+     ],
+     "step": true,
+     "good": "down"
+    }
+   ],
+   "text": [
+    "Xăng E10 RON 95-V: 20.340 đ (kỳ đầu)",
+    "Xăng E10 RON 95-III: 18.040 đ (kỳ đầu)",
+    "Xăng E5 RON 92-II: 17.340 đ (kỳ đầu)",
+    "DO 0,001S-V: 24.280 đ (kỳ đầu)",
+    "DO 0,05S-II: 22.180 đ (kỳ đầu)",
+    "Dầu hỏa 2-K: 21.690 đ (kỳ đầu)"
    ]
   },
   {
@@ -3883,14 +4607,6 @@
       ],
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
-       ],
-       "11.999.000",
-       -20.0
-      ],
-      [
-       [
         "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home)",
         "https://memoryzone.com.vn/laptop-msi-cyborg-15-max-c13we-422vn"
        ],
@@ -3907,13 +4623,22 @@
       ],
       [
        [
-        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
-        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+        "Laptop Acer Aspire Go 14 AI AG14-I71M-977M (Ultra 9-185H/ 16GB/ 512GB/ 14\" FHD+ IPS/ Win 11)",
+        "https://gearvn.com/products/laptop-acer-aspire-go-14-ai-ag14-i71m-977m-ultra-9-185h-16gb-512gb-14-fhd-ips-win-11"
        ],
-       "59.999.000",
-       -13.0
+       "23.890.000",
+       -11.5
+      ],
+      [
+       [
+        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort)",
+        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell-max-q"
+       ],
+       "489.900.000",
+       -9.3
       ]
-     ]
+     ],
+     "good": "down"
     },
     {
      "type": "table",
@@ -3973,21 +4698,22 @@
        "2.590.000",
        6.2
       ]
-     ]
+     ],
+     "good": "down"
     }
    ],
    "empty_text": null,
    "text": [
-    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25.5%)",
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20.0%)",
-    "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15.9%)",
-    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13.5%)",
-    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13.0%)",
-    "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19.1%)",
-    "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc): 20.990.000 (+13.5%)",
-    "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB: 16.990.000 (+6.3%)",
-    "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold: 1.679.000 (+6.3%)",
-    "Nguồn Máy Tính ASUS TUF Gaming 850W Gold EVO ATX 3.1 Black: 2.590.000 (+6.2%)"
+    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25,5%)",
+    "Laptop MSI Cyborg 15 Max C13WE-422VN (i7-13620H, RTX 5050 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 34.900.000 (-15,9%)",
+    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13,5%)",
+    "Laptop Acer Aspire Go 14 AI AG14-I71M-977M (Ultra 9-185H/ 16GB/ 512GB/ 14\" FHD+ IPS/ Win 11): 23.890.000 (-11,5%)",
+    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort): 489.900.000 (-9,3%)",
+    "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19,1%)",
+    "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc): 20.990.000 (+13,5%)",
+    "Card màn hình Gigabyte GeForce RTX 5060 Windforce Max OC 8GB: 16.990.000 (+6,3%)",
+    "Nguồn Máy Tính Antec G850 - 850w 80 Plus Gold: 1.679.000 (+6,3%)",
+    "Nguồn Máy Tính ASUS TUF Gaming 850W Gold EVO ATX 3.1 Black: 2.590.000 (+6,2%)"
    ]
   },
   {
@@ -4124,21 +4850,29 @@
        3,
        -0.23
       ]
-     ]
+     ],
+     "good": "down"
     }
    ],
    "text": [
-    "Apple iPhone 17 Pro Max 256GB: 31,990,000 (24hStore)",
-    "Apple iPhone 18 Pro 256GB: 36,590,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 39,490,000 (24hStore)",
-    "Apple iPhone Duo 256GB: 62,990,000 (24hStore)",
-    "Apple iPad Mini 7 2024 128GB: 13,790,000 (24hStore)",
-    "Apple iPhone 15 128GB: 19,490,000 (24hStore)",
-    "Apple iPhone 16 128GB: 21,490,000 (24hStore)",
-    "Apple iPhone 17 256GB: 26,290,000 (24hStore)",
-    "Apple iPhone 18 Pro Max 512GB: 45,990,000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3,890,000 (Di Động Việt)"
+    "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
+    "Apple iPhone 18 Pro 256GB: 36.590.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 39.490.000 (24hStore)",
+    "Apple iPhone Duo 256GB: 62.990.000 (24hStore)",
+    "Apple iPad Mini 7 2024 128GB: 13.790.000 (24hStore)",
+    "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
+    "Apple iPhone 16 128GB: 21.490.000 (24hStore)",
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 512GB: 45.990.000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3.890.000 (Di Động Việt)"
    ]
+  },
+  {
+   "id": "air",
+   "title": "Chất lượng không khí",
+   "icon": "🌫️",
+   "ok": false,
+   "reason": "chưa có lịch sử chất lượng không khí"
   }
  ]
 }
