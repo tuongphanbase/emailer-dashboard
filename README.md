@@ -62,6 +62,14 @@ The **Daily Summary** workflow (`.github/workflows/daily-summary.yml`) runs
 - **Every morning at 7:45 (Vietnam time)** it also sends one summary email
   with all of the above.
 
+Since 23/12/2026 five bots leave the daily prices to this email and send
+their own only for a big change: gold when a price moved 3% or more since
+its last email, interest rates when a rate changed, exchange rates when a
+currency moved 1% or more since its last email, VN stocks when VN-Index,
+HNX or UPCOM moved 2% or more on the day (once per index and day), and
+RAM/SSD/laptop prices when an item got 10% or more cheaper than in its last
+email. The thresholds are in each bot's send workflow.
+
 Secrets (Settings -> Secrets and variables -> Actions):
 
 - `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`, `SUMMARY_RECIPIENT`: for the email
