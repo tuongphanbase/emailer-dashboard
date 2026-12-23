@@ -1,0 +1,83 @@
+name: Bot Health
+
+# Every hour: email once when a bot's last two runs both failed (bot_health.py alert).
+# Sunday 11:00 UTC = 18:00 in Vietnam: the weekly status table (bot_health.py weekly).
+# The record of which failure streaks were already reported lives on the
+# bot-health-state branch, so main gets no commit per run.
+on:
+  schedule:
+    - cron: "37 * * * *"
+    - cron: "0 11 * * 0"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        options: [alert, weekly]
+        default: alert
+      send:
+        description: "Really send the email (off: only print it in the log)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # push the bot-health-state branch
+  actions: read
+  checks: read
+
+concurrency:
+  group: bot-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MODE: ${{ github.event.schedule == '0 11 * * 0' && 'weekly' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'alert') }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && !inputs.send && '--dry-run' || '' }}
+      HEALTH_STATE_FILE: state/bot_health.json
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch the record of reported failures
+        run: |
+          mkdir -p state
+          if git ls-remote --exit-code --heads origin bot-health-state >/dev/null 2>&1; then
+            git fetch --depth 1 origin bot-health-state
+            git show origin/bot-health-state:state/bot_health.json > state/bot_health.json 2>/dev/null \
+              || rm -f state/bot_health.json
+          fi
+
+      - name: Check the bots
+        env:
+          GH_READ_TOKEN: ${{ secrets.GH_READ_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SUMMARY_RECIPIENT: ${{ secrets.SUMMARY_RECIPIENT }}
+        run: python bot_health.py "$MODE" $DRY_RUN
+
+      - name: Save the record of reported failures
+        if: env.MODE == 'alert'
+        run: |
+          [ -f state/bot_health.json ] || exit 0
+          rm -rf /tmp/state-repo && mkdir /tmp/state-repo && cd /tmp/state-repo
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b bot-health-state
+          mkdir -p state && cp "$GITHUB_WORKSPACE/state/bot_health.json" state/
+          git add -A
+          git commit -q -m "Update bot health state - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -q --force origin bot-health-state

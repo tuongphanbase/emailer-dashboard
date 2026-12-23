@@ -78,6 +78,26 @@ charts. Charts fill in as history builds up.
 The email has the charts too: up to 4 rows per section with history, as
 inline PNGs drawn by `botchart.py` (Gmail removes SVG and scripts).
 
+## Failure alerts and the weekly report
+
+The **Bot Health** workflow (`.github/workflows/bot-health.yml`) runs
+`bot_health.py`:
+
+- **Every hour** (`alert`): when a bot's last two finished runs both failed,
+  it sends one short email to `SUMMARY_RECIPIENT`: which bot, since when and
+  why. A run counts as failed when GitHub marks it failed, or when the bot left
+  a `bot-status` error note (it got nothing and sent no email). Each failure
+  streak is emailed once; after a good run, the next streak is emailed again.
+  The record of reported streaks is on the `bot-health-state` branch.
+- **Sunday 18:00 Vietnam time** (`weekly`): one table for the last 7 days, per
+  bot: runs, failed runs, emails sent, runs where a source failed or blocked
+  the bot, and the latest such note. Emails sent are the `bot-sent` notices
+  that `botkit.send_email` leaves on each run, counted from 23/12/2026.
+
+Run it by hand from the Actions tab: pick `alert` or `weekly`; it only prints
+the email in the log unless you tick **send**. Same secrets as the morning
+email (`GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`, `SUMMARY_RECIPIENT`).
+
 ## Adding a data source
 
 Sources are listed in `config.json` → `summary_sources` and run in parallel.
