@@ -142,6 +142,7 @@
       "title": "Giá vàng",
       "icon": "🪙",
       "kind": "bot",
+      "pages": true,
       "description": "Giá vàng và bạc mỗi ngày qua email."
     },
     {
@@ -149,6 +150,7 @@
       "title": "Tỷ giá",
       "icon": "💱",
       "kind": "bot",
+      "pages": true,
       "description": "Tỷ giá ngoại tệ so với VND."
     },
     {
@@ -156,6 +158,7 @@
       "title": "Chứng khoán Việt Nam",
       "icon": "📈",
       "kind": "bot",
+      "pages": true,
       "description": "Giá cổ phiếu trong danh sách theo dõi."
     },
     {
@@ -163,6 +166,7 @@
       "title": "Lãi suất",
       "icon": "🏦",
       "kind": "bot",
+      "pages": true,
       "description": "Lãi suất tiết kiệm các ngân hàng và lãi suất điều hành."
     },
     {

@@ -137,7 +137,9 @@
         if(res.ok){ data = await res.json(); break; }
       }catch(e){}
     }
-    if(!data){ target.hidden = true; return; }  // no chart.json yet: the bot has not run since
+    // No chart.json yet (the bot has not run since): keep what the page put
+    // there, such as a line saying when the chart comes, or else hide it.
+    if(!data){ if(!target.children.length) target.hidden = true; return; }
     target.hidden = false;
     render(target, data, opts.title || 'Những ngày qua');
   }
