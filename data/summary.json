@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:19:51+00:00",
+ "generated_at": "2026-12-23T19:05:34+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -43,7 +43,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51271376904"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51363117556"
        ],
        11,
        0,
@@ -52,7 +52,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51218849104"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51310270533"
        ],
        13,
        0,
@@ -61,7 +61,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51259469439"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51344880587"
        ],
        10,
        0,
@@ -70,16 +70,16 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51300344075"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51387887026"
        ],
-       12,
+       11,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51239161242"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51402515761"
        ],
        11,
        0,
@@ -88,16 +88,16 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51300513633"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51387925629"
        ],
-       12,
+       11,
        0,
        "bình thường"
       ],
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51286262621"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51374829265"
        ],
        8,
        0,
@@ -115,7 +115,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51298828949"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51388511350"
        ],
        6,
        0,
@@ -124,7 +124,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51242189773"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51336554441"
        ],
        9,
        0,
@@ -147,9 +147,9 @@
     "gold-price-emailer: bình thường (0/11 lỗi)",
     "tech-price-mailer: bình thường (0/13 lỗi)",
     "house-price-emailer: bình thường (0/10 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/12 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/11 lỗi)",
     "interest-rate-emailer: bình thường (0/11 lỗi)",
-    "currency-rate-emailer: bình thường (0/12 lỗi)",
+    "currency-rate-emailer: bình thường (0/11 lỗi)",
     "fuel-price-emailer: bình thường (0/8 lỗi)",
     "air-quality-emailer: bình thường (0/6 lỗi)",
     "apps-gone-free-emailer: bình thường (0/6 lỗi)",
@@ -1145,7 +1145,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-23 16:41",
+   "as_of": "2026-12-23 23:57",
    "blocks": [
     {
      "type": "tiles",
@@ -3647,10 +3647,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-23",
-         245700.0
-        ],
-        [
          "2026-11-25",
          245400.0
         ],
@@ -3735,10 +3731,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-23",
-         61500.0
-        ],
-        [
          "2026-11-25",
          61100.0
         ],
@@ -3818,10 +3810,6 @@
        "change_pct": -1.21,
        "period": "24h",
        "points": [
-        [
-         "2026-11-23",
-         50300.0
-        ],
         [
          "2026-11-25",
          50000.0
@@ -3909,111 +3897,11 @@
        ]
       },
       {
-       "label": "CTG",
-       "value": 28500.0,
-       "change_pct": -0.35,
-       "period": "24h",
-       "points": [
-        [
-         "2026-11-23",
-         30350.0
-        ],
-        [
-         "2026-11-25",
-         30050.0
-        ],
-        [
-         "2026-11-26",
-         29400.0
-        ],
-        [
-         "2026-11-27",
-         29500.0
-        ],
-        [
-         "2026-11-30",
-         29950.0
-        ],
-        [
-         "2026-12-01",
-         30300.0
-        ],
-        [
-         "2026-12-02",
-         30350.0
-        ],
-        [
-         "2026-12-03",
-         30050.0
-        ],
-        [
-         "2026-12-04",
-         30100.0
-        ],
-        [
-         "2026-12-07",
-         30150.0
-        ],
-        [
-         "2026-12-08",
-         29750.0
-        ],
-        [
-         "2026-12-09",
-         29900.0
-        ],
-        [
-         "2026-12-10",
-         29700.0
-        ],
-        [
-         "2026-12-11",
-         29400.0
-        ],
-        [
-         "2026-12-14",
-         29450.0
-        ],
-        [
-         "2026-12-15",
-         29700.0
-        ],
-        [
-         "2026-12-16",
-         29800.0
-        ],
-        [
-         "2026-12-17",
-         29600.0
-        ],
-        [
-         "2026-12-18",
-         29500.0
-        ],
-        [
-         "2026-12-21",
-         28800.0
-        ],
-        [
-         "2026-12-22",
-         28650.0
-        ],
-        [
-         "2026-12-23",
-         28500.0
-        ]
-       ]
-      },
-      {
        "label": "BID",
        "value": 23150.0,
        "change_pct": -3.74,
        "period": "24h",
        "points": [
-        [
-         "2026-11-23",
-         30100.0
-        ],
         [
          "2026-11-25",
          29800.0
@@ -4097,15 +3985,95 @@
        ]
       },
       {
+       "label": "TCB",
+       "value": 19150.0,
+       "change_pct": -1.29,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-25",
+         20700.0
+        ],
+        [
+         "2026-11-26",
+         19650.0
+        ],
+        [
+         "2026-11-27",
+         20150.0
+        ],
+        [
+         "2026-11-30",
+         20350.0
+        ],
+        [
+         "2026-12-01",
+         21600.0
+        ],
+        [
+         "2026-12-02",
+         21200.0
+        ],
+        [
+         "2026-12-03",
+         21000.0
+        ],
+        [
+         "2026-12-04",
+         21400.0
+        ],
+        [
+         "2026-12-07",
+         21100.0
+        ],
+        [
+         "2026-12-08",
+         20850.0
+        ],
+        [
+         "2026-12-09",
+         21050.0
+        ],
+        [
+         "2026-12-11",
+         21000.0
+        ],
+        [
+         "2026-12-15",
+         20950.0
+        ],
+        [
+         "2026-12-16",
+         20750.0
+        ],
+        [
+         "2026-12-17",
+         20400.0
+        ],
+        [
+         "2026-12-18",
+         20200.0
+        ],
+        [
+         "2026-12-21",
+         19450.0
+        ],
+        [
+         "2026-12-22",
+         19400.0
+        ],
+        [
+         "2026-12-23",
+         19150.0
+        ]
+       ]
+      },
+      {
        "label": "VPB",
        "value": 18900.0,
        "change_pct": -1.56,
        "period": "24h",
        "points": [
-        [
-         "2026-11-23",
-         20450.0
-        ],
         [
          "2026-11-25",
          20250.0
@@ -4193,94 +4161,74 @@
        ]
       },
       {
-       "label": "HPG",
-       "value": 18900.0,
-       "change_pct": -2.07,
+       "label": "VPL",
+       "value": 94000.0,
+       "change_pct": 4.91,
        "period": "24h",
        "points": [
         [
-         "2026-11-23",
-         20400.0
-        ],
-        [
          "2026-11-25",
-         20050.0
+         97000.0
         ],
         [
          "2026-11-26",
-         19600.0
+         93600.0
         ],
         [
          "2026-11-27",
-         19900.0
+         94500.0
         ],
         [
          "2026-11-30",
-         20050.0
-        ],
-        [
-         "2026-12-01",
-         20300.0
-        ],
-        [
-         "2026-12-02",
-         20050.0
-        ],
-        [
-         "2026-12-03",
-         20100.0
-        ],
-        [
-         "2026-12-04",
-         20000.0
+         95300.0
         ],
         [
          "2026-12-07",
-         20100.0
+         96000.0
         ],
         [
          "2026-12-08",
-         19700.0
+         97200.0
         ],
         [
          "2026-12-09",
-         20000.0
+         101900.0
         ],
         [
          "2026-12-10",
-         20200.0
+         103100.0
         ],
         [
          "2026-12-11",
-         19800.0
+         101000.0
         ],
         [
          "2026-12-15",
-         20100.0
+         99400.0
         ],
         [
          "2026-12-16",
-         19900.0
+         96200.0
         ],
         [
          "2026-12-17",
-         19900.0
+         92300.0
         ],
         [
          "2026-12-18",
-         19800.0
+         91000.0
         ],
         [
          "2026-12-21",
-         19350.0
+         88800.0
         ],
         [
          "2026-12-22",
-         19250.0
+         90500.0
         ],
         [
          "2026-12-23",
-         18900.0
+         94000.0
         ]
        ]
       },
@@ -4290,10 +4238,6 @@
        "change_pct": 3.94,
        "period": "24h",
        "points": [
-        [
-         "2026-11-23",
-         132800.0
-        ],
         [
          "2026-11-25",
          130000.0
@@ -4428,10 +4372,10 @@
     "VIC: 240.200 (-0,83%)",
     "VHM: 51.700 (-2,82%)",
     "VCB: 45.000 (-1,21%)",
-    "CTG: 28.500 (-0,35%)",
     "BID: 23.150 (-3,74%)",
+    "TCB: 19.150 (-1,29%)",
     "VPB: 18.900 (-1,56%)",
-    "HPG: 18.900 (-2,07%)",
+    "VPL: 94.000 (+4,91%)",
     "MCH: 118.700 (+3,94%)"
    ],
    "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: VGR"
@@ -4471,6 +4415,11 @@
        5.4
       ],
       [
+       "MB Bank",
+       6.3,
+       6.2
+      ],
+      [
        "Techcombank",
        6.25,
        6.25
@@ -4494,11 +4443,6 @@
        "VietinBank",
        5.4,
        5.4
-      ],
-      [
-       "HDBank",
-       5.3,
-       5.2
       ]
      ]
     },
@@ -4546,10 +4490,10 @@
    "text": [
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
+    "MB Bank: 6,3%",
     "Techcombank: 6,25%",
     "TPBank: 5,5%",
-    "Vietcombank: 5,4%",
-    "BIDV: 5,4%"
+    "Vietcombank: 5,4%"
    ]
   },
   {
@@ -4578,6 +4522,10 @@
         [
          "2026-12-23",
          20340
+        ],
+        [
+         "2026-12-24",
+         20340
         ]
        ]
       },
@@ -4594,6 +4542,10 @@
         ],
         [
          "2026-12-23",
+         18040
+        ],
+        [
+         "2026-12-24",
          18040
         ]
        ]
@@ -4612,6 +4564,10 @@
         [
          "2026-12-23",
          17340
+        ],
+        [
+         "2026-12-24",
+         17340
         ]
        ]
       },
@@ -4628,6 +4584,10 @@
         ],
         [
          "2026-12-23",
+         24280
+        ],
+        [
+         "2026-12-24",
          24280
         ]
        ]
@@ -4646,6 +4606,10 @@
         [
          "2026-12-23",
          22180
+        ],
+        [
+         "2026-12-24",
+         22180
         ]
        ]
       },
@@ -4662,6 +4626,10 @@
         ],
         [
          "2026-12-23",
+         21690
+        ],
+        [
+         "2026-12-24",
          21690
         ]
        ]
