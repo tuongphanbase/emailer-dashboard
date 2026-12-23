@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:26:11+00:00",
+ "generated_at": "2026-12-23T01:27:43+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -79,16 +79,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51092186859"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51213874381"
        ],
-       7,
+       8,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51034949848"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51149352033"
        ],
        13,
        0,
@@ -97,7 +97,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51127263850"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51188413531"
        ],
        8,
        0,
@@ -106,7 +106,7 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51109864347"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51176666024"
        ],
        7,
        0,
@@ -124,7 +124,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51117653059"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51184175859"
        ],
        7,
        0,
@@ -133,7 +133,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51065365348"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51188084013"
        ],
        11,
        0,
@@ -148,7 +148,7 @@
     "vn-stock-price-emailer: Check sources lỗi lúc 13:45 22/12 (1/13 lỗi)",
     "interest-rate-emailer: Check sources lỗi lúc 13:49 22/12 (1/16 lỗi)",
     "reddit-top-post-emailer: chạy xong nhưng báo lỗi: Reddit RSS feed refused (0/12 lỗi)",
-    "gold-price-emailer: bình thường (0/7 lỗi)",
+    "gold-price-emailer: bình thường (0/8 lỗi)",
     "tech-price-mailer: bình thường (0/13 lỗi)",
     "currency-rate-emailer: bình thường (0/8 lỗi)",
     "fuel-price-emailer: bình thường (0/7 lỗi)",
@@ -162,7 +162,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -471,6 +471,10 @@
         [
          "2026-12-22",
          134500000
+        ],
+        [
+         "2026-12-23",
+         134500000
         ]
        ]
       },
@@ -775,6 +779,10 @@
         ],
         [
          "2026-12-22",
+         134500000
+        ],
+        [
+         "2026-12-23",
          134500000
         ]
        ]
@@ -1081,6 +1089,10 @@
         [
          "2026-12-22",
          134500000
+        ],
+        [
+         "2026-12-23",
+         134500000
         ]
        ]
       }
@@ -1107,17 +1119,17 @@
       [
        "SJC",
        134500000,
-       -0.74
+       0.0
       ],
       [
        "PNJ",
        134500000,
-       -0.74
+       0.0
       ],
       [
        "DOJI",
        134500000,
-       -0.74
+       0.0
       ]
      ]
     }
@@ -1133,7 +1145,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-23 00:47",
+   "as_of": "2026-12-23 05:38",
    "blocks": [
     {
      "type": "tiles",
@@ -4474,7 +4486,7 @@
       ],
       [
        "European Central Bank",
-       "2,65%"
+       null
       ],
       [
        "Bank of England",
@@ -4509,7 +4521,7 @@
    "title": "Giá xăng dầu",
    "icon": "⛽",
    "ok": true,
-   "as_of": "2026-12-22 23:29",
+   "as_of": "2026-12-23 04:39",
    "note": "Giá Vùng 1, đ/lít, thay đổi so với kỳ điều chỉnh trước",
    "blocks": [
     {
@@ -4517,11 +4529,96 @@
      "unit": "VND",
      "items": [
       {
+       "label": "Xăng E10 RON 95-V",
+       "value": 20340,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": 0.0,
+       "points": [
+        [
+         "2026-12-22",
+         20340
+        ],
+        [
+         "2026-12-23",
+         20340
+        ]
+       ]
+      },
+      {
+       "label": "Xăng E10 RON 95-III",
+       "value": 18040,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": 0.0,
+       "points": [
+        [
+         "2026-12-22",
+         18040
+        ],
+        [
+         "2026-12-23",
+         18040
+        ]
+       ]
+      },
+      {
+       "label": "Xăng E5 RON 92-II",
+       "value": 17340,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": 0.0,
+       "points": [
+        [
+         "2026-12-22",
+         17340
+        ],
+        [
+         "2026-12-23",
+         17340
+        ]
+       ]
+      },
+      {
+       "label": "DO 0,001S-V",
+       "value": 24280,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": 0.0,
+       "points": [
+        [
+         "2026-12-22",
+         24280
+        ],
+        [
+         "2026-12-23",
+         24280
+        ]
+       ]
+      },
+      {
+       "label": "DO 0,05S-II",
+       "value": 22180,
+       "period": "so với kỳ trước",
+       "note": "kỳ đầu",
+       "change_pct": 0.0,
+       "points": [
+        [
+         "2026-12-22",
+         22180
+        ],
+        [
+         "2026-12-23",
+         22180
+        ]
+       ]
+      },
+      {
        "label": "Dầu hỏa 2-K",
        "value": 21690,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": null,
+       "change_pct": 0.0,
        "points": [
         [
          "2026-12-22",
@@ -4530,91 +4627,6 @@
         [
          "2026-12-23",
          21690
-        ]
-       ]
-      },
-      {
-       "label": "Xăng E10 RON 95 mức 5",
-       "value": 20340,
-       "period": "so với kỳ trước",
-       "note": "kỳ đầu",
-       "change_pct": null,
-       "points": [
-        [
-         "2026-12-22",
-         20340
-        ],
-        [
-         "2026-12-23",
-         20340
-        ]
-       ]
-      },
-      {
-       "label": "Xăng E10 RON 95 mức 3",
-       "value": 18040,
-       "period": "so với kỳ trước",
-       "note": "kỳ đầu",
-       "change_pct": null,
-       "points": [
-        [
-         "2026-12-22",
-         18040
-        ],
-        [
-         "2026-12-23",
-         18040
-        ]
-       ]
-      },
-      {
-       "label": "Xăng E5 RON 92 mức 2",
-       "value": 17340,
-       "period": "so với kỳ trước",
-       "note": "kỳ đầu",
-       "change_pct": null,
-       "points": [
-        [
-         "2026-12-22",
-         17340
-        ],
-        [
-         "2026-12-23",
-         17340
-        ]
-       ]
-      },
-      {
-       "label": "Dầu DO 0,001S mức 5",
-       "value": 24280,
-       "period": "so với kỳ trước",
-       "note": "kỳ đầu",
-       "change_pct": null,
-       "points": [
-        [
-         "2026-12-22",
-         24280
-        ],
-        [
-         "2026-12-23",
-         24280
-        ]
-       ]
-      },
-      {
-       "label": "Dầu DO 0,05S mức 2",
-       "value": 22180,
-       "period": "so với kỳ trước",
-       "note": "kỳ đầu",
-       "change_pct": null,
-       "points": [
-        [
-         "2026-12-22",
-         22180
-        ],
-        [
-         "2026-12-23",
-         22180
         ]
        ]
       }
@@ -4624,12 +4636,12 @@
     }
    ],
    "text": [
-    "Dầu hỏa 2-K: 21.690 đ (kỳ đầu)",
-    "Xăng E10 RON 95 mức 5: 20.340 đ (kỳ đầu)",
-    "Xăng E10 RON 95 mức 3: 18.040 đ (kỳ đầu)",
-    "Xăng E5 RON 92 mức 2: 17.340 đ (kỳ đầu)",
-    "Dầu DO 0,001S mức 5: 24.280 đ (kỳ đầu)",
-    "Dầu DO 0,05S mức 2: 22.180 đ (kỳ đầu)"
+    "Xăng E10 RON 95-V: 20.340 đ (+0%)",
+    "Xăng E10 RON 95-III: 18.040 đ (+0%)",
+    "Xăng E5 RON 92-II: 17.340 đ (+0%)",
+    "DO 0,001S-V: 24.280 đ (+0%)",
+    "DO 0,05S-II: 22.180 đ (+0%)",
+    "Dầu hỏa 2-K: 21.690 đ (+0%)"
    ]
   },
   {
@@ -4781,7 +4793,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-22 07:08",
+   "as_of": "2026-12-22 19:43",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -4817,8 +4829,18 @@
        ],
        31990000,
        "24hStore",
-       7,
+       8,
        0.0
+      ],
+      [
+       [
+        "Apple iPhone Duo Apple 256GB",
+        "https://bachlongmobile.com/products/iphone-duo-256gb-chinh-hang-zpa/"
+       ],
+       61990000,
+       "Bạch Long Mobile",
+       8,
+       -1.59
       ],
       [
        [
@@ -4842,13 +4864,23 @@
       ],
       [
        [
-        "Apple iPhone Duo 256GB",
-        "https://24hstore.vn/iphone-duo/iphone-duo-256gb-p12570"
+        "Samsung Galaxy Tab A11 64GB",
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
        ],
-       62990000,
+       3450000,
        "24hStore",
-       6,
+       5,
        0.0
+      ],
+      [
+       [
+        "Xiaomi Redmi Note 17 128GB",
+        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
+       ],
+       4290000,
+       "24hStore",
+       5,
+       -3.6
       ],
       [
        [
@@ -4857,17 +4889,17 @@
        ],
        26290000,
        "24hStore",
-       5,
+       4,
        5.2
       ],
       [
        [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
+        "Apple iPhone 17 Pro 256GB",
+        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
        ],
-       3450000,
+       29490000,
        "24hStore",
-       5,
+       4,
        0.0
       ],
       [
@@ -4889,26 +4921,6 @@
        "Di Động Việt",
        4,
        -0.23
-      ],
-      [
-       [
-        "Xiaomi Redmi Note 17 128GB",
-        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
-       ],
-       4290000,
-       "24hStore",
-       4,
-       -3.6
-      ],
-      [
-       [
-        "Apple iPad Mini 7 2024 128GB",
-        "https://24hstore.vn/ipad-mini-7/ipad-mini-7-wifi-2024-128gb-p11204"
-       ],
-       13790000,
-       "24hStore",
-       3,
-       0.0
       ]
      ],
      "good": "down"
@@ -4916,15 +4928,15 @@
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
+    "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 36.590.000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39.490.000 (24hStore)",
-    "Apple iPhone Duo 256GB: 62.990.000 (24hStore)",
-    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
     "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
-    "Apple iPhone 18 Pro Max 512GB: 45.990.000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3.890.000 (Di Động Việt)",
     "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
-    "Apple iPad Mini 7 2024 128GB: 13.790.000 (24hStore)"
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
+    "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 512GB: 45.990.000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3.890.000 (Di Động Việt)"
    ]
   },
   {
