@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:35:44+00:00",
+ "generated_at": "2026-12-24T18:53:17+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,7 +37,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51548386461"
        ],
-       24,
+       26,
        1,
        "Tests lỗi lúc 15:44 24/12"
       ],
@@ -53,7 +53,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51537738909"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51613310660"
        ],
        7,
        0,
@@ -62,9 +62,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51483847891"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51568186218"
        ],
-       10,
+       11,
        0,
        "bình thường"
       ],
@@ -80,7 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51551537680"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51626928801"
        ],
        7,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51502110280"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51638532902"
        ],
        8,
        0,
@@ -98,7 +98,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51551555014"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51626930355"
        ],
        7,
        0,
@@ -107,7 +107,7 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51543752016"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51618488881"
        ],
        6,
        0,
@@ -125,7 +125,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51505074262"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51589396672"
        ],
        9,
        0,
@@ -144,10 +144,10 @@
     }
    ],
    "text": [
-    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/24 lỗi)",
+    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/26 lỗi)",
     "apps-gone-free-emailer: Check sources lỗi lúc 13:17 24/12 (1/6 lỗi)",
     "gold-price-emailer: bình thường (0/7 lỗi)",
-    "tech-price-mailer: bình thường (0/10 lỗi)",
+    "tech-price-mailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/7 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
@@ -1158,7 +1158,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-24 16:04",
+   "as_of": "2026-12-24 23:41",
    "blocks": [
     {
      "type": "tiles",
@@ -4602,6 +4602,10 @@
         [
          "2026-12-24",
          20930
+        ],
+        [
+         "2026-12-25",
+         20930
         ]
        ]
       },
@@ -4622,6 +4626,10 @@
         ],
         [
          "2026-12-24",
+         18630
+        ],
+        [
+         "2026-12-25",
          18630
         ]
        ]
@@ -4644,6 +4652,10 @@
         [
          "2026-12-24",
          17900
+        ],
+        [
+         "2026-12-25",
+         17900
         ]
        ]
       },
@@ -4664,6 +4676,10 @@
         ],
         [
          "2026-12-24",
+         24450
+        ],
+        [
+         "2026-12-25",
          24450
         ]
        ]
@@ -4686,6 +4702,10 @@
         [
          "2026-12-24",
          22350
+        ],
+        [
+         "2026-12-25",
+         22350
         ]
        ]
       },
@@ -4706,6 +4726,10 @@
         ],
         [
          "2026-12-24",
+         22020
+        ],
+        [
+         "2026-12-25",
          22020
         ]
        ]
@@ -4812,11 +4836,27 @@
      "rows": [
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "14.999.000",
+       25.0
+      ],
+      [
+       [
         "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2",
         "https://hoanghapc.vn/ram-ddr4-hiksemi-armor-16gb-3200mhz-black"
        ],
        "2.800.000",
        19.1
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "68.969.000",
+       15.0
       ],
       [
        [
@@ -4828,27 +4868,11 @@
       ],
       [
        [
-        "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc)",
-        "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-15-al15-53p-56qh-nx.dg3sv.001.html"
-       ],
-       "20.990.000",
-       13.5
-      ],
-      [
-       [
         "ASUS ExpertBook P3 PM3606CHA-MB0082W",
         "https://thinkpro.vn/laptop/asus-expertbook-p3-pm3606cha-mb0082w"
        ],
        "25.590.000",
        4.5
-      ],
-      [
-       [
-        "Mainboard MSI PRO H610M-S WIFI DDR4",
-        "https://memoryzone.com.vn/mainboard-msi-pro-h610m-s-wifi-ddr4"
-       ],
-       "2.100.000",
-       2.4
       ]
      ],
      "good": "down"
@@ -4861,11 +4885,11 @@
     "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18: 6.000.000 (-14,3%)",
     "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13,5%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort): 489.900.000 (-9,3%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 14.999.000 (+25%)",
     "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19,1%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 68.969.000 (+15%)",
     "RAM DDR5 TEAMGROUP T-CREATE EXPERT 128GB 6400MHz (2x64GB) BLACK: 80.000.000 (+14,3%)",
-    "Laptop Acer Aspire Lite 15 AL15-53P-56QH NX.DG3SV.001 (Intel Core 5 processor 120U | 8GB | 512GB | Intel UHD | 15.6 inch FHD 60Hz | Win 11 | Bạc): 20.990.000 (+13,5%)",
-    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)",
-    "Mainboard MSI PRO H610M-S WIFI DDR4: 2.100.000 (+2,4%)"
+    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)"
    ]
   },
   {
