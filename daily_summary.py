@@ -9,6 +9,9 @@ and email a single morning digest.
 
     python daily_summary.py send
         -> builds the summary email from data/summary.json and sends it
+    python daily_summary.py send --if-due
+        -> sends only if today's email has not gone out yet and it is 7:00 or
+           later (local time); data/summary_sent.json remembers the day sent
 
     python daily_summary.py preview
         -> writes the email to email_preview.html without sending it
@@ -246,10 +249,38 @@ def build_email(summary):
 <a href="{escape(dashboard)}prices.html" style="color:#3B5BDB;">Giá hôm nay</a></p>
 </div></body></html>"""
     subject = f"Tổng hợp buổi sáng - {now.strftime('%d/%m/%Y')}"
+    alerts = [s["alert"] for s in summary.get("sections", []) if s.get("ok") and s.get("alert")]
+    if alerts:  # a bot failing run after run shows in the inbox, not only inside
+        subject += " - " + "; ".join(alerts)
     return subject, html, "\n".join([subject, ""] + text + [f"Biểu đồ: {dashboard}"]), images
 
 
-def cmd_send():
+SENT_FILE = os.path.join("data", "summary_sent.json")
+SEND_FROM_HOUR = 7  # the morning email goes out on the first run from 7:00, local time
+
+
+def due_today(now=None):
+    """True when the morning email for today (local time) is due and not sent
+    yet. GitHub runs scheduled workflows hours late or not at all, so every
+    scheduled run asks this instead of trusting one fixed cron time: the
+    first run from SEND_FROM_HOUR on sends, the rest of the day skip."""
+    now = now or datetime.now(TZ)
+    sent = botkit.load_json(SENT_FILE, default=None) or {}
+    return now.hour >= SEND_FROM_HOUR and sent.get("date") != now.date().isoformat()
+
+
+def mark_sent(now=None):
+    now = now or datetime.now(TZ)
+    os.makedirs(os.path.dirname(SENT_FILE), exist_ok=True)
+    botkit.save_json(SENT_FILE, {"date": now.date().isoformat(), "at": now.isoformat(timespec="seconds")})
+
+
+def cmd_send(if_due=False):
+    if if_due and not due_today():
+        sent = botkit.load_json(SENT_FILE, default=None) or {}
+        print(f"Not sending: already sent today ({sent.get('at')})" if sent.get("date") == datetime.now(TZ).date().isoformat()
+              else f"Not sending: the morning email goes out from {SEND_FROM_HOUR}:00.")
+        return
     sender, app_password, recipient = botkit.require_env(
         "GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "SUMMARY_RECIPIENT")
 
@@ -259,21 +290,25 @@ def cmd_send():
 
     msg = botkit.build_email(subject, sender, recipient, text, html, charset="utf-8", inline_images=images)
     botkit.send_email(msg, sender, app_password)
+    mark_sent()
     print(f"Sent to {recipient}!")
 
 
 def main():
-    if len(sys.argv) != 2 or sys.argv[1] not in ("collect", "send", "preview", "sources"):
-        print("Usage: python daily_summary.py [collect|send|preview|sources]", file=sys.stderr)
+    args = sys.argv[1:]
+    if_due = "--if-due" in args
+    args = [a for a in args if a != "--if-due"]
+    if len(args) != 1 or args[0] not in ("collect", "send", "preview", "sources") or (if_due and args[0] != "send"):
+        print("Usage: python daily_summary.py [collect|send [--if-due]|preview|sources]", file=sys.stderr)
         sys.exit(1)
-    if sys.argv[1] == "sources":
+    if args[0] == "sources":
         for name, reg in SOURCES.items():
             doc = (reg["fn"].__doc__ or "").strip().splitlines()
             print(f"{name:12} {reg['title']}" + (f"  — {doc[0]}" if doc else ""))
-    elif sys.argv[1] == "collect":
+    elif args[0] == "collect":
         cmd_collect()
-    elif sys.argv[1] == "send":
-        cmd_send()
+    elif args[0] == "send":
+        cmd_send(if_due)
     else:  # write the email to email_preview.html without sending
         with open(SUMMARY_FILE, encoding="utf-8") as f:
             _, html, _, images = build_email(json.load(f))

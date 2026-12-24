@@ -8,7 +8,7 @@ import os
 import sys
 import tempfile
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -82,13 +82,18 @@ def fake_runs(repo, since, owner=None):
     return RUNS.get(repo, [_run("Main", WORKFLOWS[repo], "success")])
 
 
+def no_streak(owner, repo):
+    return []
+
+
 class Sources(unittest.TestCase):
     def setUp(self):
-        self._orig = summary_sources.fetch_file
+        self._orig = summary_sources.fetch_file, summary_sources.failure_streak
         summary_sources.fetch_file = fake_fetch
+        summary_sources.failure_streak = no_streak
 
     def tearDown(self):
-        summary_sources.fetch_file = self._orig
+        summary_sources.fetch_file, summary_sources.failure_streak = self._orig
 
     def run_source(self, name, **opt):
         return summary_core.SOURCES[name]["fn"](opt)
@@ -195,6 +200,50 @@ class Sources(unittest.TestCase):
         self.assertEqual(names.index("reddit-top-post-emailer"), 3)  # after failures and never-run bots, before healthy ones
         self.assertTrue(s["note"].startswith("4 bot"))
 
+    def test_health_puts_a_failure_streak_first_and_in_the_subject(self):
+        def streak(owner, repo):
+            if repo["name"] != "air-quality-emailer":
+                return []
+            return [(_run("Send", "x.yml", "success", "2026-12-23T03:19:03Z"), "Không đọc được AQI của Hà Nội."),
+                    (_run("Send", "x.yml", "failure", "2026-12-22T03:19:03Z"), None)]
+        orig = summary_sources.fetch_runs
+        summary_sources.fetch_runs, summary_sources.failure_streak = fake_runs, streak
+        try:
+            s = self.run_source("health")
+        finally:
+            summary_sources.fetch_runs = orig
+        first = s["blocks"][0]["rows"][0]
+        self.assertEqual(first[0][0], "air-quality-emailer")
+        self.assertIn("lỗi 2 lần liền, lần gần nhất 10:19 23/12: Không đọc được AQI", first[3])
+        self.assertEqual(s["alert"], "1 bot lỗi 2 lần liền trở lên")
+        self.assertTrue(s["note"].startswith("1 bot lỗi 2 lần liền trở lên · 4 bot cần xem lại"))
+        subject, _, _, _ = daily_summary.build_email({"sections": [{"id": "health", "title": "Bot", **s}]})
+        self.assertTrue(subject.endswith(" - 1 bot lỗi 2 lần liền trở lên"))
+
+    def test_one_failed_run_is_not_a_streak(self):
+        orig = summary_sources.fetch_runs
+        summary_sources.fetch_runs = fake_runs
+        summary_sources.failure_streak = lambda owner, repo: (
+            [(_run("Send", "x.yml", "failure"), None)] if repo["name"] == "air-quality-emailer" else [])
+        try:
+            s = self.run_source("health")
+        finally:
+            summary_sources.fetch_runs = orig
+        self.assertIsNone(s["alert"])
+        self.assertNotIn("lần liền", " ".join(r[3] for r in s["blocks"][0]["rows"]))
+
+    def test_health_survives_an_unreadable_streak(self):
+        def broken(owner, repo):
+            raise RuntimeError("HTTP 502")
+        orig = summary_sources.fetch_runs
+        summary_sources.fetch_runs, summary_sources.failure_streak = fake_runs, broken
+        try:
+            s = self.run_source("health")
+        finally:
+            summary_sources.fetch_runs = orig
+        self.assertTrue(s["ok"])
+        self.assertIsNone(s["alert"])
+
     def test_health_survives_an_unreadable_repo(self):
         orig = summary_sources.fetch_runs
         summary_sources.fetch_runs = lambda repo, since, owner=None: fake_runs("broken-repo", since)
@@ -296,13 +345,13 @@ class ConfigAndEmail(unittest.TestCase):
         self.assertEqual([e["id"] for e in entries], ["health"] + daily_summary.DEFAULT_SOURCES)
 
     def test_email_renders_every_block(self):
-        orig, orig_runs = summary_sources.fetch_file, summary_sources.fetch_runs
-        summary_sources.fetch_file, summary_sources.fetch_runs = fake_fetch, fake_runs
+        orig = summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak
+        summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak = fake_fetch, fake_runs, no_streak
         try:
             sections = [daily_summary.run_source({**e, "fn": summary_core.SOURCES[e["source"]]["fn"]})
                         for e in daily_summary.load_source_config(os.path.join(ROOT, "config.json"))]
         finally:
-            summary_sources.fetch_file, summary_sources.fetch_runs = orig, orig_runs
+            summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak = orig
         sections.append({"id": "x", "title": "Broken", "ok": False, "reason": "lỗi: boom"})
         subject, html, text, _ = daily_summary.build_email({"sections": sections})
         self.assertIn("Tổng hợp buổi sáng", subject)
@@ -325,6 +374,42 @@ class ConfigAndEmail(unittest.TestCase):
         self.assertIn('src="cid:chart-gold"', html)
         self.assertNotIn("chart-stocks", html)
         self.assertIn("SJC: 110 đ, ▲ +10,0% so với 01/12", text)
+
+
+class MorningSend(unittest.TestCase):
+    """The first scheduled run from 7:00 sends; the rest of the day skip."""
+
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self._orig = daily_summary.SENT_FILE
+        daily_summary.SENT_FILE = os.path.join(self.dir.name, "data", "summary_sent.json")
+
+    def tearDown(self):
+        daily_summary.SENT_FILE = self._orig
+        self.dir.cleanup()
+
+    def at(self, day, hour, minute=0):
+        return datetime(2026, 12, day, hour, minute, tzinfo=daily_summary.TZ)
+
+    def test_not_before_seven(self):
+        self.assertFalse(daily_summary.due_today(self.at(24, 6, 59)))
+        self.assertTrue(daily_summary.due_today(self.at(24, 7, 0)))
+
+    def test_once_a_day_however_late(self):
+        self.assertTrue(daily_summary.due_today(self.at(24, 13, 42)))  # the scheduler ran 6 hours late
+        daily_summary.mark_sent(self.at(24, 13, 42))
+        self.assertFalse(daily_summary.due_today(self.at(24, 16, 0)))
+        self.assertFalse(daily_summary.due_today(self.at(24, 23, 59)))
+        self.assertFalse(daily_summary.due_today(self.at(25, 6, 0)))
+        self.assertTrue(daily_summary.due_today(self.at(25, 7, 30)))
+
+    def test_send_if_due_skips_without_touching_gmail(self):
+        daily_summary.mark_sent()
+        daily_summary.cmd_send(if_due=True)  # would fail on the missing Gmail settings if it tried
+
+    def test_the_seeded_file_marks_the_day_already_sent(self):
+        sent = json.load(open(os.path.join(ROOT, "data", "summary_sent.json"), encoding="utf-8"))
+        self.assertRegex(sent["date"], r"^\d{4}-\d{2}-\d{2}$")
 
 
 if __name__ == "__main__":

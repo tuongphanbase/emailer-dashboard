@@ -59,8 +59,14 @@ The **Daily Summary** workflow (`.github/workflows/daily-summary.yml`) runs
 - **Every 3 hours** it collects the latest data from the emailer repos (gold,
   exchange rates, VN stocks, interest rates, fuel, RAM/SSD/laptop and phone
   prices, air quality) into `data/summary.json`. The dashboard pages draw it.
-- **Every morning at 7:45 (Vietnam time)** it also sends one summary email
-  with all of the above.
+- **Every morning from 7:00 (Vietnam time)** it also sends one summary email
+  with all of the above. GitHub often starts scheduled runs hours late, so
+  several morning times are scheduled and the first run from 7:00 sends
+  (`daily_summary.py send --if-due`); `data/summary_sent.json` remembers the
+  day, so later runs skip. A manual run with "send_email" ticked always sends.
+- The email's "Tình trạng các bot" section lists first any bot whose last
+  2 or more runs failed in a row (the same rule as `bot_health.py`, looking
+  past the last 24 hours), and the subject then says how many.
 
 Since 23/12/2026 five bots leave the daily prices to this email and send
 their own only for a big change: gold when a price moved 3% or more since

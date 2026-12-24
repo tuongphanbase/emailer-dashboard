@@ -49,6 +49,32 @@ def _bot_warning(name, owner):
     return status if status and status not in QUIET_STATUSES else None
 
 
+STREAK = 2  # failed runs in a row that bot_health.py emails about
+
+
+def failure_streak(owner, repo):
+    """The bot's newest main-workflow runs that failed in a row, newest first,
+    as [(run, why)], judged the way bot_health.py judges them (a red run, or a
+    green run whose bot left a "bot-status" error note). Stops at the first
+    run that did not fail, so a healthy bot costs two or three API calls."""
+    import bot_health  # imported here: it needs requests, which the tests patch out
+    if not repo.get("workflow"):
+        return []
+    bot = {"name": repo["name"], "workflow": repo["workflow"]}
+    streak = []
+    for run in bot_health.finished_runs(owner, bot):
+        failed, why = bot_health.verdict(run, bot_health.run_notes(owner, bot["name"], run))
+        if not failed:
+            break
+        streak.append((run, why))
+    return streak
+
+
+def _shorten(text, limit=160):
+    text = " ".join(str(text).split())
+    return text if len(text) <= limit else text[:limit - 1].rstrip() + "…"
+
+
 @source("health", "Tình trạng các bot", icon="🩺")
 def health(opt):
     """Every workflow run of the bots in config.json -> "repos" over the last
@@ -60,7 +86,7 @@ def health(opt):
         cfg = json.load(f)
     owner = cfg.get("owner")
     since = datetime.now(timezone.utc) - timedelta(hours=hours)
-    rows, bad, errors = [], 0, []
+    rows, bad, errors, streaks = [], 0, [], 0
     for repo in cfg.get("repos", []):
         name = repo["name"]
         try:
@@ -71,6 +97,24 @@ def health(opt):
             continue
         failed = [r for r in runs if r.get("conclusion") in ("failure", "timed_out", "startup_failure")]
         main_runs = [r for r in runs if r.get("path", "").endswith("/" + repo.get("workflow", ""))]
+        try:
+            # Looks past the last `hours` too: a bot that fails every run but
+            # runs rarely is the one this line is for.
+            streak = failure_streak(owner, repo)
+        except Exception as e:  # noqa: BLE001  (the 24-hour view still stands)
+            print(f"  health: could not read {name}'s failure streak ({e})")
+            streak = []
+        if len(streak) >= STREAK:
+            run, why = streak[0]
+            count = f"{len(streak)}+" if len(streak) >= 10 else str(len(streak))
+            status = f"lỗi {count} lần liền, lần gần nhất {_local_time(run.get('created_at'))}"
+            if why:
+                status += f": {_shorten(why)}"
+            link = run.get("html_url") or f"https://github.com/{owner}/{name}/actions"
+            rows.append((-1, [[name, link], len(runs), len(failed), status]))
+            bad += 1
+            streaks += 1
+            continue
         if failed:
             latest = failed[0]
             status = f"{latest.get('name', '')} lỗi lúc {_local_time(latest.get('created_at'))}"
@@ -89,7 +133,10 @@ def health(opt):
         rows.append((rank, [[name, link], len(runs), len(failed), status]))
     rows = [r for _, r in sorted(rows, key=lambda x: x[0])]
     note = (f"{bad} bot cần xem lại" if bad else "Tất cả bot chạy bình thường") + f" · {hours} giờ qua"
-    return {"ok": bool(rows) and len(errors) < len(rows), "note": note,
+    alert = f"{streaks} bot lỗi {STREAK} lần liền trở lên" if streaks else None
+    if alert:
+        note = f"{alert} · {note}"
+    return {"ok": bool(rows) and len(errors) < len(rows), "note": note, "alert": alert,
             "blocks": [table([col("Bot", "link"), col("Lượt chạy", "num"), col("Lỗi", "num"), col("Tình trạng")], rows)],
             "text": [f"{r[0][0]}: {r[3]} ({r[2] or 0}/{r[1] or 0} lỗi)" for r in rows]}
 

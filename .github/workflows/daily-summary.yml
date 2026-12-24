@@ -4,8 +4,16 @@ on:
   schedule:
     # Refresh the dashboard data every 3 hours.
     - cron: "17 */3 * * *"
-    # Morning summary email: 00:45 UTC = 7:45 AM in Vietnam (UTC+7).
-    - cron: "45 0 * * *"
+    # Morning summary email: from 00:05 UTC = 7:05 AM in Vietnam (UTC+7).
+    # GitHub starts scheduled runs hours late or drops them, so several
+    # morning times are listed; every scheduled run asks
+    # `daily_summary.py send --if-due`, and only the first one from 7:00
+    # (Vietnam time) each day sends (data/summary_sent.json remembers it).
+    - cron: "5 0 * * *"
+    - cron: "35 0 * * *"
+    - cron: "5 1 * * *"
+    - cron: "35 1 * * *"
+    - cron: "5 2 * * *"
   workflow_dispatch:
     inputs:
       send_email:
@@ -27,7 +35,9 @@ jobs:
     timeout-minutes: 10
     env:
       HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' }}
-      SEND: ${{ github.event.schedule == '45 0 * * *' || (github.event_name == 'workflow_dispatch' && inputs.send_email) }}
+      # Scheduled runs send only when the morning email is due (see above);
+      # a manual run with "send_email" ticked always sends.
+      SEND: ${{ github.event_name == 'schedule' && 'if-due' || (github.event_name == 'workflow_dispatch' && inputs.send_email && 'always' || 'no') }}
     steps:
       - name: Check out repo
         uses: actions/checkout@v7
@@ -53,26 +63,29 @@ jobs:
           GITHUB_OWNER: ${{ github.repository_owner }}
         run: python daily_summary.py collect
 
-      - name: Save data for the dashboard charts
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/summary.json
-          if ! git diff --cached --quiet; then
-            git commit -q -m "Update summary data [skip ci]"
-            git pull -q --rebase origin "$GITHUB_REF_NAME"
-            git push -q origin "HEAD:$GITHUB_REF_NAME"
-          fi
-
       - name: Warn that the Gmail secrets are missing
-        if: env.SEND == 'true' && env.HAS_GMAIL != 'true'
+        if: env.SEND != 'no' && env.HAS_GMAIL != 'true'
         run: echo "::warning::GMAIL_ADDRESS / GMAIL_APP_PASSWORD secrets are not set, so no email was sent. Add them in Settings -> Secrets and variables -> Actions."
 
       - name: Send summary email
-        if: env.SEND == 'true' && env.HAS_GMAIL == 'true'
+        if: env.SEND != 'no' && env.HAS_GMAIL == 'true'
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           SUMMARY_RECIPIENT: ${{ secrets.SUMMARY_RECIPIENT }}
           GITHUB_OWNER: ${{ github.repository_owner }}
-        run: python daily_summary.py send
+        run: python daily_summary.py send ${{ env.SEND == 'if-due' && '--if-due' || '' }}
+
+      - name: Save data for the dashboard charts
+        # Also after a failed send, so the dashboard data is never lost.
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/summary.json
+          if [ -f data/summary_sent.json ]; then git add data/summary_sent.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update summary data [skip ci]"
+            git pull -q --rebase origin "$GITHUB_REF_NAME"
+            git push -q origin "HEAD:$GITHUB_REF_NAME"
+          fi
