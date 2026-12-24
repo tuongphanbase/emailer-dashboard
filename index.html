@@ -26,6 +26,7 @@
 .nav-item.price .dot{background:var(--cat-price);}
 .nav-item.finance .dot{background:var(--cat-finance);}
 .nav-item.social .dot{background:var(--cat-social);}
+.nav-item.life .dot{background:var(--cat-life);}
 .nav-item.active{background:var(--brand-tint);color:var(--brand);font-weight:600;}
 .nav-item .count{margin-left:auto;font-size:12px;color:var(--text-tertiary);font-variant-numeric:tabular-nums;}
 .nav-item.active .count{color:var(--brand);}
@@ -94,6 +95,7 @@
 .cat.price .dot{background:var(--cat-price);}
 .cat.finance .dot{background:var(--cat-finance);}
 .cat.social .dot{background:var(--cat-social);}
+.cat.life .dot{background:var(--cat-life);}
 
 .history{display:flex;gap:2px;align-items:flex-end;height:16px;}
 .history i{display:block;width:8px;height:16px;border-radius:1px;background:var(--border);}
@@ -164,6 +166,7 @@
         <a class="nav-item price" data-filter="price"><span class="dot"></span>Giá<span class="count" id="countPrice">—</span></a>
         <a class="nav-item finance" data-filter="finance"><span class="dot"></span>Tài chính<span class="count" id="countFinance">—</span></a>
         <a class="nav-item social" data-filter="social"><span class="dot"></span>Mạng xã hội<span class="count" id="countSocial">—</span></a>
+        <a class="nav-item life" data-filter="life"><span class="dot"></span>Đời sống<span class="count" id="countLife">—</span></a>
       </nav>
     </section>
 
@@ -198,6 +201,7 @@
       <button class="tab" data-filter="price">Giá</button>
       <button class="tab" data-filter="finance">Tài chính</button>
       <button class="tab" data-filter="social">Mạng xã hội</button>
+      <button class="tab" data-filter="life">Đời sống</button>
     </div>
 
     <div class="table-card">
@@ -267,7 +271,7 @@ let OWNER, REPOS;
 let currentFilter = localStorage.getItem('fleet_filter') || 'all';
 let searchQuery = localStorage.getItem('fleet_search') || '';
 
-const CATEGORY_LABELS = { price: 'Giá', finance: 'Tài chính', social: 'Mạng xã hội' };
+const CATEGORY_LABELS = { price: 'Giá', finance: 'Tài chính', social: 'Mạng xã hội', life: 'Đời sống' };
 
 const board    = document.getElementById('board');
 const tokInput = document.getElementById('tok');
@@ -437,12 +441,13 @@ document.querySelectorAll('.th-sort').forEach(th => {
    Sidebar / overview numbers
    ============================================================ */
 function updateSidebarCounts(){
-  const counts = { price: 0, finance: 0, social: 0 };
+  const counts = { price: 0, finance: 0, social: 0, life: 0 };
   REPOS.forEach(r => { if(counts[r.category] !== undefined) counts[r.category]++; });
   document.getElementById('countAll').textContent = REPOS.length;
   document.getElementById('countPrice').textContent = counts.price;
   document.getElementById('countFinance').textContent = counts.finance;
   document.getElementById('countSocial').textContent = counts.social;
+  document.getElementById('countLife').textContent = counts.life;
 }
 
 function refreshStats(){

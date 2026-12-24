@@ -24,6 +24,7 @@
   --cat-price:    #3B5BDB;
   --cat-finance:  #0F7B6C;
   --cat-social:   #B4540A;
+  --cat-life:     #7048B6;
 
   --radius-sm: 4px;
   --radius-md: 6px;
@@ -61,6 +62,7 @@ html[data-theme="dark"]{
   --cat-price:    #8497F0;
   --cat-finance:  #3DBFA9;
   --cat-social:   #E39A55;
+  --cat-life:     #B197E8;
 
   --focus-ring: rgba(132,151,240,.25);
 }

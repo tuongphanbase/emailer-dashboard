@@ -43,6 +43,7 @@
     },
     {
       "name": "air-quality-emailer",
+      "category": "life",
       "workflow": "send-air-quality.yml"
     },
     {
