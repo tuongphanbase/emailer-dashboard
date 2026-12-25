@@ -8,8 +8,11 @@ its status, the last email it sent, and a button to run it now.
 1. The list of bots is in `config.json`. Add, remove or rename bots there;
    `index.html` never needs editing. Each entry has:
    - `name`: the repo name
-   - `category`: `price`, `finance` or `social`
+   - `category`: `price`, `finance`, `social` or `life`
    - `workflow`: the workflow file name in that repo's `.github/workflows/`
+   - `every_days` (optional): for a bot that doesn't run daily, e.g. `7` for
+     law-news-emailer, which runs on Monday mornings. The morning email then
+     calls it "không chạy lần nào" only after that many days plus one.
 2. Publish with GitHub Pages: Settings -> Pages -> Source: `main` branch,
    `/` root. The page will be at
    https://tuongphanbase.github.io/emailer-dashboard/

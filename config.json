@@ -60,6 +60,12 @@
       "name": "reddit-top-post-emailer",
       "category": "social",
       "workflow": "send-reddit.yml"
+    },
+    {
+      "name": "law-news-emailer",
+      "category": "life",
+      "workflow": "weekly-bulletin.yml",
+      "every_days": 7
     }
   ],
   "summary_sources": [
@@ -197,6 +203,13 @@
       "icon": "📰",
       "kind": "bot",
       "description": "Bài nhiều điểm nhất trên trang đầu Hacker News, gửi mỗi sáng."
+    },
+    {
+      "repo": "law-news-emailer",
+      "title": "Văn bản pháp luật mới",
+      "icon": "⚖️",
+      "kind": "bot",
+      "description": "Sáng thứ Hai: luật, nghị định, thông tư mới và các mốc hiệu lực sắp tới."
     }
   ]
 }

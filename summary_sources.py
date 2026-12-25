@@ -80,23 +80,31 @@ def health(opt):
     """Every workflow run of the bots in config.json -> "repos" over the last
     `hours` (default 24): one row per repo, failing repos first. This replaces
     GitHub's one-email-per-failed-run notices with one line a day.
+    A repo with "every_days" in config.json (a weekly bot has 7) counts as
+    "không chạy lần nào" only when its main workflow has not run in that many
+    days plus one; the run and failure counts still cover `hours`.
     Options: hours."""
     hours = int(opt.get("hours", 24))
     with open(CONFIG_FILE, encoding="utf-8") as f:
         cfg = json.load(f)
     owner = cfg.get("owner")
-    since = datetime.now(timezone.utc) - timedelta(hours=hours)
+    now = datetime.now(timezone.utc)
+    since = now - timedelta(hours=hours)
     rows, bad, errors, streaks = [], 0, [], 0
     for repo in cfg.get("repos", []):
         name = repo["name"]
+        every_days = int(repo.get("every_days") or 0)
+        look_since = min(since, now - timedelta(days=every_days + 1)) if every_days else since
         try:
-            runs = [r for r in fetch_runs(name, since, owner=owner) if r.get("status") == "completed"]
+            seen = [r for r in fetch_runs(name, look_since, owner=owner) if r.get("status") == "completed"]
         except Exception as e:  # one repo the API refuses must not hide the rest
             errors.append(name)
             rows.append((2, [[name, f"https://github.com/{owner}/{name}/actions"], None, None, f"không đọc được ({e})"]))
             continue
+        since_iso = since.strftime("%Y-%m-%dT%H:%M:%SZ")
+        runs = [r for r in seen if (r.get("created_at") or "") >= since_iso] if every_days else seen
         failed = [r for r in runs if r.get("conclusion") in ("failure", "timed_out", "startup_failure")]
-        main_runs = [r for r in runs if r.get("path", "").endswith("/" + repo.get("workflow", ""))]
+        main_runs = [r for r in seen if r.get("path", "").endswith("/" + repo.get("workflow", ""))]
         try:
             # Looks past the last `hours` too: a bot that fails every run but
             # runs rarely is the one this line is for.
@@ -130,6 +138,9 @@ def health(opt):
             bad += 1
         else:
             status, link, rank = "bình thường", main_runs[0].get("html_url") or "", 3
+            if every_days and not [r for r in main_runs if r in runs]:
+                every = "tuần" if every_days == 7 else f"{every_days} ngày"
+                status += f" (chạy mỗi {every}, lần gần nhất {_local_time(main_runs[0].get('created_at'))})"
         rows.append((rank, [[name, link], len(runs), len(failed), status]))
     rows = [r for _, r in sorted(rows, key=lambda x: x[0])]
     note = (f"{bad} bot cần xem lại" if bad else "Tất cả bot chạy bình thường") + f" · {hours} giờ qua"

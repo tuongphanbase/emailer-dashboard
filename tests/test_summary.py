@@ -8,7 +8,7 @@ import os
 import sys
 import tempfile
 import unittest
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -182,6 +182,39 @@ class Sources(unittest.TestCase):
         self.assertIn("không chạy", rows[names.index("gold-price-emailer")][3])
         self.assertTrue(all("bình thường" in r[3] for r in rows[3:]))
         self.assertTrue(s["note"].startswith("3 bot"))
+
+    def test_health_gives_a_weekly_bot_a_week_before_it_counts_as_not_running(self):
+        now = datetime.now(timezone.utc)
+        iso = lambda d: (now - d).strftime("%Y-%m-%dT%H:%M:%SZ")
+        law = "law-news-emailer"
+        self.assertEqual(json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))["repos"][-1]["every_days"], 7)
+
+        def runs_since(law_runs):
+            def fetch(repo, since, owner=None):
+                if repo != law:
+                    return fake_runs(repo, since)
+                stamp = since.strftime("%Y-%m-%dT%H:%M:%SZ")
+                return [r for r in law_runs if r["created_at"] >= stamp]
+            return fetch
+
+        orig = summary_sources.fetch_runs
+        try:
+            # Ran three days ago (Monday), nothing since: fine, and not counted in the 24 hours.
+            summary_sources.fetch_runs = runs_since([
+                _run("Tests", "tests.yml", "success", iso(timedelta(hours=2))),
+                _run("Weekly law bulletin", WORKFLOWS[law], "success", iso(timedelta(days=3)))])
+            rows = self.run_source("health")["blocks"][0]["rows"]
+            row = next(r for r in rows if r[0][0] == law)
+            self.assertEqual(row[1:3], [1, 0])
+            self.assertIn("bình thường (chạy mỗi tuần, lần gần nhất", row[3])
+            # Last ran nine days ago: a missed week.
+            summary_sources.fetch_runs = runs_since([
+                _run("Weekly law bulletin", WORKFLOWS[law], "success", iso(timedelta(days=9)))])
+            rows = self.run_source("health")["blocks"][0]["rows"]
+            row = next(r for r in rows if r[0][0] == law)
+            self.assertIn("không chạy", row[3])
+        finally:
+            summary_sources.fetch_runs = orig
 
     def test_health_flags_a_bot_that_ran_but_did_not_send(self):
         orig = summary_sources.fetch_runs, summary_sources.fetch_file
