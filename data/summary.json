@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:53:38+00:00",
+ "generated_at": "2026-12-25T07:37:08+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,16 +37,16 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51548386461"
        ],
-       25,
+       23,
        1,
        "Tests lỗi lúc 15:44 24/12"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51698140807"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51748045959"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -55,16 +55,16 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51701914231"
        ],
-       11,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51651028134"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51743839466"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
@@ -73,7 +73,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51705766941"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
@@ -82,7 +82,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51713145553"
        ],
-       8,
+       5,
        0,
        "bình thường"
       ],
@@ -91,7 +91,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51705753456"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
@@ -100,14 +100,14 @@
         "fuel-price-emailer",
         "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51699951334"
        ],
-       6,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51738399633"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51743580693"
        ],
        8,
        0,
@@ -118,7 +118,7 @@
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51707051687"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -127,16 +127,16 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51719371741"
        ],
-       9,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51533680567"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51747872099"
        ],
-       5,
+       3,
        0,
        "bình thường"
       ]
@@ -144,18 +144,18 @@
     }
    ],
    "text": [
-    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/25 lỗi)",
-    "gold-price-emailer: bình thường (0/7 lỗi)",
-    "tech-price-mailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/7 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/7 lỗi)",
-    "interest-rate-emailer: bình thường (0/8 lỗi)",
-    "currency-rate-emailer: bình thường (0/7 lỗi)",
-    "fuel-price-emailer: bình thường (0/6 lỗi)",
+    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/23 lỗi)",
+    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/7 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/8 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/6 lỗi)",
-    "9gag-meme-emailer: bình thường (0/9 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/5 lỗi)"
+    "apps-gone-free-emailer: bình thường (0/5 lỗi)",
+    "9gag-meme-emailer: bình thường (0/7 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/3 lỗi)"
    ]
   },
   {
@@ -4941,7 +4941,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-24 19:19",
+   "as_of": "2026-12-25 07:04",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -4973,22 +4973,22 @@
       [
        [
         "Apple iPhone 17 Pro Max 256GB",
-        "https://hoanghamobile.com/dien-thoai/iphone-17-pro-max"
+        "https://24hstore.vn/iphone-17-pro-max/iphone-17-pro-max-256gb-p11584"
        ],
-       33088000,
-       "Hoàng Hà Mobile",
-       7,
-       3.43
+       31990000,
+       "24hStore",
+       8,
+       0.0
       ],
       [
        [
         "Apple iPhone 18 Pro Max 256GB",
-        "https://clickbuy.com.vn/iphone-18-pro-max.html"
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
        ],
-       39990000,
-       "Clickbuy",
-       7,
-       1.27
+       39490000,
+       "24hStore",
+       8,
+       0.0
       ],
       [
        [
@@ -4997,18 +4997,28 @@
        ],
        61990000,
        "Bạch Long Mobile",
-       7,
+       8,
        -1.59
       ],
       [
        [
         "Apple iPhone 18 Pro 256GB",
-        "https://clickbuy.com.vn/iphone-18-pro.html"
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
        ],
-       37790000,
-       "Clickbuy",
+       36590000,
+       "24hStore",
+       7,
+       -1.08
+      ],
+      [
+       [
+        "Samsung Galaxy Tab A11 64GB",
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
+       ],
+       3450000,
+       "24hStore",
        6,
-       2.16
+       0.0
       ],
       [
        [
@@ -5022,13 +5032,13 @@
       ],
       [
        [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
+        "Xiaomi Redmi Note 17 128GB",
+        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
        ],
-       3506000,
-       "Hoàng Hà Mobile",
+       4290000,
+       "24hStore",
        5,
-       1.62
+       0.0
       ],
       [
        [
@@ -5042,49 +5052,39 @@
       ],
       [
        [
-        "Samsung Galaxy S26 Ultra 256GB",
-        "https://didongviet.vn/dien-thoai/samsung-galaxy-s26-ultra.html?sku=CMH978S1310-PP-DDVNew"
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
        ],
-       28490000,
-       "Di Động Việt",
+       26290000,
+       "24hStore",
        4,
-       -1.72
+       0.0
       ],
       [
        [
-        "Samsung Galaxy Tab S10 FE 128GB",
-        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-s10-fe"
+        "Apple iPhone 17 Pro 256GB",
+        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
        ],
-       10790000,
-       "Hoàng Hà Mobile",
+       29490000,
+       "24hStore",
        4,
-       -4.43
-      ],
-      [
-       [
-        "Samsung Galaxy Z Fold8 256GB",
-        "https://didongviet.vn/dien-thoai/samsung-galaxy-z-fold8.html?sku=CMH1049S1381-Graphite-DDVNew"
-       ],
-       39190000,
-       "Di Động Việt",
-       4,
-       -0.25
+       0.0
       ]
      ],
      "good": "down"
     }
    ],
    "text": [
-    "Apple iPhone 17 Pro Max 256GB: 33.088.000 (Hoàng Hà Mobile)",
-    "Apple iPhone 18 Pro Max 256GB: 39.990.000 (Clickbuy)",
+    "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 39.490.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
-    "Apple iPhone 18 Pro 256GB: 37.790.000 (Clickbuy)",
+    "Apple iPhone 18 Pro 256GB: 36.590.000 (24hStore)",
+    "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
     "Samsung Galaxy A08 64GB: 3.890.000 (Di Động Việt)",
-    "Samsung Galaxy Tab A11 64GB: 3.506.000 (Hoàng Hà Mobile)",
+    "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
     "Apple iPad Air M4 11 128GB: 18.490.000 (Di Động Việt)",
-    "Samsung Galaxy S26 Ultra 256GB: 28.490.000 (Di Động Việt)",
-    "Samsung Galaxy Tab S10 FE 128GB: 10.790.000 (Hoàng Hà Mobile)",
-    "Samsung Galaxy Z Fold8 256GB: 39.190.000 (Di Động Việt)"
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
+    "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)"
    ]
   },
   {
