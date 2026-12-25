@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:43:38+00:00",
+ "generated_at": "2026-12-25T06:53:38+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "2 bot cần xem lại · 24 giờ qua",
+   "note": "1 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -43,15 +43,6 @@
       ],
       [
        [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51525208218"
-       ],
-       6,
-       1,
-       "Check sources lỗi lúc 13:17 24/12"
-      ],
-      [
-       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51698140807"
        ],
@@ -73,7 +64,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51651028134"
        ],
-       9,
+       7,
        0,
        "bình thường"
       ],
@@ -116,7 +107,16 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51716501544"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51738399633"
+       ],
+       8,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51707051687"
        ],
        6,
        0,
@@ -145,15 +145,15 @@
    ],
    "text": [
     "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/25 lỗi)",
-    "apps-gone-free-emailer: Check sources lỗi lúc 13:17 24/12 (1/6 lỗi)",
     "gold-price-emailer: bình thường (0/7 lỗi)",
     "tech-price-mailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/7 lỗi)",
     "vn-stock-price-emailer: bình thường (0/7 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
     "currency-rate-emailer: bình thường (0/7 lỗi)",
     "fuel-price-emailer: bình thường (0/6 lỗi)",
-    "air-quality-emailer: bình thường (0/6 lỗi)",
+    "air-quality-emailer: bình thường (0/8 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/6 lỗi)",
     "9gag-meme-emailer: bình thường (0/9 lỗi)",
     "reddit-top-post-emailer: bình thường (0/5 lỗi)"
    ]
