@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:47:25+00:00",
+ "generated_at": "2026-12-25T10:44:54+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
+   "note": "1 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,6 +34,15 @@
      "rows": [
       [
        [
+        "law-news-emailer",
+        "https://github.com/tuongphanbase/law-news-emailer/actions/runs/51766650937"
+       ],
+       21,
+       4,
+       "So sánh luật trước và sau sửa lỗi lúc 16:57 25/12"
+      ],
+      [
+       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51748045959"
        ],
@@ -53,9 +62,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51699853408"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51768460915"
        ],
-       13,
+       9,
        0,
        "bình thường"
       ],
@@ -73,16 +82,16 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51757090519"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51713145553"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51768612058"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -91,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51757080483"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -116,7 +125,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51707051687"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51761801178"
        ],
        5,
        0,
@@ -134,9 +143,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51757430107"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51765041074"
        ],
-       7,
+       11,
        0,
        "bình thường"
       ]
@@ -144,18 +153,19 @@
     }
    ],
    "text": [
+    "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/21 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/13 lỗi)",
+    "house-price-emailer: bình thường (0/9 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
-    "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/7 lỗi)"
+    "reddit-top-post-emailer: bình thường (0/11 lỗi)"
    ]
   },
   {
