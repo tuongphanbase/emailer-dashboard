@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:04:09+00:00",
+ "generated_at": "2026-12-25T08:47:25+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,15 +34,6 @@
      "rows": [
       [
        [
-        "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51548386461"
-       ],
-       20,
-       1,
-       "Tests lỗi lúc 15:44 24/12"
-      ],
-      [
-       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51748045959"
        ],
@@ -61,6 +52,15 @@
       ],
       [
        [
+        "house-price-emailer",
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51699853408"
+       ],
+       13,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51743839466"
        ],
@@ -71,9 +71,9 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51705766941"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51757090519"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -89,9 +89,9 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51705753456"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51757080483"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -100,7 +100,7 @@
         "fuel-price-emailer",
         "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51750806568"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -134,9 +134,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51749911637"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51757430107"
        ],
-       5,
+       7,
        0,
        "bình thường"
       ]
@@ -144,18 +144,18 @@
     }
    ],
    "text": [
-    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/20 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
+    "house-price-emailer: bình thường (0/13 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/6 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/5 lỗi)"
+    "reddit-top-post-emailer: bình thường (0/7 lỗi)"
    ]
   },
   {
@@ -1170,7 +1170,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-25 08:59",
+   "as_of": "2026-12-25 15:42",
    "blocks": [
     {
      "type": "tiles",
@@ -1179,7 +1179,7 @@
       {
        "label": "USD",
        "value": 25987.81,
-       "change_pct": -0.32,
+       "change_pct": -0.22,
        "period": "24h",
        "points": [
         [
@@ -1495,7 +1495,7 @@
       {
        "label": "EUR",
        "value": 27816.11,
-       "change_pct": -0.31,
+       "change_pct": 0.02,
        "period": "24h",
        "points": [
         [
@@ -1811,7 +1811,7 @@
       {
        "label": "JPY",
        "value": 160.48,
-       "change_pct": -0.5,
+       "change_pct": -0.29,
        "period": "24h",
        "points": [
         [
@@ -2127,7 +2127,7 @@
       {
        "label": "CNY",
        "value": 3885.33,
-       "change_pct": 0.03,
+       "change_pct": 0.12,
        "period": "24h",
        "points": [
         [
@@ -2443,7 +2443,7 @@
       {
        "label": "KRW",
        "value": 19.47,
-       "change_pct": -0.11,
+       "change_pct": 0.04,
        "period": "24h",
        "points": [
         [
@@ -2759,7 +2759,7 @@
       {
        "label": "GBP",
        "value": 33218.31,
-       "change_pct": -0.38,
+       "change_pct": 0.01,
        "period": "24h",
        "points": [
         [
@@ -3075,7 +3075,7 @@
       {
        "label": "SGD",
        "value": 20004.2,
-       "change_pct": -0.2,
+       "change_pct": -0.06,
        "period": "24h",
        "points": [
         [
@@ -3391,7 +3391,7 @@
       {
        "label": "AUD",
        "value": 16936.15,
-       "change_pct": -0.08,
+       "change_pct": 0.06,
        "period": "24h",
        "points": [
         [
@@ -3708,14 +3708,14 @@
     }
    ],
    "text": [
-    "USD: 25.987,81 (-0,32%)",
-    "EUR: 27.816,11 (-0,31%)",
-    "JPY: 160,48 (-0,5%)",
-    "CNY: 3.885,33 (+0,03%)",
-    "KRW: 19,47 (-0,11%)",
-    "GBP: 33.218,31 (-0,38%)",
-    "SGD: 20.004,2 (-0,2%)",
-    "AUD: 16.936,15 (-0,08%)"
+    "USD: 25.987,81 (-0,22%)",
+    "EUR: 27.816,11 (+0,02%)",
+    "JPY: 160,48 (-0,29%)",
+    "CNY: 3.885,33 (+0,12%)",
+    "KRW: 19,47 (+0,04%)",
+    "GBP: 33.218,31 (+0,01%)",
+    "SGD: 20.004,2 (-0,06%)",
+    "AUD: 16.936,15 (+0,06%)"
    ]
   },
   {
@@ -3723,7 +3723,7 @@
    "title": "Chứng khoán",
    "icon": "📈",
    "ok": true,
-   "as_of": "2026-12-24 16:04",
+   "as_of": "2026-12-25 15:42",
    "blocks": [
     {
      "type": "tiles",
@@ -3731,8 +3731,8 @@
      "items": [
       {
        "label": "VIC",
-       "value": 236000.0,
-       "change_pct": -2.44,
+       "value": 236800.0,
+       "change_pct": -1.42,
        "period": "24h",
        "points": [
         [
@@ -3814,13 +3814,17 @@
         [
          "2026-12-24",
          236000.0
+        ],
+        [
+         "2026-12-25",
+         236800.0
         ]
        ]
       },
       {
        "label": "VHM",
-       "value": 50000.0,
-       "change_pct": -5.66,
+       "value": 50500.0,
+       "change_pct": -2.32,
        "period": "24h",
        "points": [
         [
@@ -3898,13 +3902,17 @@
         [
          "2026-12-24",
          50000.0
+        ],
+        [
+         "2026-12-25",
+         50500.0
         ]
        ]
       },
       {
        "label": "VCB",
-       "value": 44050.0,
-       "change_pct": -3.08,
+       "value": 43950.0,
+       "change_pct": -2.33,
        "period": "24h",
        "points": [
         [
@@ -3994,13 +4002,117 @@
         [
          "2026-12-24",
          44050.0
+        ],
+        [
+         "2026-12-25",
+         43950.0
+        ]
+       ]
+      },
+      {
+       "label": "CTG",
+       "value": 28400.0,
+       "change_pct": -0.35,
+       "period": "24h",
+       "points": [
+        [
+         "2026-11-25",
+         30050.0
+        ],
+        [
+         "2026-11-26",
+         29400.0
+        ],
+        [
+         "2026-11-27",
+         29500.0
+        ],
+        [
+         "2026-11-30",
+         29950.0
+        ],
+        [
+         "2026-12-01",
+         30300.0
+        ],
+        [
+         "2026-12-02",
+         30350.0
+        ],
+        [
+         "2026-12-03",
+         30050.0
+        ],
+        [
+         "2026-12-04",
+         30100.0
+        ],
+        [
+         "2026-12-07",
+         30150.0
+        ],
+        [
+         "2026-12-08",
+         29750.0
+        ],
+        [
+         "2026-12-09",
+         29900.0
+        ],
+        [
+         "2026-12-10",
+         29700.0
+        ],
+        [
+         "2026-12-11",
+         29400.0
+        ],
+        [
+         "2026-12-14",
+         29450.0
+        ],
+        [
+         "2026-12-15",
+         29700.0
+        ],
+        [
+         "2026-12-16",
+         29800.0
+        ],
+        [
+         "2026-12-17",
+         29600.0
+        ],
+        [
+         "2026-12-18",
+         29500.0
+        ],
+        [
+         "2026-12-21",
+         28800.0
+        ],
+        [
+         "2026-12-22",
+         28650.0
+        ],
+        [
+         "2026-12-23",
+         28500.0
+        ],
+        [
+         "2026-12-24",
+         27800.0
+        ],
+        [
+         "2026-12-25",
+         28400.0
         ]
        ]
       },
       {
        "label": "BID",
-       "value": 23050.0,
-       "change_pct": -2.74,
+       "value": 23000.0,
+       "change_pct": -0.65,
        "period": "24h",
        "points": [
         [
@@ -4086,13 +4198,17 @@
         [
          "2026-12-24",
          23050.0
+        ],
+        [
+         "2026-12-25",
+         23000.0
         ]
        ]
       },
       {
        "label": "TCB",
-       "value": 18750.0,
-       "change_pct": -3.1,
+       "value": 18300.0,
+       "change_pct": -4.44,
        "period": "24h",
        "points": [
         [
@@ -4174,13 +4290,17 @@
         [
          "2026-12-24",
          18750.0
+        ],
+        [
+         "2026-12-25",
+         18300.0
         ]
        ]
       },
       {
        "label": "VPB",
-       "value": 18300.0,
-       "change_pct": -4.19,
+       "value": 18000.0,
+       "change_pct": -4.76,
        "period": "24h",
        "points": [
         [
@@ -4270,13 +4390,17 @@
         [
          "2026-12-24",
          18300.0
+        ],
+        [
+         "2026-12-25",
+         18000.0
         ]
        ]
       },
       {
        "label": "VPL",
-       "value": 94700.0,
-       "change_pct": 5.69,
+       "value": 91100.0,
+       "change_pct": -3.09,
        "period": "24h",
        "points": [
         [
@@ -4346,98 +4470,10 @@
         [
          "2026-12-24",
          94700.0
-        ]
-       ]
-      },
-      {
-       "label": "MCH",
-       "value": 121000.0,
-       "change_pct": 1.94,
-       "period": "24h",
-       "points": [
-        [
-         "2026-11-25",
-         130000.0
         ],
         [
-         "2026-11-26",
-         132000.0
-        ],
-        [
-         "2026-11-27",
-         132000.0
-        ],
-        [
-         "2026-11-30",
-         131000.0
-        ],
-        [
-         "2026-12-01",
-         130000.0
-        ],
-        [
-         "2026-12-02",
-         129300.0
-        ],
-        [
-         "2026-12-03",
-         128000.0
-        ],
-        [
-         "2026-12-04",
-         133000.0
-        ],
-        [
-         "2026-12-07",
-         140300.0
-        ],
-        [
-         "2026-12-08",
-         130500.0
-        ],
-        [
-         "2026-12-09",
-         126500.0
-        ],
-        [
-         "2026-12-10",
-         124500.0
-        ],
-        [
-         "2026-12-11",
-         122000.0
-        ],
-        [
-         "2026-12-14",
-         122100.0
-        ],
-        [
-         "2026-12-16",
-         120000.0
-        ],
-        [
-         "2026-12-17",
-         116000.0
-        ],
-        [
-         "2026-12-18",
-         113400.0
-        ],
-        [
-         "2026-12-21",
-         114200.0
-        ],
-        [
-         "2026-12-22",
-         117700.0
-        ],
-        [
-         "2026-12-23",
-         118700.0
-        ],
-        [
-         "2026-12-24",
-         121000.0
+         "2026-12-25",
+         91100.0
         ]
        ]
       }
@@ -4467,14 +4503,9 @@
        13.11
       ],
       [
-       "HHS",
-       6780.0,
-       -11.72
-      ],
-      [
-       "PRT",
-       7300.0,
-       -10.98
+       "CMG",
+       19000.0,
+       -13.04
       ],
       [
        "BAB",
@@ -4482,23 +4513,29 @@
        10.0
       ],
       [
-       "CRE",
-       3650.0,
-       -9.88
+       "FIC",
+       15800.0,
+       9.72
+      ],
+      [
+       "CII",
+       10050.0,
+       -9.46
       ]
      ]
     }
    ],
    "text": [
-    "VIC: 236.000 (-2,44%)",
-    "VHM: 50.000 (-5,66%)",
-    "VCB: 44.050 (-3,08%)",
-    "BID: 23.050 (-2,74%)",
-    "TCB: 18.750 (-3,1%)",
-    "VPB: 18.300 (-4,19%)",
-    "VPL: 94.700 (+5,69%)",
-    "MCH: 121.000 (+1,94%)"
-   ]
+    "VIC: 236.800 (-1,42%)",
+    "VHM: 50.500 (-2,32%)",
+    "VCB: 43.950 (-2,33%)",
+    "CTG: 28.400 (-0,35%)",
+    "BID: 23.000 (-0,65%)",
+    "TCB: 18.300 (-4,44%)",
+    "VPB: 18.000 (-4,76%)",
+    "VPL: 91.100 (-3,09%)"
+   ],
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: HNG, LSG"
   },
   {
    "id": "interest",
