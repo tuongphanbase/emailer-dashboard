@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:44:54+00:00",
+ "generated_at": "2026-12-25T18:47:43+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -44,7 +44,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51748045959"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51806614748"
        ],
        5,
        0,
@@ -53,18 +53,18 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51701914231"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51773357591"
        ],
-       7,
+       9,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51768460915"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51830468350"
        ],
-       9,
+       10,
        0,
        "bình thường"
       ],
@@ -80,7 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51757090519"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51811816684"
        ],
        5,
        0,
@@ -89,16 +89,16 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51768612058"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51820969501"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51757080483"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51811878763"
        ],
        5,
        0,
@@ -107,7 +107,7 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51750806568"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51806975391"
        ],
        4,
        0,
@@ -125,7 +125,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51761801178"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51816518784"
        ],
        5,
        0,
@@ -134,7 +134,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51719371741"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51787378871"
        ],
        7,
        0,
@@ -155,11 +155,11 @@
    "text": [
     "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/21 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
-    "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/9 lỗi)",
+    "tech-price-mailer: bình thường (0/9 lỗi)",
+    "house-price-emailer: bình thường (0/10 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
@@ -1180,7 +1180,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-25 15:42",
+   "as_of": "2026-12-25 23:07",
    "blocks": [
     {
      "type": "tiles",
@@ -3746,10 +3746,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-25",
-         245400.0
-        ],
-        [
          "2026-11-26",
          230000.0
         ],
@@ -3838,10 +3834,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-25",
-         61100.0
-        ],
-        [
          "2026-11-26",
          59000.0
         ],
@@ -3925,10 +3917,6 @@
        "change_pct": -2.33,
        "period": "24h",
        "points": [
-        [
-         "2026-11-25",
-         50000.0
-        ],
         [
          "2026-11-26",
          48950.0
@@ -4026,10 +4014,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-25",
-         30050.0
-        ],
-        [
          "2026-11-26",
          29400.0
         ],
@@ -4126,10 +4110,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-25",
-         29800.0
-        ],
-        [
          "2026-11-26",
          29100.0
         ],
@@ -4222,10 +4202,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-25",
-         20700.0
-        ],
-        [
          "2026-11-26",
          19650.0
         ],
@@ -4313,10 +4289,6 @@
        "change_pct": -4.76,
        "period": "24h",
        "points": [
-        [
-         "2026-11-25",
-         20250.0
-        ],
         [
          "2026-11-26",
          19700.0
@@ -4413,10 +4385,6 @@
        "change_pct": -3.09,
        "period": "24h",
        "points": [
-        [
-         "2026-11-25",
-         97000.0
-        ],
         [
          "2026-11-26",
          93600.0
@@ -4695,7 +4663,7 @@
          20930
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          20930
         ]
        ]
@@ -4720,7 +4688,7 @@
          18630
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          18630
         ]
        ]
@@ -4745,7 +4713,7 @@
          17900
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          17900
         ]
        ]
@@ -4770,7 +4738,7 @@
          24450
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          24450
         ]
        ]
@@ -4795,7 +4763,7 @@
          22350
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          22350
         ]
        ]
@@ -4820,7 +4788,7 @@
          22020
         ],
         [
-         "2026-12-25",
+         "2026-12-26",
          22020
         ]
        ]
