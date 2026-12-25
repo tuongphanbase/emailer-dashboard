@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:37:08+00:00",
+ "generated_at": "2026-12-25T08:04:09+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,7 +37,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51548386461"
        ],
-       23,
+       20,
        1,
        "Tests lỗi lúc 15:44 24/12"
       ],
@@ -46,7 +46,7 @@
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51748045959"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -98,18 +98,18 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51699951334"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51750806568"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51743580693"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51749115211"
        ],
-       8,
+       10,
        0,
        "bình thường"
       ],
@@ -134,9 +134,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51747872099"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51749911637"
        ],
-       3,
+       5,
        0,
        "bình thường"
       ]
@@ -144,18 +144,18 @@
     }
    ],
    "text": [
-    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/23 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "house-price-emailer: Tests lỗi lúc 15:44 24/12 (1/20 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/4 lỗi)",
-    "air-quality-emailer: bình thường (0/8 lỗi)",
+    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/3 lỗi)"
+    "reddit-top-post-emailer: bình thường (0/5 lỗi)"
    ]
   },
   {
