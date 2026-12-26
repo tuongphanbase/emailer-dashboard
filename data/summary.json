@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:17:06+00:00",
+ "generated_at": "2026-12-26T05:39:09+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -53,7 +53,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51832202120"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51877256500"
        ],
        9,
        0,
@@ -64,7 +64,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51874651772"
        ],
-       11,
+       10,
        0,
        "bình thường"
       ],
@@ -80,7 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51850141204"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51877368051"
        ],
        5,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51855013145"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51884606393"
        ],
        5,
        0,
@@ -98,7 +98,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51850144518"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51877383654"
        ],
        5,
        0,
@@ -116,7 +116,7 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51749115211"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51889891215"
        ],
        10,
        0,
@@ -125,7 +125,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51852910110"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51881050332"
        ],
        5,
        0,
@@ -134,7 +134,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51856168722"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51892090323"
        ],
        7,
        0,
@@ -156,7 +156,7 @@
     "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/21 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
-    "house-price-emailer: bình thường (0/11 lỗi)",
+    "house-price-emailer: bình thường (0/10 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
@@ -1192,7 +1192,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-26 04:24",
+   "as_of": "2026-12-26 08:26",
    "blocks": [
     {
      "type": "tiles",
@@ -1200,8 +1200,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 25987.81,
-       "change_pct": -0.22,
+       "value": 25963.44,
+       "change_pct": -0.31,
        "period": "24h",
        "points": [
         [
@@ -1514,14 +1514,14 @@
         ],
         [
          "2026-12-26",
-         25987.81
+         25963.44
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27816.11,
-       "change_pct": 0.02,
+       "value": 27780.39,
+       "change_pct": -0.11,
        "period": "24h",
        "points": [
         [
@@ -1834,14 +1834,14 @@
         ],
         [
          "2026-12-26",
-         27816.11
+         27780.39
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 160.48,
-       "change_pct": -0.29,
+       "value": 160.37,
+       "change_pct": -0.36,
        "period": "24h",
        "points": [
         [
@@ -2154,14 +2154,14 @@
         ],
         [
          "2026-12-26",
-         160.48
+         160.37
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3885.33,
-       "change_pct": 0.12,
+       "value": 3881.75,
+       "change_pct": 0.03,
        "period": "24h",
        "points": [
         [
@@ -2474,14 +2474,14 @@
         ],
         [
          "2026-12-26",
-         3885.33
+         3881.75
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.47,
-       "change_pct": 0.04,
+       "value": 19.44,
+       "change_pct": -0.11,
        "period": "24h",
        "points": [
         [
@@ -2794,14 +2794,14 @@
         ],
         [
          "2026-12-26",
-         19.47
+         19.44
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33218.31,
-       "change_pct": 0.01,
+       "value": 33204.26,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -3114,14 +3114,14 @@
         ],
         [
          "2026-12-26",
-         33218.31
+         33204.26
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 20004.2,
-       "change_pct": -0.06,
+       "value": 19989.28,
+       "change_pct": -0.14,
        "period": "24h",
        "points": [
         [
@@ -3434,14 +3434,14 @@
         ],
         [
          "2026-12-26",
-         20004.2
+         19989.28
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16936.15,
-       "change_pct": 0.06,
+       "value": 16929.74,
+       "change_pct": 0.03,
        "period": "24h",
        "points": [
         [
@@ -3754,7 +3754,7 @@
         ],
         [
          "2026-12-26",
-         16936.15
+         16929.74
         ]
        ]
       }
@@ -3762,14 +3762,14 @@
     }
    ],
    "text": [
-    "USD: 25.987,81 (-0,22%)",
-    "EUR: 27.816,11 (+0,02%)",
-    "JPY: 160,48 (-0,29%)",
-    "CNY: 3.885,33 (+0,12%)",
-    "KRW: 19,47 (+0,04%)",
-    "GBP: 33.218,31 (+0,01%)",
-    "SGD: 20.004,2 (-0,06%)",
-    "AUD: 16.936,15 (+0,06%)"
+    "USD: 25.963,44 (-0,31%)",
+    "EUR: 27.780,39 (-0,11%)",
+    "JPY: 160,37 (-0,36%)",
+    "CNY: 3.881,75 (+0,03%)",
+    "KRW: 19,44 (-0,11%)",
+    "GBP: 33.204,26 (-0,03%)",
+    "SGD: 19.989,28 (-0,14%)",
+    "AUD: 16.929,74 (+0,03%)"
    ]
   },
   {
@@ -4584,6 +4584,11 @@
      ],
      "rows": [
       [
+       "BIDV",
+       6.8,
+       5.9
+      ],
+      [
        "VPBank",
        6.6,
        6.4
@@ -4605,11 +4610,6 @@
       ],
       [
        "Vietcombank",
-       5.4,
-       5.4
-      ],
-      [
-       "BIDV",
        5.4,
        5.4
       ],
@@ -4667,12 +4667,12 @@
     }
    ],
    "text": [
+    "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
     "Techcombank: 6,25%",
     "TPBank: 5,5%",
-    "Vietcombank: 5,4%",
-    "BIDV: 5,4%"
+    "Vietcombank: 5,4%"
    ]
   },
   {
@@ -4939,11 +4939,27 @@
      "rows": [
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "14.999.000",
+       25.0
+      ],
+      [
+       [
         "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2",
         "https://hoanghapc.vn/ram-ddr4-hiksemi-armor-16gb-3200mhz-black"
        ],
        "2.800.000",
        19.1
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "68.969.000",
+       15.0
       ],
       [
        [
@@ -4960,22 +4976,6 @@
        ],
        "25.590.000",
        4.5
-      ],
-      [
-       [
-        "Mainboard MSI PRO H610M-S WIFI DDR4 II",
-        "https://memoryzone.com.vn/mainboard-msi-pro-h610m-s-wifi-ddr4-ii"
-       ],
-       "2.100.000",
-       2.4
-      ],
-      [
-       [
-        "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám)",
-        "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-14-al14-47p-r0tr-nx.x0psv.002.html"
-       ],
-       "16.790.000",
-       1.8
       ]
      ],
      "good": "down"
@@ -4988,11 +4988,11 @@
     "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18: 6.000.000 (-14,3%)",
     "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13,5%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort): 489.900.000 (-9,3%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 14.999.000 (+25%)",
     "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19,1%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 68.969.000 (+15%)",
     "RAM DDR5 TEAMGROUP T-CREATE EXPERT 128GB 6400MHz (2x64GB) BLACK: 80.000.000 (+14,3%)",
-    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)",
-    "Mainboard MSI PRO H610M-S WIFI DDR4 II: 2.100.000 (+2,4%)",
-    "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám): 16.790.000 (+1,8%)"
+    "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)"
    ]
   },
   {
@@ -5151,7 +5151,7 @@
    "title": "Chất lượng không khí",
    "icon": "🌫️",
    "ok": true,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "note": "AQI (thang US) cao nhất trong ngày, ngày mới nhất là dự báo",
    "blocks": [
     {
@@ -5160,14 +5160,10 @@
      "items": [
       {
        "label": "Hà Nội",
-       "value": 94,
+       "value": 86,
        "change_pct": null,
        "note": "Trung bình",
        "points": [
-        [
-         "2026-09-27",
-         175
-        ],
         [
          "2026-09-28",
          180
@@ -5523,19 +5519,19 @@
         [
          "2026-12-25",
          94
+        ],
+        [
+         "2026-12-26",
+         86
         ]
        ]
       },
       {
        "label": "TP.HCM",
-       "value": 79,
+       "value": 95,
        "change_pct": null,
        "note": "Trung bình",
        "points": [
-        [
-         "2026-09-27",
-         117
-        ],
         [
          "2026-09-28",
          118
@@ -5891,6 +5887,10 @@
         [
          "2026-12-25",
          79
+        ],
+        [
+         "2026-12-26",
+         95
         ]
        ]
       }
@@ -5900,8 +5900,8 @@
     }
    ],
    "text": [
-    "Hà Nội: AQI 94 (Trung bình)",
-    "TP.HCM: AQI 79 (Trung bình)"
+    "Hà Nội: AQI 86 (Trung bình)",
+    "TP.HCM: AQI 95 (Trung bình)"
    ]
   }
  ]
