@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:33:36+00:00",
+ "generated_at": "2026-12-26T07:12:03+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -46,16 +46,16 @@
         "law-news-emailer",
         "https://github.com/tuongphanbase/law-news-emailer/actions/runs/51766650937"
        ],
-       21,
+       19,
        4,
        "So sánh luật trước và sau sửa lỗi lúc 16:57 25/12"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51873115473"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51912054986"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -80,7 +80,7 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51833371273"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51910764437"
        ],
        5,
        0,
@@ -116,16 +116,16 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51873674777"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51912320051"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51906950848"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51910469708"
        ],
        10,
        0,
@@ -143,9 +143,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51765041074"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51913054013"
        ],
-       11,
+       13,
        0,
        "bình thường"
       ]
@@ -154,18 +154,18 @@
    ],
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 13:05 26/12 (1/5 lỗi)",
-    "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/21 lỗi)",
-    "gold-price-emailer: bình thường (0/5 lỗi)",
+    "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/19 lỗi)",
+    "gold-price-emailer: bình thường (0/6 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
     "house-price-emailer: bình thường (0/10 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "fuel-price-emailer: bình thường (0/5 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/11 lỗi)"
+    "reddit-top-post-emailer: bình thường (0/13 lỗi)"
    ]
   },
   {
@@ -5000,7 +5000,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-25 19:05",
+   "as_of": "2026-12-26 06:46",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5102,12 +5102,12 @@
       [
        [
         "Apple iPad Air M4 11 128GB",
-        "https://didongviet.vn/may-tinh-bang/ipad-air-m4-11-inch-128gb-wifi.html?sku=DTH307iPaM4111-4"
+        "https://hoanghamobile.com/may-tinh-bang/ipad-air-m4"
        ],
-       18490000,
-       "Di Động Việt",
+       18565000,
+       "Hoàng Hà Mobile",
        4,
-       1.04
+       1.45
       ],
       [
        [
@@ -5141,7 +5141,7 @@
     "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
     "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
     "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
-    "Apple iPad Air M4 11 128GB: 18.490.000 (Di Động Việt)",
+    "Apple iPad Air M4 11 128GB: 18.565.000 (Hoàng Hà Mobile)",
     "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
     "Apple iPhone 17 256GB: 26.290.000 (24hStore)"
    ]
