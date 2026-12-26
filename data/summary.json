@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:47:43+00:00",
+ "generated_at": "2026-12-26T01:17:06+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -44,7 +44,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51806614748"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51873115473"
        ],
        5,
        0,
@@ -53,7 +53,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51773357591"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51832202120"
        ],
        9,
        0,
@@ -62,16 +62,16 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51830468350"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/51874651772"
        ],
-       10,
+       11,
        0,
        "bình thường"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51743839466"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/51833371273"
        ],
        5,
        0,
@@ -80,7 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51811816684"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51850141204"
        ],
        5,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51820969501"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/51855013145"
        ],
        5,
        0,
@@ -98,7 +98,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51811878763"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51850144518"
        ],
        5,
        0,
@@ -107,7 +107,7 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51806975391"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51873674777"
        ],
        4,
        0,
@@ -125,7 +125,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51816518784"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51852910110"
        ],
        5,
        0,
@@ -134,7 +134,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51787378871"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/51856168722"
        ],
        7,
        0,
@@ -156,7 +156,7 @@
     "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/21 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
-    "house-price-emailer: bình thường (0/10 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
@@ -173,7 +173,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -494,6 +494,10 @@
         [
          "2026-12-25",
          135500000
+        ],
+        [
+         "2026-12-26",
+         135500000
         ]
        ]
       },
@@ -810,6 +814,10 @@
         ],
         [
          "2026-12-25",
+         135500000
+        ],
+        [
+         "2026-12-26",
          135500000
         ]
        ]
@@ -1128,6 +1136,10 @@
         [
          "2026-12-25",
          135500000
+        ],
+        [
+         "2026-12-26",
+         135500000
         ]
        ]
       }
@@ -1180,7 +1192,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-25 23:07",
+   "as_of": "2026-12-26 04:24",
    "blocks": [
     {
      "type": "tiles",
@@ -1499,6 +1511,10 @@
         [
          "2026-12-25",
          25987.81
+        ],
+        [
+         "2026-12-26",
+         25987.81
         ]
        ]
       },
@@ -1814,6 +1830,10 @@
         ],
         [
          "2026-12-25",
+         27816.11
+        ],
+        [
+         "2026-12-26",
          27816.11
         ]
        ]
@@ -2131,6 +2151,10 @@
         [
          "2026-12-25",
          160.48
+        ],
+        [
+         "2026-12-26",
+         160.48
         ]
        ]
       },
@@ -2446,6 +2470,10 @@
         ],
         [
          "2026-12-25",
+         3885.33
+        ],
+        [
+         "2026-12-26",
          3885.33
         ]
        ]
@@ -2763,6 +2791,10 @@
         [
          "2026-12-25",
          19.47
+        ],
+        [
+         "2026-12-26",
+         19.47
         ]
        ]
       },
@@ -3078,6 +3110,10 @@
         ],
         [
          "2026-12-25",
+         33218.31
+        ],
+        [
+         "2026-12-26",
          33218.31
         ]
        ]
@@ -3395,6 +3431,10 @@
         [
          "2026-12-25",
          20004.2
+        ],
+        [
+         "2026-12-26",
+         20004.2
         ]
        ]
       },
@@ -3710,6 +3750,10 @@
         ],
         [
          "2026-12-25",
+         16936.15
+        ],
+        [
+         "2026-12-26",
          16936.15
         ]
        ]
@@ -4927,11 +4971,11 @@
       ],
       [
        [
-        "SSD Kioxia (TOSHIBA) Exceria Plus G3 2TB M.2 PCIe Gen4 x4 BiCS FLASH LSD10Z002TG8",
-        "https://memoryzone.com.vn/ssd-kioxia-toshiba-exceria-plus-g3-2tb-m-2-pcie-gen4-x4-bics-flash-lsd10z002tg8"
+        "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám)",
+        "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-14-al14-47p-r0tr-nx.x0psv.002.html"
        ],
-       "5.990.000",
-       1.7
+       "16.790.000",
+       1.8
       ]
      ],
      "good": "down"
@@ -4948,7 +4992,7 @@
     "RAM DDR5 TEAMGROUP T-CREATE EXPERT 128GB 6400MHz (2x64GB) BLACK: 80.000.000 (+14,3%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)",
     "Mainboard MSI PRO H610M-S WIFI DDR4 II: 2.100.000 (+2,4%)",
-    "SSD Kioxia (TOSHIBA) Exceria Plus G3 2TB M.2 PCIe Gen4 x4 BiCS FLASH LSD10Z002TG8: 5.990.000 (+1,7%)"
+    "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám): 16.790.000 (+1,8%)"
    ]
   },
   {
@@ -4956,7 +5000,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-25 07:04",
+   "as_of": "2026-12-25 19:05",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5027,23 +5071,23 @@
       ],
       [
        [
+        "Samsung Galaxy A08 64GB",
+        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Silver-DDVNew"
+       ],
+       3790000,
+       "Di Động Việt",
+       5,
+       -2.8
+      ],
+      [
+       [
         "Samsung Galaxy Tab A11 64GB",
         "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
        ],
        3450000,
        "24hStore",
-       6,
-       0.0
-      ],
-      [
-       [
-        "Samsung Galaxy A08 64GB",
-        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Silver-DDVNew"
-       ],
-       3890000,
-       "Di Động Việt",
        5,
-       -0.23
+       0.0
       ],
       [
        [
@@ -5058,7 +5102,7 @@
       [
        [
         "Apple iPad Air M4 11 128GB",
-        "https://didongviet.vn/may-tinh-bang/ipad-air-m4-11-inch-128gb-wifi.html"
+        "https://didongviet.vn/may-tinh-bang/ipad-air-m4-11-inch-128gb-wifi.html?sku=DTH307iPaM4111-4"
        ],
        18490000,
        "Di Động Việt",
@@ -5067,20 +5111,20 @@
       ],
       [
        [
-        "Apple iPhone 17 256GB",
-        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+        "Apple iPhone 15 128GB",
+        "https://24hstore.vn/iphone-15-moi/iphone-15-128gb-p8980"
        ],
-       26290000,
+       19490000,
        "24hStore",
        4,
        0.0
       ],
       [
        [
-        "Apple iPhone 17 Pro 256GB",
-        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
        ],
-       29490000,
+       26290000,
        "24hStore",
        4,
        0.0
@@ -5094,12 +5138,12 @@
     "Apple iPhone 18 Pro Max 256GB: 39.490.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 36.590.000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
     "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3.890.000 (Di Động Việt)",
     "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
     "Apple iPad Air M4 11 128GB: 18.490.000 (Di Động Việt)",
-    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
-    "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)"
+    "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)"
    ]
   },
   {
