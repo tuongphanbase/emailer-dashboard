@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:12:03+00:00",
+ "generated_at": "2026-12-26T07:48:29+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -46,7 +46,7 @@
         "law-news-emailer",
         "https://github.com/tuongphanbase/law-news-emailer/actions/runs/51766650937"
        ],
-       19,
+       16,
        4,
        "So sánh luật trước và sau sửa lỗi lúc 16:57 25/12"
       ],
@@ -55,7 +55,7 @@
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51912054986"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -89,9 +89,9 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51877368051"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51916062504"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -107,9 +107,9 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51877383654"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51916140722"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -125,7 +125,7 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51910469708"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51914412121"
        ],
        10,
        0,
@@ -143,9 +143,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51913054013"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51915499832"
        ],
-       13,
+       11,
        0,
        "bình thường"
       ]
@@ -154,18 +154,18 @@
    ],
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 13:05 26/12 (1/5 lỗi)",
-    "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/19 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "law-news-emailer: So sánh luật trước và sau sửa lỗi lúc 16:57 25/12 (4/16 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
     "house-price-emailer: bình thường (0/10 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/6 lỗi)",
     "fuel-price-emailer: bình thường (0/5 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/13 lỗi)"
+    "reddit-top-post-emailer: bình thường (0/11 lỗi)"
    ]
   },
   {
@@ -1192,7 +1192,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-26 08:26",
+   "as_of": "2026-12-26 14:34",
    "blocks": [
     {
      "type": "tiles",
@@ -1201,7 +1201,7 @@
       {
        "label": "USD",
        "value": 25963.44,
-       "change_pct": -0.31,
+       "change_pct": -0.09,
        "period": "24h",
        "points": [
         [
@@ -1521,7 +1521,7 @@
       {
        "label": "EUR",
        "value": 27780.39,
-       "change_pct": -0.11,
+       "change_pct": -0.13,
        "period": "24h",
        "points": [
         [
@@ -1841,7 +1841,7 @@
       {
        "label": "JPY",
        "value": 160.37,
-       "change_pct": -0.36,
+       "change_pct": -0.07,
        "period": "24h",
        "points": [
         [
@@ -2161,7 +2161,7 @@
       {
        "label": "CNY",
        "value": 3881.75,
-       "change_pct": 0.03,
+       "change_pct": -0.09,
        "period": "24h",
        "points": [
         [
@@ -2481,7 +2481,7 @@
       {
        "label": "KRW",
        "value": 19.44,
-       "change_pct": -0.11,
+       "change_pct": -0.15,
        "period": "24h",
        "points": [
         [
@@ -2801,7 +2801,7 @@
       {
        "label": "GBP",
        "value": 33204.26,
-       "change_pct": -0.03,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -3121,7 +3121,7 @@
       {
        "label": "SGD",
        "value": 19989.28,
-       "change_pct": -0.14,
+       "change_pct": -0.07,
        "period": "24h",
        "points": [
         [
@@ -3441,7 +3441,7 @@
       {
        "label": "AUD",
        "value": 16929.74,
-       "change_pct": 0.03,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -3762,14 +3762,14 @@
     }
    ],
    "text": [
-    "USD: 25.963,44 (-0,31%)",
-    "EUR: 27.780,39 (-0,11%)",
-    "JPY: 160,37 (-0,36%)",
-    "CNY: 3.881,75 (+0,03%)",
-    "KRW: 19,44 (-0,11%)",
-    "GBP: 33.204,26 (-0,03%)",
-    "SGD: 19.989,28 (-0,14%)",
-    "AUD: 16.929,74 (+0,03%)"
+    "USD: 25.963,44 (-0,09%)",
+    "EUR: 27.780,39 (-0,13%)",
+    "JPY: 160,37 (-0,07%)",
+    "CNY: 3.881,75 (-0,09%)",
+    "KRW: 19,44 (-0,15%)",
+    "GBP: 33.204,26 (-0,04%)",
+    "SGD: 19.989,28 (-0,07%)",
+    "AUD: 16.929,74 (-0,04%)"
    ]
   },
   {
