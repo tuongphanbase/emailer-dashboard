@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:25:35+00:00",
+ "generated_at": "2026-12-27T07:04:17+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -46,7 +46,7 @@
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52042514894"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -100,14 +100,14 @@
         "fuel-price-emailer",
         "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52042952077"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52065534218"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52069589520"
        ],
        10,
        0,
@@ -134,9 +134,9 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/51927077568"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52071842124"
        ],
-       11,
+       13,
        0,
        "bình thường"
       ],
@@ -154,17 +154,17 @@
    ],
    "text": [
     "phone-tablet-price-emailer: Check sources lỗi lúc 12:58 27/12 (1/5 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
     "vn-stock-price-emailer: bình thường (0/6 lỗi)",
     "interest-rate-emailer: bình thường (0/6 lỗi)",
     "currency-rate-emailer: bình thường (0/6 lỗi)",
-    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/6 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/11 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/13 lỗi)",
     "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 16:06 25/12) (0/0 lỗi)"
    ]
   },
@@ -5008,7 +5008,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-26 17:54",
+   "as_of": "2026-12-27 06:40",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5052,10 +5052,10 @@
         "Apple iPhone 18 Pro Max 256GB",
         "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
        ],
-       39490000,
+       38990000,
        "24hStore",
        8,
-       0.0
+       -1.27
       ],
       [
        [
@@ -5072,10 +5072,10 @@
         "Apple iPhone 18 Pro 256GB",
         "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
        ],
-       36590000,
+       35990000,
        "24hStore",
        7,
-       -1.08
+       -2.7
       ],
       [
        [
@@ -5109,16 +5109,6 @@
       ],
       [
        [
-        "Samsung Galaxy S26 Ultra 256GB",
-        "https://didongviet.vn/dien-thoai/samsung-galaxy-s26-ultra.html?sku=CMH978S1310-PP-DDVNew"
-       ],
-       28490000,
-       "Di Động Việt",
-       5,
-       -1.72
-      ],
-      [
-       [
         "Apple iPad Air M4 11 128GB",
         "https://hoanghamobile.com/may-tinh-bang/ipad-air-m4"
        ],
@@ -5136,6 +5126,16 @@
        "24hStore",
        4,
        0.0
+      ],
+      [
+       [
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+       ],
+       26290000,
+       "24hStore",
+       4,
+       0.0
       ]
      ],
      "good": "down"
@@ -5143,15 +5143,15 @@
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 39.490.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 38.990.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
-    "Apple iPhone 18 Pro 256GB: 36.590.000 (24hStore)",
+    "Apple iPhone 18 Pro 256GB: 35.990.000 (24hStore)",
     "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
     "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
     "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
-    "Samsung Galaxy S26 Ultra 256GB: 28.490.000 (Di Động Việt)",
     "Apple iPad Air M4 11 128GB: 18.565.000 (Hoàng Hà Mobile)",
-    "Apple iPhone 15 128GB: 19.490.000 (24hStore)"
+    "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)"
    ]
   },
   {
