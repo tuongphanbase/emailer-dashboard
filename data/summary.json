@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:59:05+00:00",
+ "generated_at": "2026-12-27T05:29:06+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,23 +37,23 @@
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/51906876107"
        ],
-       5,
+       6,
        1,
        "Check sources lỗi lúc 13:05 26/12"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/51990790497"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52042514894"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/51984695943"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52015971605"
        ],
        7,
        0,
@@ -64,7 +64,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52012450276"
        ],
-       11,
+       9,
        0,
        "bình thường"
       ],
@@ -80,16 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/51995262033"
-       ],
-       5,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52002921212"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52042228148"
        ],
        6,
        0,
@@ -97,8 +88,8 @@
       ],
       [
        [
-        "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/51995287787"
+        "interest-rate-emailer",
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52027991270"
        ],
        5,
        0,
@@ -106,17 +97,26 @@
       ],
       [
        [
-        "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/51993617189"
+        "currency-rate-emailer",
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52042233862"
        ],
-       4,
+       6,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "fuel-price-emailer",
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52042952077"
+       ],
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/51914412121"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52046859670"
        ],
        10,
        0,
@@ -125,9 +125,9 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52009260733"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52049524724"
        ],
-       9,
+       7,
        0,
        "bình thường"
       ],
@@ -153,17 +153,17 @@
     }
    ],
    "text": [
-    "apps-gone-free-emailer: Check sources lỗi lúc 13:05 26/12 (1/5 lỗi)",
-    "gold-price-emailer: bình thường (0/5 lỗi)",
+    "apps-gone-free-emailer: Check sources lỗi lúc 13:05 26/12 (1/6 lỗi)",
+    "gold-price-emailer: bình thường (0/6 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/11 lỗi)",
+    "house-price-emailer: bình thường (0/9 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/6 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/6 lỗi)",
+    "fuel-price-emailer: bình thường (0/5 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
-    "9gag-meme-emailer: bình thường (0/9 lỗi)",
+    "9gag-meme-emailer: bình thường (0/7 lỗi)",
     "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 16:06 25/12) (0/0 lỗi)"
    ]
@@ -1204,7 +1204,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-27 02:13",
+   "as_of": "2026-12-27 09:07",
    "blocks": [
     {
      "type": "tiles",
@@ -1212,8 +1212,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 25963.44,
-       "change_pct": -0.09,
+       "value": 25961.01,
+       "change_pct": -0.01,
        "period": "24h",
        "points": [
         [
@@ -1530,14 +1530,14 @@
         ],
         [
          "2026-12-27",
-         25963.44
+         25961.01
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27780.39,
-       "change_pct": -0.13,
+       "value": 27782.82,
+       "change_pct": 0.01,
        "period": "24h",
        "points": [
         [
@@ -1854,14 +1854,14 @@
         ],
         [
          "2026-12-27",
-         27780.39
+         27782.82
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 160.37,
-       "change_pct": -0.07,
+       "value": 160.33,
+       "change_pct": -0.02,
        "period": "24h",
        "points": [
         [
@@ -2178,14 +2178,14 @@
         ],
         [
          "2026-12-27",
-         160.37
+         160.33
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3881.75,
-       "change_pct": -0.09,
+       "value": 3880.38,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -2502,14 +2502,14 @@
         ],
         [
          "2026-12-27",
-         3881.75
+         3880.38
         ]
        ]
       },
       {
        "label": "KRW",
        "value": 19.44,
-       "change_pct": -0.15,
+       "change_pct": 0.0,
        "period": "24h",
        "points": [
         [
@@ -2832,8 +2832,8 @@
       },
       {
        "label": "GBP",
-       "value": 33204.26,
-       "change_pct": -0.04,
+       "value": 33197.59,
+       "change_pct": -0.02,
        "period": "24h",
        "points": [
         [
@@ -3150,14 +3150,14 @@
         ],
         [
          "2026-12-27",
-         33204.26
+         33197.59
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 19989.28,
-       "change_pct": -0.07,
+       "value": 19981.03,
+       "change_pct": -0.04,
        "period": "24h",
        "points": [
         [
@@ -3474,14 +3474,14 @@
         ],
         [
          "2026-12-27",
-         19989.28
+         19981.03
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16929.74,
-       "change_pct": -0.04,
+       "value": 16927.77,
+       "change_pct": -0.01,
        "period": "24h",
        "points": [
         [
@@ -3798,7 +3798,7 @@
         ],
         [
          "2026-12-27",
-         16929.74
+         16927.77
         ]
        ]
       }
@@ -3806,14 +3806,14 @@
     }
    ],
    "text": [
-    "USD: 25.963,44 (-0,09%)",
-    "EUR: 27.780,39 (-0,13%)",
-    "JPY: 160,37 (-0,07%)",
-    "CNY: 3.881,75 (-0,09%)",
-    "KRW: 19,44 (-0,15%)",
-    "GBP: 33.204,26 (-0,04%)",
-    "SGD: 19.989,28 (-0,07%)",
-    "AUD: 16.929,74 (-0,04%)"
+    "USD: 25.961,01 (-0,01%)",
+    "EUR: 27.782,82 (+0,01%)",
+    "JPY: 160,33 (-0,02%)",
+    "CNY: 3.880,38 (-0,04%)",
+    "KRW: 19,44 (+0%)",
+    "GBP: 33.197,59 (-0,02%)",
+    "SGD: 19.981,03 (-0,04%)",
+    "AUD: 16.927,77 (-0,01%)"
    ]
   },
   {
@@ -4894,6 +4894,14 @@
       ],
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
         "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18",
         "https://hoanghapc.vn/ram-ddr4-agi-turbojet-ud848-32gb-3600mhz-rgb"
        ],
@@ -4910,19 +4918,11 @@
       ],
       [
        [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell-max-q"
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
        ],
-       "489.900.000",
-       -9.3
-      ],
-      [
-       [
-        "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG",
-        "https://memoryzone.com.vn/ssd-lexar-nm790-1tb-m-2-pcie-gen4-x4-nvme-lnm790x001t-rnnng"
-       ],
-       "3.650.000",
-       -7.6
+       "59.999.000",
+       -13.0
       ]
      ],
      "good": "down"
@@ -4992,10 +4992,10 @@
    "empty_text": null,
    "text": [
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25,5%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
     "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18: 6.000.000 (-14,3%)",
     "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13,5%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort): 489.900.000 (-9,3%)",
-    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.650.000 (-7,6%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13%)",
     "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19,1%)",
     "RAM DDR5 TEAMGROUP T-CREATE EXPERT 128GB 6400MHz (2x64GB) BLACK: 80.000.000 (+14,3%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)",
@@ -5159,7 +5159,7 @@
    "title": "Chất lượng không khí",
    "icon": "🌫️",
    "ok": true,
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-27",
    "note": "AQI (thang US) cao nhất trong ngày, ngày mới nhất là dự báo",
    "blocks": [
     {
@@ -5168,14 +5168,10 @@
      "items": [
       {
        "label": "Hà Nội",
-       "value": 86,
+       "value": 92,
        "change_pct": null,
        "note": "Trung bình",
        "points": [
-        [
-         "2026-09-28",
-         180
-        ],
         [
          "2026-09-29",
          189
@@ -5530,20 +5526,20 @@
         ],
         [
          "2026-12-26",
-         86
+         84
+        ],
+        [
+         "2026-12-27",
+         92
         ]
        ]
       },
       {
        "label": "TP.HCM",
-       "value": 95,
+       "value": 90,
        "change_pct": null,
        "note": "Trung bình",
        "points": [
-        [
-         "2026-09-28",
-         118
-        ],
         [
          "2026-09-29",
          137
@@ -5898,7 +5894,11 @@
         ],
         [
          "2026-12-26",
-         95
+         92
+        ],
+        [
+         "2026-12-27",
+         90
         ]
        ]
       }
@@ -5908,8 +5908,8 @@
     }
    ],
    "text": [
-    "Hà Nội: AQI 86 (Trung bình)",
-    "TP.HCM: AQI 95 (Trung bình)"
+    "Hà Nội: AQI 92 (Trung bình)",
+    "TP.HCM: AQI 90 (Trung bình)"
    ]
   }
  ]
