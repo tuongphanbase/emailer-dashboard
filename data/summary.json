@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:31:51+00:00",
+ "generated_at": "2026-12-27T19:51:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -44,16 +44,16 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52085851991"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52137426635"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52066779983"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52117373275"
        ],
        7,
        0,
@@ -62,7 +62,7 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52112144149"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52160676943"
        ],
        11,
        0,
@@ -71,16 +71,16 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52085588615"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52137350961"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52105179939"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52148816440"
        ],
        6,
        0,
@@ -89,18 +89,18 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52085594174"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52137321946"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52086232379"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52137600926"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -116,7 +116,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52090362280"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52139946764"
        ],
        6,
        0,
@@ -154,13 +154,13 @@
    ],
    "text": [
     "phone-tablet-price-emailer: Check sources lỗi lúc 12:58 27/12 (1/5 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/6 lỗi)",
-    "currency-rate-emailer: bình thường (0/6 lỗi)",
-    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/6 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
@@ -1204,7 +1204,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-27 16:06",
+   "as_of": "2026-12-27 23:25",
    "blocks": [
     {
      "type": "tiles",
@@ -3834,10 +3834,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-27",
-         235000.0
-        ],
-        [
          "2026-11-30",
          230000.0
         ],
@@ -3918,10 +3914,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-27",
-         59100.0
-        ],
-        [
          "2026-11-30",
          58200.0
         ],
@@ -3997,10 +3989,6 @@
        "change_pct": -2.33,
        "period": "24h",
        "points": [
-        [
-         "2026-11-27",
-         49200.0
-        ],
         [
          "2026-11-30",
          49700.0
@@ -4090,10 +4078,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-27",
-         29500.0
-        ],
-        [
          "2026-11-30",
          29950.0
         ],
@@ -4182,10 +4166,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-27",
-         29350.0
-        ],
-        [
          "2026-11-30",
          30200.0
         ],
@@ -4270,10 +4250,6 @@
        "period": "24h",
        "points": [
         [
-         "2026-11-27",
-         20150.0
-        ],
-        [
          "2026-11-30",
          20350.0
         ],
@@ -4353,10 +4329,6 @@
        "change_pct": -4.76,
        "period": "24h",
        "points": [
-        [
-         "2026-11-27",
-         20050.0
-        ],
         [
          "2026-11-30",
          20450.0
@@ -4445,10 +4417,6 @@
        "change_pct": -3.09,
        "period": "24h",
        "points": [
-        [
-         "2026-11-27",
-         94500.0
-        ],
         [
          "2026-11-30",
          95300.0
@@ -4596,6 +4564,11 @@
      ],
      "rows": [
       [
+       "BIDV",
+       6.8,
+       5.9
+      ],
+      [
        "VPBank",
        6.6,
        6.4
@@ -4617,11 +4590,6 @@
       ],
       [
        "Vietcombank",
-       5.4,
-       5.4
-      ],
-      [
-       "BIDV",
        5.4,
        5.4
       ],
@@ -4679,12 +4647,12 @@
     }
    ],
    "text": [
+    "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
     "Techcombank: 6,25%",
     "TPBank: 5,5%",
-    "Vietcombank: 5,4%",
-    "BIDV: 5,4%"
+    "Vietcombank: 5,4%"
    ]
   },
   {
@@ -4719,7 +4687,7 @@
          20930
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          20930
         ]
        ]
@@ -4744,7 +4712,7 @@
          18630
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          18630
         ]
        ]
@@ -4769,7 +4737,7 @@
          17900
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          17900
         ]
        ]
@@ -4794,7 +4762,7 @@
          24450
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          24450
         ]
        ]
@@ -4819,7 +4787,7 @@
          22350
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          22350
         ]
        ]
@@ -4844,7 +4812,7 @@
          22020
         ],
         [
-         "2026-12-27",
+         "2026-12-28",
          22020
         ]
        ]
@@ -4890,14 +4858,6 @@
      "rows": [
       [
        [
-        "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc)",
-        "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb935w.html"
-       ],
-       "18.990.000",
-       -25.5
-      ],
-      [
-       [
         "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18",
         "https://hoanghapc.vn/ram-ddr4-agi-turbojet-ud848-32gb-3600mhz-rgb"
        ],
@@ -4927,6 +4887,14 @@
        ],
        "3.650.000",
        -7.6
+      ],
+      [
+       [
+        "SSD Biwin Black Opal NV3500 512GB PCIe Gen3 x4 NVMe M.2 BNV3500512G-RGX",
+        "https://memoryzone.com.vn/ssd-biwin-black-opal-nv3500-512gb-pcie-gen3-x4-nvme-m-2-bnv3500512g-rgx"
+       ],
+       "1.990.000",
+       -7.4
       ]
      ],
      "good": "down"
@@ -4983,11 +4951,11 @@
       ],
       [
        [
-        "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám)",
-        "https://www.anphatpc.com.vn/laptop-acer-aspire-lite-14-al14-47p-r0tr-nx.x0psv.002.html"
+        "SSD Kioxia (TOSHIBA) Exceria Plus G3 2TB M.2 PCIe Gen4 x4 BiCS FLASH LSD10Z002TG8",
+        "https://memoryzone.com.vn/ssd-kioxia-toshiba-exceria-plus-g3-2tb-m-2-pcie-gen4-x4-bics-flash-lsd10z002tg8"
        ],
-       "16.790.000",
-       1.8
+       "5.990.000",
+       1.7
       ]
      ],
      "good": "down"
@@ -4995,16 +4963,16 @@
    ],
    "empty_text": null,
    "text": [
-    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 18.990.000 (-25,5%)",
     "RAM DDR4 AGI TURBOJET UD848 32GB 3600MHz (16Gx2) RGB - CL18: 6.000.000 (-14,3%)",
     "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 1.990.000 (-13,5%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort): 489.900.000 (-9,3%)",
     "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.650.000 (-7,6%)",
+    "SSD Biwin Black Opal NV3500 512GB PCIe Gen3 x4 NVMe M.2 BNV3500512G-RGX: 1.990.000 (-7,4%)",
     "RAM DDR4 HIKSEMI ARMOR 16GB 3200Mhz (1x16GB) BLACK - HSC416U32D2: 2.800.000 (+19,1%)",
     "RAM DDR5 TEAMGROUP T-CREATE EXPERT 128GB 6400MHz (2x64GB) BLACK: 80.000.000 (+14,3%)",
     "ASUS ExpertBook P3 PM3606CHA-MB0082W: 25.590.000 (+4,5%)",
     "Mainboard MSI PRO H610M-S WIFI DDR4 II: 2.100.000 (+2,4%)",
-    "Laptop Acer Aspire Lite 14 AL14-47P-R0TR NX.X0PSV.002 (AMD Ryzen 5 3500U | 8GB | 512GB | AMD Radeon | 14 inch FHD 60Hz | Win 11 | Xám): 16.790.000 (+1,8%)"
+    "SSD Kioxia (TOSHIBA) Exceria Plus G3 2TB M.2 PCIe Gen4 x4 BiCS FLASH LSD10Z002TG8: 5.990.000 (+1,7%)"
    ]
   },
   {
@@ -5012,7 +4980,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-27 06:40",
+   "as_of": "2026-12-27 18:18",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
