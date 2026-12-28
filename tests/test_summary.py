@@ -445,5 +445,47 @@ class MorningSend(unittest.TestCase):
         self.assertRegex(sent["date"], r"^\d{4}-\d{2}-\d{2}$")
 
 
+class FetchFileTest(unittest.TestCase):
+    """fetch_file tries again when GitHub answers a 5xx, and 404 means no file."""
+
+    class Resp:
+        def __init__(self, status, text=""):
+            self.status_code, self.text, self.headers = status, text, {}
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                import requests
+                raise requests.HTTPError(f"{self.status_code}", response=self)
+
+    def run_with(self, answers):
+        import requests
+        calls = []
+
+        def fake_get(url, **kwargs):
+            calls.append(url)
+            return answers[len(calls) - 1]
+        orig = requests.get, summary_core.FETCH_WAIT, summary_core.TOKEN
+        requests.get, summary_core.FETCH_WAIT, summary_core.TOKEN = fake_get, 0, ""
+        try:
+            return summary_core.fetch_file("fuel-price-emailer", "history.csv"), calls
+        finally:
+            requests.get, summary_core.FETCH_WAIT, summary_core.TOKEN = orig
+
+    def test_retries_a_503(self):
+        text, calls = self.run_with([self.Resp(503), self.Resp(200, "a,b")])
+        self.assertEqual(text, "a,b")
+        self.assertEqual(len(calls), 2)
+
+    def test_404_is_no_file(self):
+        text, calls = self.run_with([self.Resp(404)])
+        self.assertIsNone(text)
+        self.assertEqual(len(calls), 1)
+
+    def test_gives_up_after_three_tries(self):
+        import requests
+        with self.assertRaises(requests.HTTPError):
+            self.run_with([self.Resp(503)] * 3)
+
+
 if __name__ == "__main__":
     unittest.main()

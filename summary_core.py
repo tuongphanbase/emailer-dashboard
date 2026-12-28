@@ -29,9 +29,13 @@ from datetime import datetime, timedelta
 
 import requests
 
+import botkit
+
 OWNER = os.environ.get("GITHUB_OWNER") or "tuongphanbase"
 TOKEN = os.environ.get("GH_READ_TOKEN") or ""
 HISTORY_DAYS = 90  # how much history the charts get
+FETCH_ATTEMPTS = 3  # tries per file when GitHub answers 429/5xx or drops the connection
+FETCH_WAIT = 5  # seconds before the 2nd try (10 before the 3rd)
 
 SOURCES = OrderedDict()
 
@@ -52,12 +56,20 @@ def fetch_file(repo, path, ref="main", owner=None):
     if TOKEN:
         url = f"https://api.github.com/repos/{owner}/{repo}/contents/{path}"
         headers = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github.raw+json"}
-        resp = requests.get(url, headers=headers, params={"ref": ref}, timeout=30)
+        params = {"ref": ref}
     else:
-        resp = requests.get(f"https://raw.githubusercontent.com/{owner}/{repo}/{ref}/{path}", timeout=30)
-    if resp.status_code == 404:
-        return None
-    resp.raise_for_status()
+        url = f"https://raw.githubusercontent.com/{owner}/{repo}/{ref}/{path}"
+        headers, params = None, None
+    # GitHub sometimes answers a burst of parallel reads with a 5xx such as
+    # "503 Backend.max_conn reached" (Dec 28, 2026), which left four sections
+    # of the dashboard empty until the next run; such answers get two more tries.
+    try:
+        resp = botkit.http_get(url, headers=headers, params=params, timeout=30,
+                               attempts=FETCH_ATTEMPTS, wait=FETCH_WAIT, label=f"{repo}/{path}")
+    except requests.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            return None
+        raise
     return resp.text
 
 
