@@ -134,6 +134,118 @@
       ]
     },
     {
+      "repo": "kindle",
+      "title": "Kho trò chơi cho Kindle",
+      "icon": "📖",
+      "kind": "site",
+      "description": "Câu đố, trò chơi, bảng tin và sách cổ (Lục Vân Tiên, Chinh phụ ngâm, Cung oán) cho máy đọc Kindle, chơi được khi mất mạng."
+    },
+    {
+      "repo": "ten-duong",
+      "title": "Tên đường kể chuyện",
+      "icon": "🛣️",
+      "kind": "site",
+      "description": "Bản đồ tên đường Hà Nội, TP.HCM: bấm một con đường để biết tên ấy là ai, có dòng thời gian và đố vui."
+    },
+    {
+      "repo": "ban-do-chu-nom",
+      "title": "Bản đồ chữ Nôm",
+      "icon": "🏯",
+      "kind": "site",
+      "description": "Câu đối, hoành phi chữ Hán Nôm ở đình chùa Hà Nội, có ảnh, phiên âm, nghĩa và chế độ tự đoán."
+    },
+    {
+      "repo": "di-tich",
+      "title": "Bản đồ di tích quốc gia",
+      "icon": "🗺️",
+      "kind": "site",
+      "description": "Di tích quốc gia và quốc gia đặc biệt trên bản đồ, lọc theo tỉnh, thời kỳ, cấp xếp hạng."
+    },
+    {
+      "repo": "han-viet",
+      "title": "Từ điển Hán Việt nhỏ",
+      "icon": "漢",
+      "kind": "site",
+      "description": "Gõ từ Hán Việt (không cần dấu) hoặc chữ Hán để tách từng chữ, cách đọc, nghĩa và các từ cùng chữ."
+    },
+    {
+      "repo": "am-lich",
+      "title": "Lịch âm dương",
+      "icon": "🌕",
+      "kind": "site",
+      "description": "Lịch tháng âm dương, đổi ngày, ngày lễ, ngày giỗ riêng, bản in và bản cho Kindle."
+    },
+    {
+      "repo": "ca-dao",
+      "title": "Ca dao tục ngữ",
+      "icon": "🎋",
+      "kind": "site",
+      "description": "Tra ca dao, tục ngữ theo chủ đề, câu mỗi ngày và trò đoán vế sau."
+    },
+    {
+      "repo": "tu-truyen-viet",
+      "title": "Tủ truyện Việt",
+      "icon": "📚",
+      "kind": "site",
+      "description": "Đọc trọn bảy truyện Việt đã hết bản quyền của Nguyễn Trọng Quản, Phạm Duy Tốn, Tản Đà, Thạch Lam."
+    },
+    {
+      "repo": "dac-san",
+      "title": "Bản đồ đặc sản",
+      "icon": "🥢",
+      "kind": "site",
+      "description": "140 món đặc sản theo tỉnh trên bản đồ, tìm không dấu, đánh dấu đã thử, mở thẳng sang Quán xá."
+    },
+    {
+      "repo": "quan-xa",
+      "title": "Bản đồ quán xá",
+      "icon": "🍜",
+      "kind": "site",
+      "description": "Bản đồ quán ăn riêng của bạn: ghi quán, chấm điểm, lọc theo món; dữ liệu nằm trong trình duyệt."
+    },
+    {
+      "repo": "tap-dan",
+      "title": "Tập đàn bầu, đàn tranh",
+      "icon": "🎶",
+      "kind": "site",
+      "description": "Bài tập theo hò xự xang xê cống: nghe nốt mẫu, đánh theo, trang nghe qua micro và chấm từng nốt."
+    },
+    {
+      "repo": "instrument-visualizer",
+      "title": "Nhận diện nhạc cụ",
+      "icon": "🎻",
+      "kind": "site",
+      "description": "Nghe một bài hát và tách ra các nhạc cụ, hợp âm, nhịp; có trang tập đàn theo bài."
+    },
+    {
+      "repo": "thiep-tet",
+      "title": "Thiệp và bao lì xì Tết",
+      "icon": "🧧",
+      "kind": "site",
+      "description": "Làm thiệp Tết và bao lì xì theo bốn mẫu, tải ảnh hoặc PDF khổ A4 để in."
+    },
+    {
+      "repo": "hoa-ha-noi",
+      "title": "Mùa hoa Hà Nội",
+      "icon": "🌸",
+      "kind": "site",
+      "description": "Dự báo mùa ban, sưa, gạo, loa kèn, bằng lăng theo nhiệt độ, có thanh kéo ngày."
+    },
+    {
+      "repo": "sudoku-solver",
+      "title": "Giải Sudoku từng bước",
+      "icon": "🔢",
+      "kind": "site",
+      "description": "Nhập đề Sudoku và xem lời giải từng bước, kèm lý do cho mỗi ô."
+    },
+    {
+      "repo": "claude-release-watch",
+      "title": "Theo dõi bản phát hành Claude",
+      "icon": "🛰️",
+      "kind": "site",
+      "description": "Tin mới về các bản phát hành Claude, cập nhật mỗi ngày."
+    },
+    {
       "repo": "phone-tablet-price-emailer",
       "title": "Giá điện thoại & máy tính bảng",
       "icon": "📱",
@@ -214,7 +326,13 @@
       "title": "Văn bản pháp luật mới",
       "icon": "⚖️",
       "kind": "bot",
-      "description": "Sáng thứ Hai: luật, nghị định, thông tư mới và các mốc hiệu lực sắp tới."
+      "description": "Sáng thứ Hai: luật, nghị định, thông tư mới và các mốc hiệu lực sắp tới.",
+      "links": [
+        [
+          "So sánh luật trước và sau sửa",
+          "https://tuongphanbase.github.io/law-news-emailer/"
+        ]
+      ]
     },
     {
       "repo": "nong-lich-emailer",
@@ -222,6 +340,32 @@
       "icon": "🌾",
       "kind": "bot",
       "description": "Sáng nào cũng có thời tiết Hà Nội, tiết khí và ngày âm lịch."
+    },
+    {
+      "repo": "air-quality-emailer",
+      "title": "Chất lượng không khí",
+      "icon": "🌫️",
+      "kind": "bot",
+      "description": "Báo khi AQI ở Hà Nội, TP.HCM lên mức kém, có trang trạng thái.",
+      "links": [
+        [
+          "Trang trạng thái",
+          "https://tuongphanbase.github.io/air-quality-emailer/"
+        ]
+      ]
+    },
+    {
+      "repo": "fuel-price-emailer",
+      "title": "Giá xăng dầu",
+      "icon": "⛽",
+      "kind": "bot",
+      "description": "Báo khi Petrolimex điều chỉnh giá xăng dầu, có trang trạng thái.",
+      "links": [
+        [
+          "Trang trạng thái",
+          "https://tuongphanbase.github.io/fuel-price-emailer/"
+        ]
+      ]
     }
   ]
 }
