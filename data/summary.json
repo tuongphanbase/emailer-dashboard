@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:50:13+00:00",
+ "generated_at": "2026-12-28T09:33:20+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
+   "note": "1 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,10 +34,19 @@
      "rows": [
       [
        [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52266660198"
+       ],
+       9,
+       1,
+       "Deploy Pages lỗi lúc 16:30 28/12"
+      ],
+      [
+       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52246259079"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -73,7 +82,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52245220044"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -91,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52245245438"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -100,7 +109,7 @@
         "fuel-price-emailer",
         "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52250070974"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -133,15 +142,6 @@
       ],
       [
        [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52256193785"
-       ],
-       9,
-       0,
-       "bình thường"
-      ],
-      [
-       [
         "nong-lich-emailer",
         "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52248502450"
        ],
@@ -162,18 +162,18 @@
     }
    ],
    "text": [
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:30 28/12 (1/9 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/10 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/8 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
-    "currency-rate-emailer: bình thường (0/6 lỗi)",
-    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
     "apps-gone-free-emailer: bình thường (0/6 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/9 lỗi)",
     "nong-lich-emailer: bình thường (0/4 lỗi)",
     "law-news-emailer: bình thường (0/2 lỗi)"
    ]
