@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:19:44+00:00",
+ "generated_at": "2026-12-28T07:58:52+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -32,15 +32,6 @@
       }
      ],
      "rows": [
-      [
-       [
-        "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions"
-       ],
-       1,
-       0,
-       "không chạy lần nào"
-      ],
       [
        [
         "gold-price-emailer",
@@ -71,9 +62,9 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52150751363"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52247836603"
        ],
-       6,
+       8,
        0,
        "bình thường"
       ],
@@ -107,18 +98,18 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52195726371"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52250070974"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52242766470"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52247517618"
        ],
-       6,
+       8,
        0,
        "bình thường"
       ],
@@ -143,9 +134,18 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52089625563"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52251654914"
        ],
        9,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "nong-lich-emailer",
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52248502450"
+       ],
+       3,
        0,
        "bình thường"
       ],
@@ -162,19 +162,19 @@
     }
    ],
    "text": [
-    "nong-lich-emailer: không chạy lần nào (0/1 lỗi)",
     "gold-price-emailer: bình thường (0/6 lỗi)",
     "tech-price-mailer: bình thường (0/10 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/6 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/8 lỗi)",
     "vn-stock-price-emailer: bình thường (0/6 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
     "currency-rate-emailer: bình thường (0/6 lỗi)",
-    "fuel-price-emailer: bình thường (0/4 lỗi)",
-    "air-quality-emailer: bình thường (0/6 lỗi)",
+    "fuel-price-emailer: bình thường (0/5 lỗi)",
+    "air-quality-emailer: bình thường (0/8 lỗi)",
     "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/7 lỗi)",
     "reddit-top-post-emailer: bình thường (0/9 lỗi)",
+    "nong-lich-emailer: bình thường (0/3 lỗi)",
     "law-news-emailer: bình thường (0/2 lỗi)"
    ]
   },
@@ -5047,7 +5047,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-27 18:18",
+   "as_of": "2026-12-28 07:30",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5118,22 +5118,22 @@
       ],
       [
        [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
-       ],
-       3450000,
-       "24hStore",
-       6,
-       0.0
-      ],
-      [
-       [
         "Xiaomi Redmi Note 17 128GB",
         "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
        ],
        4290000,
        "24hStore",
        6,
+       0.0
+      ],
+      [
+       [
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+       ],
+       26290000,
+       "24hStore",
+       5,
        0.0
       ],
       [
@@ -5145,6 +5145,16 @@
        "Di Động Việt",
        5,
        -2.57
+      ],
+      [
+       [
+        "Samsung Galaxy Tab A11 64GB",
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
+       ],
+       3450000,
+       "24hStore",
+       5,
+       0.0
       ],
       [
        [
@@ -5165,16 +5175,6 @@
        "24hStore",
        4,
        0.0
-      ],
-      [
-       [
-        "Apple iPhone 17 256GB",
-        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
-       ],
-       26290000,
-       "24hStore",
-       4,
-       0.0
       ]
      ],
      "good": "down"
@@ -5185,12 +5185,12 @@
     "Apple iPhone 18 Pro Max 256GB: 38.990.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 35.990.000 (24hStore)",
-    "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
     "Xiaomi Redmi Note 17 128GB: 4.290.000 (24hStore)",
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
     "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
+    "Samsung Galaxy Tab A11 64GB: 3.450.000 (24hStore)",
     "Apple iPad Air M4 11 128GB: 18.565.000 (Hoàng Hà Mobile)",
-    "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
-    "Apple iPhone 17 256GB: 26.290.000 (24hStore)"
+    "Apple iPhone 15 128GB: 19.490.000 (24hStore)"
    ]
   },
   {
