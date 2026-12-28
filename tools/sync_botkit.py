@@ -37,6 +37,7 @@ BOTS = [
     "air-quality-emailer",
     "fuel-price-emailer",
     "law-news-emailer",
+    "nong-lich-emailer",
 ]
 
 # The bots that draw a history chart.

@@ -62,6 +62,11 @@
       "workflow": "send-reddit.yml"
     },
     {
+      "name": "nong-lich-emailer",
+      "category": "life",
+      "workflow": "send-nong-lich.yml"
+    },
+    {
       "name": "law-news-emailer",
       "category": "life",
       "workflow": "weekly-bulletin.yml",
@@ -210,6 +215,13 @@
       "icon": "⚖️",
       "kind": "bot",
       "description": "Sáng thứ Hai: luật, nghị định, thông tư mới và các mốc hiệu lực sắp tới."
+    },
+    {
+      "repo": "nong-lich-emailer",
+      "title": "Nông lịch",
+      "icon": "🌾",
+      "kind": "bot",
+      "description": "Sáng nào cũng có thời tiết Hà Nội, tiết khí và ngày âm lịch."
     }
   ]
 }
