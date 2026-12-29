@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:19:50+00:00",
+ "generated_at": "2026-12-29T07:37:57+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -53,9 +53,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52402204753"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52473015705"
        ],
-       4,
+       7,
        0,
        "bình thường"
       ],
@@ -73,7 +73,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52404143702"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
@@ -91,7 +91,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52444785632"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -118,7 +118,7 @@
         "air-quality-emailer",
         "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52471672360"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
@@ -143,7 +143,7 @@
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52468416316"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52473735012"
        ],
        7,
        0,
@@ -164,14 +164,14 @@
    "text": [
     "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:30 28/12 (1/11 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
-    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/10 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/3 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
-    "interest-rate-emailer: bình thường (0/3 lỗi)",
+    "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
     "fuel-price-emailer: bình thường (0/3 lỗi)",
-    "air-quality-emailer: bình thường (0/9 lỗi)",
+    "air-quality-emailer: bình thường (0/8 lỗi)",
     "apps-gone-free-emailer: bình thường (0/4 lỗi)",
     "9gag-meme-emailer: bình thường (0/5 lỗi)",
     "nong-lich-emailer: bình thường (0/7 lỗi)",
@@ -5015,6 +5015,30 @@
      "rows": [
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
+      ],
+      [
+       [
+        "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX",
+        "https://memoryzone.com.vn/ssd-biwin-black-opal-nv7400-512gb-pcie-gen4-x4-nvme-bnv7400512g-rgx"
+       ],
+       "2.550.000",
+       -3.8
+      ],
+      [
+       [
         "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7",
         "https://memoryzone.com.vn/vga-asus-prime-geforce-rtx-5070-white-oc-edition-12gb-gddr7"
        ],
@@ -5052,18 +5076,18 @@
      "rows": [
       [
        [
+        "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc)",
+        "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb935w.html"
+       ],
+       "25.490.000",
+       34.2
+      ],
+      [
+       [
         "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
         "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx"
        ],
        "2.650.000",
-       8.2
-      ],
-      [
-       [
-        "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG",
-        "https://memoryzone.com.vn/ssd-lexar-nm790-1tb-m-2-pcie-gen4-x4-nvme-lnm790x001t-rnnng"
-       ],
-       "3.950.000",
        8.2
       ],
       [
@@ -5076,18 +5100,18 @@
       ],
       [
        [
+        "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG",
+        "https://memoryzone.com.vn/ssd-lexar-nm790-1tb-m-2-pcie-gen4-x4-nvme-lnm790x001t-rnnng"
+       ],
+       "3.850.000",
+       5.5
+      ],
+      [
+       [
         "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX",
         "https://memoryzone.com.vn/ssd-biwin-m350-500gb-pcie-gen4-x4-nvme-bm350nn500g-rgx"
        ],
        "2.090.000",
-       5.0
-      ],
-      [
-       [
-        "Laptop Acer Swift Air 14 SFA14-I31-34NF (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Green/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-swift-air-14-sfa14-i31-34nf-core-3-304-12gb-512gb-14-fhd-ips-120hz-win-11"
-       ],
-       "20.990.000",
        5.0
       ]
      ],
@@ -5096,13 +5120,16 @@
    ],
    "empty_text": null,
    "text": [
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13%)",
+    "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX: 2.550.000 (-3,8%)",
     "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7: 29.900.000 (-3,2%)",
     "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG: 3.650.000 (-2,7%)",
+    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
     "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)",
-    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.950.000 (+8,2%)",
     "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX: 3.650.000 (+5,8%)",
-    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 2.090.000 (+5%)",
-    "Laptop Acer Swift Air 14 SFA14-I31-34NF (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Green/ Win 11): 20.990.000 (+5%)"
+    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.850.000 (+5,5%)",
+    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 2.090.000 (+5%)"
    ]
   },
   {
