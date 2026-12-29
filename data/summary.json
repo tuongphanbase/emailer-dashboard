@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:55:37+00:00",
+ "generated_at": "2026-12-29T07:19:50+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,7 +37,7 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52266660198"
        ],
-       10,
+       11,
        1,
        "Deploy Pages lỗi lúc 16:30 28/12"
       ],
@@ -62,9 +62,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52397350337"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52468257108"
        ],
-       7,
+       10,
        0,
        "bình thường"
       ],
@@ -73,7 +73,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52404143702"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -116,9 +116,9 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52452643588"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52471672360"
        ],
-       8,
+       9,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52435443014"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -136,25 +136,25 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52424341879"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52451361103"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52468416316"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "law-news-emailer",
-        "https://github.com/tuongphanbase/law-news-emailer/actions/runs/52352247301"
+        "https://github.com/tuongphanbase/law-news-emailer/actions/runs/52470473506"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ]
@@ -162,20 +162,20 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:30 28/12 (1/10 lỗi)",
+    "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:30 28/12 (1/11 lỗi)",
     "gold-price-emailer: bình thường (0/3 lỗi)",
     "tech-price-mailer: bình thường (0/4 lỗi)",
-    "house-price-emailer: bình thường (0/7 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
+    "house-price-emailer: bình thường (0/10 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
     "vn-stock-price-emailer: bình thường (0/3 lỗi)",
     "interest-rate-emailer: bình thường (0/3 lỗi)",
     "currency-rate-emailer: bình thường (0/3 lỗi)",
     "fuel-price-emailer: bình thường (0/3 lỗi)",
-    "air-quality-emailer: bình thường (0/8 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/3 lỗi)",
-    "9gag-meme-emailer: bình thường (0/4 lỗi)",
-    "nong-lich-emailer: bình thường (0/6 lỗi)",
-    "law-news-emailer: bình thường (0/3 lỗi)"
+    "air-quality-emailer: bình thường (0/9 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
+    "9gag-meme-emailer: bình thường (0/5 lỗi)",
+    "nong-lich-emailer: bình thường (0/7 lỗi)",
+    "law-news-emailer: bình thường (0/4 lỗi)"
    ]
   },
   {
