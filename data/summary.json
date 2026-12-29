@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:17:36+00:00",
+ "generated_at": "2026-12-29T17:22:04+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,19 +34,10 @@
      "rows": [
       [
        [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52266660198"
-       ],
-       13,
-       1,
-       "Deploy Pages lỗi lúc 16:30 28/12"
-      ],
-      [
-       [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52486582201"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52570046072"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
@@ -55,16 +46,16 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52473015705"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52468257108"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52570803543"
        ],
-       10,
+       11,
        0,
        "bình thường"
       ],
@@ -80,16 +71,16 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52486154114"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52568799561"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52444785632"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52518724738"
        ],
        4,
        0,
@@ -98,18 +89,18 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52486180430"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52568893013"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52430734714"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52494987835"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -125,18 +116,27 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52435443014"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52500485774"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52424341879"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52538127142"
        ],
        5,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52499459208"
+       ],
+       11,
        0,
        "bình thường"
       ],
@@ -154,7 +154,7 @@
         "law-news-emailer",
         "https://github.com/tuongphanbase/law-news-emailer/actions/runs/52470473506"
        ],
-       4,
+       2,
        0,
        "bình thường"
       ]
@@ -162,20 +162,20 @@
     }
    ],
    "text": [
-    "reddit-top-post-emailer: Deploy Pages lỗi lúc 16:30 28/12 (1/13 lỗi)",
-    "gold-price-emailer: bình thường (0/4 lỗi)",
-    "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/10 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
+    "tech-price-mailer: bình thường (0/5 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
-    "currency-rate-emailer: bình thường (0/4 lỗi)",
-    "fuel-price-emailer: bình thường (0/3 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
     "air-quality-emailer: bình thường (0/10 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/3 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
     "9gag-meme-emailer: bình thường (0/5 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
-    "law-news-emailer: bình thường (0/4 lỗi)"
+    "law-news-emailer: bình thường (0/2 lỗi)"
    ]
   },
   {
@@ -183,7 +183,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -520,6 +520,10 @@
         [
          "2026-12-29",
          134400000
+        ],
+        [
+         "2026-12-30",
+         134400000
         ]
        ]
       },
@@ -852,6 +856,10 @@
         ],
         [
          "2026-12-29",
+         134400000
+        ],
+        [
+         "2026-12-30",
          134400000
         ]
        ]
@@ -1186,6 +1194,10 @@
         [
          "2026-12-29",
          134400000
+        ],
+        [
+         "2026-12-30",
+         134400000
         ]
        ]
       }
@@ -1238,7 +1250,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-29 15:57",
+   "as_of": "2026-12-29 23:55",
    "blocks": [
     {
      "type": "tiles",
@@ -4725,6 +4737,11 @@
      ],
      "rows": [
       [
+       "BIDV",
+       6.8,
+       5.9
+      ],
+      [
        "VPBank",
        6.6,
        6.4
@@ -4751,11 +4768,6 @@
       ],
       [
        "Vietcombank",
-       5.4,
-       5.4
-      ],
-      [
-       "BIDV",
        5.4,
        5.4
       ],
@@ -4808,12 +4820,12 @@
     }
    ],
    "text": [
+    "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
     "MB Bank: 6,3%",
     "Techcombank: 6,25%",
-    "TPBank: 5,5%",
-    "Vietcombank: 5,4%"
+    "TPBank: 5,5%"
    ]
   },
   {
@@ -4848,7 +4860,7 @@
          20930
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          20930
         ]
        ]
@@ -4873,7 +4885,7 @@
          18630
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          18630
         ]
        ]
@@ -4898,7 +4910,7 @@
          17900
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          17900
         ]
        ]
@@ -4923,7 +4935,7 @@
          24450
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          24450
         ]
        ]
@@ -4948,7 +4960,7 @@
          22350
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          22350
         ]
        ]
@@ -4973,7 +4985,7 @@
          22020
         ],
         [
-         "2026-12-29",
+         "2026-12-30",
          22020
         ]
        ]
