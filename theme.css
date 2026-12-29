@@ -162,3 +162,7 @@ a{color:var(--brand);}
   .appbar{gap:12px;padding:0 12px;}
   .appbar-link{display:none;}
 }
+/* Phones: the "Bot" tab already leads home, so drop the name to keep all three tabs in view. */
+@media (max-width:420px){
+  .appbar-name{display:none;}
+}
