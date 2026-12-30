@@ -1,10 +1,13 @@
 name: Flight prices - climate averages
 
 # flight-price/khi-hau.json: average weather of each month for every destination, for
-# the "Tháng này đi đâu" page. The averages hardly change, so this runs only
-# when the list of destinations or the script changes (about 31 requests to
-# Open-Meteo, a few seconds apart), or by hand.
+# the "Tháng này đi đâu" page. The averages hardly change: a run asks
+# Open-Meteo only for the places not in the file yet (20 s apart), so the
+# daily run below makes no request once every place is there. It also runs
+# when the list of destinations or the script changes, or by hand.
 on:
+  schedule:
+    - cron: "17 2 * * *"
   push:
     branches: [main]
     paths: ["flight-price/tools/build_climate.py", "flight-price/diem-den.json", ".github/workflows/flight-price-climate.yml"]

@@ -4,7 +4,8 @@
 Run by hand, rarely (the averages hardly change): one request per destination
 to Open-Meteo's historical weather API (free for non-commercial use, data
 CC BY 4.0, https://open-meteo.com/), over the 10 full years START..END, with a
-pause between requests so the server is not hammered.
+pause between requests so the server is not hammered. A "too many requests"
+answer stops the run; the places still missing come on the next run.
 
     python tools/build_climate.py            # only places not in the file yet
     python tools/build_climate.py --all      # every place again
@@ -20,6 +21,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,6 +29,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://archive-api.open-meteo.com/v1/archive"
 START, END = "2016-01-01", "2025-12-31"
 OUT = os.path.join(ROOT, "khi-hau.json")
+# A 10-year daily request counts as many calls in Open-Meteo's fair-use limit
+# (the first full run got 429 after about 15 places), so space them out.
+PAUSE = 20
 
 
 def monthly(daily):
@@ -100,9 +105,15 @@ def main(argv):
         todo = [d for d in dests if every or d["code"] not in places]
     for i, d in enumerate(todo):
         if i:
-            time.sleep(3)
+            time.sleep(PAUSE)
         try:
             data = fetch(d["lat"], d["lon"])
+        except urllib.error.HTTPError as e:
+            print(f"{d['code']}: failed ({e}); kept the old values", file=sys.stderr, flush=True)
+            if e.code == 429:
+                print("Open-Meteo says too many requests: stopping, the rest comes on a later run.", flush=True)
+                break
+            continue
         except Exception as e:  # noqa: BLE001
             print(f"{d['code']}: failed ({e}); kept the old values", file=sys.stderr, flush=True)
             continue
