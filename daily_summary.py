@@ -20,7 +20,7 @@ and email a single morning digest.
         -> lists the sources you can use in config.json
 
 Sources live in summary_sources.py and return generic blocks (charts, tiles,
-tables; see summary_core.py), so the email and the dashboard draw a new
+tables, and for the bots' own sections lines and cards; see summary_core.py), so the email and the dashboard draw a new
 source without any change. The email's charts are inline PNGs (botchart.py). Each section degrades gracefully if its data
 isn't there yet.
 
@@ -213,7 +213,70 @@ def block_html(block):
         return email_table(["", block.get("unit") or "Giá trị", "Thay đổi"],
                            [[escape(i["label"]), fmt_cell(i["value"], "num"), fmt_change(i.get("change_pct"), i.get("note"), block.get("good", "up"))]
                             for i in block["items"]], (1, 2))
+    if kind == "lines":
+        return lines_html(block)
+    if kind == "cards":
+        return cards_html(block)
+    if kind == "links":
+        return links_html(block)
     return ""  # charts: see section_chart()
+
+
+def links_html(block):
+    """A list of links (stories, listings) with a grey note after each. Kept
+    light: with every bot in it, the email must stay under the ~100 KB at
+    which Gmail cuts a message short."""
+    out = []
+    for i in block.get("items") or []:
+        title, url = escape(str(i.get("title") or "")), escape(str(i.get("url") or ""))
+        name = f'<a href="{url}" style="color:#1D2129">{title}</a>' if url else title
+        meta = f' <span style="color:#6E7581">· {escape(str(i["meta"]))}</span>' if i.get("meta") else ""
+        out.append(f"<li>{name}{meta}</li>")
+    head = (f'<div style="font-size:13px;font-weight:600;color:#596170;margin-top:8px">{escape(block["heading"])}</div>'
+            if block.get("heading") else "")
+    return head + f'<ul style="margin:4px 0;padding-left:18px;font-size:13px;line-height:1.5">{"".join(out)}</ul>'
+
+
+def lines_html(block):
+    """A few lines of text (a bot's digest): "- " lines become a list, a
+    "large" block (a verse) is set bigger, line breaks inside a line are kept."""
+    big = block.get("size") == "large"
+    style = ("font-family:'Times New Roman',Times,'Noto Serif',serif; font-size:18px; line-height:1.55;"
+             if big else "font-size:13px; line-height:1.5;")
+    out = []
+    if block.get("heading"):
+        out.append(f'<div style="font-size:13px; font-weight:600; color:#596170; margin-top:8px;">{escape(block["heading"])}</div>')
+    bullets = []
+    for line in block.get("lines") or []:
+        line = str(line)
+        if line.startswith("- "):
+            bullets.append(f"<li>{escape(line[2:])}</li>")
+            continue
+        if bullets:
+            out.append(f'<ul style="margin:2px 0 4px 18px; padding:0; font-size:13px; line-height:1.5;">{"".join(bullets)}</ul>')
+            bullets = []
+        out.append(f'<p style="margin:3px 0; color:#1D2129; {style}">{escape(line).replace(chr(10), "<br>")}</p>')
+    if bullets:
+        out.append(f'<ul style="margin:2px 0 4px 18px; padding:0; font-size:13px; line-height:1.5;">{"".join(bullets)}</ul>')
+    return "".join(out)
+
+
+def cards_html(block):
+    """Items with a picture (memes, app icons): one row each, the picture on the left."""
+    width = int(block.get("image_width") or 72)
+    rows = []
+    for i in block.get("items") or []:
+        title = escape(str(i.get("title") or ""))
+        url = escape(str(i.get("url") or ""))
+        name = f'<a href="{url}" style="color:#1D2129;font-weight:600">{title}</a>' if url else title
+        meta = f'<br><span style="font-size:12px;color:#6E7581">{escape(str(i["meta"]))}</span>' if i.get("meta") else ""
+        image = (f'<img src="{escape(str(i["image"]))}" width="{width}" alt="" style="display:block;width:{width}px;'
+                 f'height:auto;border-radius:6px">' if i.get("image") else "")
+        pic = f'<a href="{url}">{image}</a>' if image and url else image
+        rows.append(f'<tr><td width="{width + 10}" valign="top" style="padding:5px 10px 5px 0">{pic}</td>'
+                    f'<td valign="top" style="padding:5px 0;font-size:13px">{name}{meta}</td></tr>')
+    return ('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'style="border-collapse:collapse;margin:4px 0">{"".join(rows)}</table>')
 
 
 def build_email(summary):
@@ -221,6 +284,8 @@ def build_email(summary):
     parts, text, images = [], [], []
     for s in summary.get("sections", []):
         title = escape(s["title"])  # section icons are not drawn: headings stay plain text
+        if s.get("hidden"):  # a weekly bot's section, on the days it has nothing new
+            continue
         if not s.get("ok"):
             parts.append(email_section(title, unavailable(s)))
             continue
@@ -232,9 +297,15 @@ def build_email(summary):
                 images.append((f"chart-{s['id']}", chart["png"], f"{s['id']}.png"))
         if not inner:
             inner = f'<p style="color:#6E7581; font-size:13px; margin:4px 0;">{escape(s.get("empty_text") or "Không có gì mới.")}</p>'
+        link = s.get("link")
+        if isinstance(link, list) and len(link) == 2 and link[1]:
+            inner += (f'<p style="font-size:13px; margin:8px 0 0;"><a href="{escape(str(link[1]))}" '
+                      f'style="color:#3B5BDB;">{escape(str(link[0]))}</a></p>')
         note = " · ".join(x for x in (s.get("note"), f"Cập nhật {s['as_of']}" if s.get("as_of") else None) if x)
         parts.append(email_section(title, inner, note or None))
         text += [s["title"].upper()] + [f"  {line}" for line in s.get("text", [])]
+        if isinstance(link, list) and len(link) == 2 and link[1]:
+            text.append(f"  {link[0]}: {link[1]}")
         text += [f"  {line}" for line in (chart["text"] if chart else [])] + [""]
 
     now = datetime.now(TZ)

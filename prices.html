@@ -58,7 +58,7 @@
     compact: true,
   }).then(data => {
     const jump = document.getElementById('jump');
-    ((data && data.sections) || []).filter(s => s.ok && s.id !== 'health').forEach(s => {
+    ((data && data.sections) || []).filter(s => s.ok && s.id !== 'health' && !s.digest).forEach(s => {
       const a = document.createElement('a');
       a.href = `#m-${s.id}`; a.textContent = s.title;
       jump.appendChild(a);

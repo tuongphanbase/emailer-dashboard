@@ -67,6 +67,16 @@
       "workflow": "send-nong-lich.yml"
     },
     {
+      "name": "ca-dao",
+      "category": "life",
+      "workflow": "send-ca-dao.yml"
+    },
+    {
+      "name": "am-lich",
+      "category": "life",
+      "workflow": "send-am-lich.yml"
+    },
+    {
       "name": "law-news-emailer",
       "category": "life",
       "workflow": "weekly-bulletin.yml",
@@ -75,6 +85,9 @@
   ],
   "summary_sources": [
     "health",
+    {"source": "digest", "id": "nong-lich", "title": "Nông lịch hôm nay", "icon": "🌾", "repo": "nong-lich-emailer"},
+    {"source": "digest", "id": "am-lich", "title": "Lịch âm", "icon": "🌙", "repo": "am-lich"},
+    {"source": "digest", "id": "ca-dao", "title": "Ca dao hôm nay", "icon": "📜", "repo": "ca-dao"},
     "gold",
     "currency",
     "stocks",
@@ -82,7 +95,17 @@
     "fuel",
     "tech",
     "phones",
-    "air"
+    "air",
+    {"source": "digest", "id": "law", "title": "Luật mới trong tuần", "icon": "⚖️", "repo": "law-news-emailer",
+     "max_age_hours": 30, "hide_when_old": true},
+    {"source": "digest", "id": "house", "title": "Tin đăng nhà Hà Nội", "icon": "🏠", "repo": "house-price-emailer",
+     "max_age_hours": 0, "limit": 12, "empty_text": "Không có tin đăng mới."},
+    {"source": "digest", "id": "hacker-news", "title": "Hacker News", "icon": "🟧", "repo": "reddit-top-post-emailer",
+     "limit": 15},
+    {"source": "digest", "id": "apps-free", "title": "App iOS đang miễn phí", "icon": "📲", "repo": "apps-gone-free-emailer",
+     "max_age_hours": 0, "layout": "cards", "image_width": 40, "limit": 10, "empty_text": "Không có app mới miễn phí."},
+    {"source": "digest", "id": "memes", "title": "Meme 9GAG", "icon": "😂", "repo": "9gag-meme-emailer",
+     "layout": "cards", "image_width": 140, "limit": 9, "empty_text": "Không có meme mới."}
   ],
   "projects": [
     {

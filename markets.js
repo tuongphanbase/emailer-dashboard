@@ -360,7 +360,8 @@
     const container = OPTS.sections;
     container.replaceChildren();
     // Bot health is for the morning email; the home page shows run status itself.
-    const sections = (SUMMARY.sections || []).filter(s => s.id !== 'health');
+    // The bots' own sections (memes, ca dao...) are for the email only.
+    const sections = (SUMMARY.sections || []).filter(s => s.id !== 'health' && !s.digest);
     const only = OPTS.only ? sections.filter(s => OPTS.only.includes(s.id)) : sections;
     only.map(s => renderSection(container, s)).forEach(fill => fill());
   }

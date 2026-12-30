@@ -710,9 +710,19 @@ async function loadLatestEmail(repo){
   const lineEl  = document.getElementById(`mail-line-${repo.name}`);
   const panelEl = document.getElementById(`mail-panel-${repo.name}`);
   try{
-    const res = await fetch(`https://raw.githubusercontent.com/${OWNER}/${repo.name}/main/latest.json?_=${Date.now()}`);
-    if(!res.ok) throw new Error('not found');
-    const data = await res.json();
+    // Since 30/12/2026 most bots send no email of their own: they save
+    // docs/digest.json for the morning summary. Show whichever is newer.
+    const base = `https://raw.githubusercontent.com/${OWNER}/${repo.name}/main`;
+    const get = path => fetch(`${base}/${path}?_=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+    const [mail, digest] = await Promise.all([get('latest.json'), get('docs/digest.json')]);
+    const mailAt = mail && (mail.sent_at || mail.timestamp) || '';
+    let data = mail;
+    if(digest && digest.generated_at && !(new Date(mailAt) >= new Date(digest.generated_at))){
+      const items = (digest.items || []).map(i => i.title + (i.meta ? ` (${i.meta})` : ''));
+      data = {subject: 'Lưu cho bản tin sáng', sent_at: digest.generated_at,
+              preview: [...(digest.text || []), ...items].join('\n').slice(0, 1500) || '(không có tin mới)'};
+    }
+    if(!data) throw new Error('not found');
     const subject = data.subject || '(không có tiêu đề)';
     const body    = data.preview || data.body || '(không lưu nội dung)';
     const sentAt  = data.sent_at || data.timestamp || null;
@@ -723,7 +733,7 @@ async function loadLatestEmail(repo){
     panelEl.innerHTML = `
       <div class="subject">${escapeHtml(subject)}</div>
       <div class="body-text">${escapeHtml(body)}</div>
-      <div class="sent">Gửi ${sentAt ? timeAgo(sentAt) : '—'}</div>
+      <div class="sent">${data === mail ? 'Gửi' : 'Lưu'} ${sentAt ? timeAgo(sentAt) : '—'}</div>
     `;
     const toggle = () => {
       const isOpen = panelEl.classList.toggle('open');

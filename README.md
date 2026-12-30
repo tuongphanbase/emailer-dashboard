@@ -79,6 +79,21 @@ HNX or UPCOM moved 2% or more on the day (once per index and day), and
 RAM/SSD/laptop prices when an item got 10% or more cheaper than in its last
 email. The thresholds are in each bot's send workflow.
 
+Since 30/12/2026 the other bots send no daily email of their own either: each
+one saves its part of the morning email to `docs/digest.json` in its repo
+(`botkit.save_digest()` / `botkit.add_digest_items()`), and the `digest`
+source puts it in the summary, one section per bot (config.json ->
+`summary_sources`): Nông lịch, Lịch âm, Ca dao, Luật mới (only the morning
+after the weekly run), Hacker News, the day's new Hanoi house listings, iOS
+apps gone free and 9GAG memes. A bot that runs several times a day adds items
+as they come, and the email lists those first seen since the last morning
+email (`data/summary_sent.json`). A daily bot's file older than 20 hours is
+shown as "chưa có bản mới" rather than as today's. Still sent on their own,
+as alerts: fuel prices when Petrolimex changes them, air quality when the AQI
+reaches the threshold, and phone prices when a watched model reaches its
+target or a price drops 10% or more. The dashboard pages leave the digest
+sections out; they are for the email.
+
 Secrets (Settings -> Secrets and variables -> Actions):
 
 - `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`, `SUMMARY_RECIPIENT`: for the email

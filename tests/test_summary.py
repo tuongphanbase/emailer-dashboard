@@ -8,6 +8,7 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -52,6 +53,24 @@ FILES = {
         {"key": "b", "model": "Only One Shop 64GB", "category": "phone",
          "offers": [{"shop": "t", "shop_name": "Tiki", "price": 3_000_000}], "history": []}]}),
 }
+
+NOW = datetime.now(timezone.utc)
+ago = lambda hours: (NOW - timedelta(hours=hours)).isoformat(timespec="seconds")  # noqa: E731
+FILES.update({
+    ("ca-dao", "docs/digest.json"): json.dumps({
+        "generated_at": ago(1), "link": ["Tra cứu thêm", "https://x/ca-dao/"],
+        "blocks": [{"type": "lines", "size": "large", "lines": ["Công cha như núi Thái Sơn\nNghĩa mẹ như nước"]}],
+        "text": ["Công cha như núi Thái Sơn"]}),
+    ("nong-lich-emailer", "docs/digest.json"): json.dumps({"generated_at": ago(30), "blocks": [], "text": []}),
+    ("law-news-emailer", "docs/digest.json"): json.dumps({"generated_at": ago(24 * 6), "blocks": []}),
+    ("9gag-meme-emailer", "docs/digest.json"): json.dumps({"generated_at": ago(5), "items": [
+        {"id": "a", "title": "Old meme", "url": "https://9gag.com/a", "image": "https://i/a.jpg", "seen_at": ago(40)},
+        {"id": "b", "title": "Meme 1", "url": "https://9gag.com/b", "image": "https://i/b.jpg", "meta": "900 upvotes", "seen_at": ago(5)},
+        {"id": "c", "title": "Meme 2", "url": "https://9gag.com/c", "image": "https://i/c.jpg", "seen_at": ago(5)}]}),
+    ("house-price-emailer", "docs/digest.json"): json.dumps({"generated_at": ago(2), "items": [
+        {"id": str(n), "title": f"Nhà {n}", "url": f"https://m/{n}", "meta": "Cầu Giấy · 50 m² · 5 tỷ", "seen_at": ago(n)}
+        for n in range(1, 5)]}),
+})
 
 
 def fake_fetch(repo, path, ref="main", owner=None):
@@ -287,6 +306,43 @@ class Sources(unittest.TestCase):
         self.assertFalse(s["ok"])  # nothing readable at all
         self.assertIn("không đọc được", s["blocks"][0]["rows"][0][3])
 
+    def test_digest_lines_and_link(self):
+        s = self.run_source("digest", repo="ca-dao")
+        self.assertTrue(s["ok"] and s["digest"])
+        self.assertEqual(s["blocks"][0]["type"], "lines")
+        self.assertEqual(s["link"], ["Tra cứu thêm", "https://x/ca-dao/"])
+
+    def test_digest_too_old_is_not_today_news(self):
+        s = self.run_source("digest", repo="nong-lich-emailer")
+        self.assertFalse(s["ok"])
+        self.assertFalse(s["hidden"])
+        self.assertIn("chưa có bản mới", s["reason"])
+        law = self.run_source("digest", repo="law-news-emailer", max_age_hours=30, hide_when_old=True)
+        self.assertTrue(law["hidden"])
+        self.assertTrue(self.run_source("digest", repo="missing", hide_when_old=True)["hidden"])
+
+    def test_digest_items_since_the_last_email_newest_first(self):
+        with mock.patch.object(summary_sources, "items_since", return_value=NOW - timedelta(hours=24)):
+            memes = self.run_source("digest", repo="9gag-meme-emailer", max_age_hours=0, layout="cards")
+            house = self.run_source("digest", repo="house-price-emailer", max_age_hours=0, limit=2)
+        cards = memes["blocks"][0]
+        self.assertEqual(cards["type"], "cards")
+        self.assertEqual([i["title"] for i in cards["items"]], ["Meme 1", "Meme 2"])  # the 40-hour-old one is out
+        self.assertEqual(house["blocks"][0]["type"], "links")
+        self.assertEqual([i["title"] for i in house["blocks"][0]["items"]], ["Nhà 1", "Nhà 2"])
+        self.assertEqual(house["note"], "và 2 tin khác")
+
+    def test_items_since_uses_the_last_morning_email(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "sent.json")
+            with open(path, "w") as f:
+                json.dump({"date": "x", "at": (NOW - timedelta(hours=20)).isoformat()}, f)
+            self.assertEqual(round((NOW - summary_sources.items_since(NOW, 24, path)).total_seconds() / 3600), 20)
+            with open(path, "w") as f:
+                json.dump({"at": (NOW - timedelta(days=5)).isoformat()}, f)
+            self.assertEqual(round((NOW - summary_sources.items_since(NOW, 24, path)).total_seconds() / 3600), 24)
+            self.assertEqual(round((NOW - summary_sources.items_since(NOW, 24, path + "x")).total_seconds() / 3600), 24)
+
     def test_csv_history_needs_no_code(self):
         s = self.run_source("csv_history", repo="vn-stock-price-emailer", path="price_history.csv",
                             key_col="ticker", value_col="close", keys=["FPT"])
@@ -375,7 +431,11 @@ class ConfigAndEmail(unittest.TestCase):
 
     def test_repo_config_is_valid(self):
         entries = daily_summary.load_source_config(os.path.join(ROOT, "config.json"))
-        self.assertEqual([e["id"] for e in entries], ["health"] + daily_summary.DEFAULT_SOURCES)
+        ids = [e["id"] for e in entries]
+        self.assertEqual([i for i in ids if i in daily_summary.DEFAULT_SOURCES + ["health"]],
+                         ["health"] + daily_summary.DEFAULT_SOURCES)
+        self.assertEqual({e["source"] for e in entries if e["id"] not in daily_summary.DEFAULT_SOURCES + ["health"]},
+                         {"digest"})
 
     def test_email_renders_every_block(self):
         orig = summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak
@@ -388,9 +448,12 @@ class ConfigAndEmail(unittest.TestCase):
         sections.append({"id": "x", "title": "Broken", "ok": False, "reason": "lỗi: boom"})
         subject, html, text, _ = daily_summary.build_email({"sections": sections})
         self.assertIn("Tổng hợp buổi sáng", subject)
-        for needle in ("Tình trạng các bot", "currency-rate-emailer", "Giá vàng", "120.000.000", "USD", "https://x.vn/ssd", "Apple iPhone 16 128GB", "lỗi: boom"):
+        for needle in ("Tình trạng các bot", "currency-rate-emailer", "Giá vàng", "120.000.000", "USD", "https://x.vn/ssd", "Apple iPhone 16 128GB", "lỗi: boom",
+                       "Công cha như núi Thái Sơn<br>Nghĩa mẹ", "https://x/ca-dao/", "Nhà 1", "https://i/b.jpg"):
             self.assertIn(needle, html)
         self.assertIn("GIÁ VÀNG", text)
+        self.assertNotIn("Luật mới trong tuần", html)  # a weekly bot's old section is left out
+        self.assertIn("Nông lịch hôm nay", html)  # a daily one that is late says so
 
     def test_email_draws_the_history_as_inline_images(self):
         points = [["2026-12-01", 100], ["2026-12-02", 110]]

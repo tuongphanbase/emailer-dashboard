@@ -38,6 +38,8 @@ BOTS = [
     "fuel-price-emailer",
     "law-news-emailer",
     "nong-lich-emailer",
+    "ca-dao",
+    "am-lich",
 ]
 
 # The bots that draw a history chart.

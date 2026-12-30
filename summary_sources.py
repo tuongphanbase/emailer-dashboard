@@ -392,3 +392,79 @@ def phones(opt):
             "blocks": [{**table([col("Model", "link"), col("Rẻ nhất (VND)", "num"), col("Cửa hàng"),
                               col("Số shop", "num"), col("7 ngày", "change")], rows), "good": "down"}],
             "text": [f"{r[0][0]}: {_num(r[1])} ({r[2]})" for r in rows]}
+
+
+# --- The bots' own sections (docs/digest.json) -------------------------------------
+
+SENT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "summary_sent.json")
+
+
+def _parse_utc(text):
+    try:
+        t = datetime.fromisoformat(str(text).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
+def items_since(now, item_hours=24, sent_file=SENT_FILE):
+    """Items first seen after this time go in the email: those since the last
+    morning email (data/summary_sent.json), or the last `item_hours` when that
+    email is older than two days or unknown."""
+    fallback = now - timedelta(hours=item_hours)
+    try:
+        with open(sent_file, encoding="utf-8") as f:
+            last = _parse_utc((json.load(f) or {}).get("at"))
+    except (OSError, ValueError):
+        last = None
+    return last if last and now - timedelta(hours=48) <= last < now else fallback
+
+
+@source("digest", "Bản tin", icon="📰")
+def digest(opt):
+    """The section a bot saved in docs/digest.json (botkit.save_digest() or
+    botkit.add_digest_items()). Since 30/12/2026 most bots send no email of
+    their own and this source puts their news in the morning email.
+    Options: repo, path (default docs/digest.json), ref,
+    max_age_hours (an older file is not today's news; default 20, so a daily
+    bot's file from yesterday morning is too old by 7:00; 0 = no limit, for a
+    bot that adds items through the day),
+    hide_when_old (true for a weekly bot: no section at all on the other days),
+    item_hours (items when the last morning email is unknown; default 24),
+    limit (items shown, default 12), layout ("links", a list, or "cards",
+    with pictures), image_width (cards; default 72), empty_text."""
+    text = fetch_file(opt["repo"], opt.get("path", "docs/digest.json"), ref=opt.get("ref", "main"))
+    hide = bool(opt.get("hide_when_old"))
+    data = json.loads(text) if text else None
+    if not isinstance(data, dict):
+        return {**empty("chưa có docs/digest.json"), "digest": True, "hidden": hide}
+    now = datetime.now(timezone.utc)
+    generated = _parse_utc(data.get("generated_at"))
+    max_age = float(opt.get("max_age_hours", 20))
+    as_of = generated.astimezone(LOCAL_TZ).strftime("%Y-%m-%d %H:%M") if generated else None
+    if max_age and (not generated or now - generated > timedelta(hours=max_age)):
+        return {**empty(f"chưa có bản mới, bản gần nhất lúc {as_of or '?'}"), "digest": True, "hidden": hide}
+
+    blocks = [b for b in data.get("blocks") or [] if isinstance(b, dict) and b.get("type")]
+    lines = [str(x) for x in data.get("text") or []]
+    since = items_since(now, float(opt.get("item_hours", 24)))
+    items = [i for i in data.get("items") or [] if isinstance(i, dict) and i.get("title")
+             and (_parse_utc(i.get("seen_at")) or now) > since]
+    items.sort(key=lambda i: str(i.get("seen_at") or ""), reverse=True)  # newest first, ranks kept
+    limit = int(opt.get("limit", 12))
+    shown = items[:limit]
+    if shown:
+        if opt.get("layout") == "cards":
+            blocks.append({"type": "cards", "image_width": int(opt.get("image_width", 72)),
+                           "items": [{k: i.get(k) for k in ("title", "url", "meta", "image")} for i in shown]})
+        else:  # a short list of links: lighter than a table, so the email stays under Gmail's size limit
+            blocks.append({"type": "links", "items": [{k: i.get(k) for k in ("title", "url", "meta")} for i in shown]})
+        lines += [f"{i['title']}" + (f" ({i['meta']})" if i.get("meta") else "") + (f" - {i['url']}" if i.get("url") else "")
+                  for i in shown]
+    note = data.get("note")
+    if len(items) > len(shown):
+        more = f"và {len(items) - len(shown)} tin khác"
+        note = f"{note} · {more}" if note else more
+    link = data.get("link") if isinstance(data.get("link"), list) and len(data.get("link")) == 2 else None
+    return {"ok": True, "digest": True, "as_of": as_of, "note": note, "link": link, "blocks": blocks,
+            "text": lines, "empty_text": opt.get("empty_text") or "Không có tin mới."}

@@ -17,6 +17,16 @@ without knowing where it came from:
     table(columns, rows)   a table; column = {"label", "kind"} with kind
                            "text" | "num" | "change" | "link" (cell = [text, url])
 
+Two more blocks are for the bots' own sections (the "digest" source, which
+the email draws and the dashboard pages leave out):
+
+    lines                  {"type": "lines", "lines": [...], "heading": ..., "size": "large"}
+                           text; a line starting "- " is a list item
+    links                  {"type": "links", "items": [{"title", "url", "meta"}], "heading": ...}
+                           a list of links
+    cards                  {"type": "cards", "items": [{"title", "url", "meta", "image"}],
+                           "image_width": 72}  one row per item, picture on the left
+
 Register a source with @source("id", "Title", icon="…"). Its options come
 from the matching entry in config.json -> "summary_sources", so the same
 function can be listed several times with different options.
