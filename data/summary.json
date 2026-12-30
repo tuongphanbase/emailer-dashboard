@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:59:14+00:00",
+ "generated_at": "2026-12-30T07:09:12+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
+   "note": "1 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,26 +34,35 @@
      "rows": [
       [
        [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52696820959"
+       ],
+       7,
+       1,
+       "Check sources lỗi lúc 13:42 30/12"
+      ],
+      [
+       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52668928970"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52639883070"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52698436693"
        ],
-       9,
+       12,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52636369115"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52690795771"
        ],
        11,
        0,
@@ -64,7 +73,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52607287189"
        ],
-       7,
+       8,
        0,
        "bình thường"
       ],
@@ -73,7 +82,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52668654185"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
@@ -82,7 +91,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52654905279"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -91,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52668646563"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
@@ -107,18 +116,9 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52673296903"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52696927480"
        ],
-       12,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52682483885"
-       ],
-       6,
+       14,
        0,
        "bình thường"
       ],
@@ -136,14 +136,14 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52499459208"
        ],
-       13,
+       19,
        0,
        "bình thường"
       ],
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52672331358"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52690974589"
        ],
        8,
        0,
@@ -152,7 +152,7 @@
       [
        [
         "ca-dao",
-        "https://github.com/tuongphanbase/ca-dao/actions/runs/52672986797"
+        "https://github.com/tuongphanbase/ca-dao/actions/runs/52691081560"
        ],
        8,
        0,
@@ -161,9 +161,9 @@
       [
        [
         "am-lich",
-        "https://github.com/tuongphanbase/am-lich/actions/runs/52672991939"
+        "https://github.com/tuongphanbase/am-lich/actions/runs/52691306234"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
@@ -180,21 +180,21 @@
     }
    ],
    "text": [
-    "gold-price-emailer: bình thường (0/6 lỗi)",
-    "tech-price-mailer: bình thường (0/9 lỗi)",
+    "apps-gone-free-emailer: Check sources lỗi lúc 13:42 30/12 (1/7 lỗi)",
+    "gold-price-emailer: bình thường (0/7 lỗi)",
+    "tech-price-mailer: bình thường (0/12 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/7 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
-    "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/6 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/8 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/7 lỗi)",
+    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "currency-rate-emailer: bình thường (0/7 lỗi)",
     "fuel-price-emailer: bình thường (0/6 lỗi)",
-    "air-quality-emailer: bình thường (0/12 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/6 lỗi)",
+    "air-quality-emailer: bình thường (0/14 lỗi)",
     "9gag-meme-emailer: bình thường (0/9 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/13 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/19 lỗi)",
     "nong-lich-emailer: bình thường (0/8 lỗi)",
     "ca-dao: bình thường (0/8 lỗi)",
-    "am-lich: bình thường (0/9 lỗi)",
+    "am-lich: bình thường (0/8 lỗi)",
     "law-news-emailer: bình thường (0/2 lỗi)"
    ]
   },
@@ -5135,6 +5135,30 @@
      "rows": [
       [
        [
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+       ],
+       "11.999.000",
+       -20.0
+      ],
+      [
+       [
+        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
+        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+       ],
+       "59.999.000",
+       -13.0
+      ],
+      [
+       [
+        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
+        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
+       ],
+       "489.900.000",
+       -6.7
+      ],
+      [
+       [
         "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX",
         "https://memoryzone.com.vn/ssd-biwin-black-opal-nv7400-512gb-pcie-gen4-x4-nvme-bnv7400512g-rgx"
        ],
@@ -5148,30 +5172,6 @@
        ],
        "29.900.000",
        -3.2
-      ],
-      [
-       [
-        "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG",
-        "https://memoryzone.com.vn/ssd-lexar-1tb-play-m-2-2230-pcie-gen4-x4-nvme-lnmplay001t-rnnng"
-       ],
-       "3.650.000",
-       -2.7
-      ],
-      [
-       [
-        "Laptop MSI Cyborg 15 Max C13WF-421VN (i7-13620H, RTX 5060 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home)",
-        "https://memoryzone.com.vn/laptop-msi-cyborg-15-max-c13wf-421vn"
-       ],
-       "39.900.000",
-       -2.7
-      ],
-      [
-       [
-        "SSD Western Digital Blue SN5100 1TB PCIe Gen4 x4 NVMe M.2 WDS100T5B0E",
-        "https://memoryzone.com.vn/ssd-western-digital-blue-sn5100-1tb-pcie-gen4-x4-nvme-m-2-wds100t5b0e"
-       ],
-       "4.050.000",
-       -2.4
       ]
      ],
      "good": "down"
@@ -5196,11 +5196,27 @@
      "rows": [
       [
        [
+        "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc)",
+        "https://www.anphatpc.com.vn/laptop-asus-vivobook-go-14-e1404fa-eb935w.html"
+       ],
+       "25.490.000",
+       34.2
+      ],
+      [
+       [
         "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
         "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx"
        ],
        "2.650.000",
        8.2
+      ],
+      [
+       [
+        "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-anchor-oc-gddr7.html"
+       ],
+       "14.490.000",
+       7.4
       ],
       [
        [
@@ -5217,22 +5233,6 @@
        ],
        "3.850.000",
        5.5
-      ],
-      [
-       [
-        "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX",
-        "https://memoryzone.com.vn/ssd-biwin-m350-500gb-pcie-gen4-x4-nvme-bm350nn500g-rgx"
-       ],
-       "2.090.000",
-       5.0
-      ],
-      [
-       [
-        "Laptop Acer Swift Air 14 SFA14-I31-34NF (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Green/ Win 11)",
-        "https://gearvn.com/products/laptop-acer-swift-air-14-sfa14-i31-34nf-core-3-304-12gb-512gb-14-fhd-ips-120hz-win-11"
-       ],
-       "20.990.000",
-       5.0
       ]
      ],
      "good": "down"
@@ -5240,16 +5240,16 @@
    ],
    "empty_text": null,
    "text": [
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
+    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13%)",
+    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 489.900.000 (-6,7%)",
     "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX: 2.550.000 (-3,8%)",
     "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7: 29.900.000 (-3,2%)",
-    "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG: 3.650.000 (-2,7%)",
-    "Laptop MSI Cyborg 15 Max C13WF-421VN (i7-13620H, RTX 5060 8GB, RAM 16GB DDR5, SSD 512GB, 15.6 Inch IPS FHD 144Hz 100% sRGB, Win 11 Home): 39.900.000 (-2,7%)",
-    "SSD Western Digital Blue SN5100 1TB PCIe Gen4 x4 NVMe M.2 WDS100T5B0E: 4.050.000 (-2,4%)",
+    "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
     "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)",
+    "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.490.000 (+7,4%)",
     "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX: 3.650.000 (+5,8%)",
-    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.850.000 (+5,5%)",
-    "SSD Biwin M350 500GB PCIe Gen4 x4 NVMe BM350NN500G-RGX: 2.090.000 (+5%)",
-    "Laptop Acer Swift Air 14 SFA14-I31-34NF (Core 3-304/ 12GB/ 512GB/ 14\" FHD+ IPS 120Hz/ Green/ Win 11): 20.990.000 (+5%)"
+    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.850.000 (+5,5%)"
    ]
   },
   {
@@ -6183,6 +6183,15 @@
    "id": "hacker-news",
    "title": "Hacker News",
    "icon": "🟧",
+   "ok": false,
+   "reason": "chưa có docs/digest.json",
+   "digest": true,
+   "hidden": false
+  },
+  {
+   "id": "github-trending",
+   "title": "GitHub nổi bật",
+   "icon": "⭐",
    "ok": false,
    "reason": "chưa có docs/digest.json",
    "digest": true,
