@@ -1,0 +1,74 @@
+name: Flight prices
+
+on:
+  schedule:
+    # From 22:03 UTC = 5:03 AM in Vietnam (UTC+7). GitHub starts scheduled
+    # runs late or drops them, so several morning times are listed; the first
+    # scheduled run from 5:00 (Vietnam time) does the day's job and
+    # flight-price/data/daily_done.json makes the rest of the day skip. No email of its
+    # own: the drops go to flight-price/digest.json and emailer-dashboard's morning
+    # summary email (from 7:00) sends them.
+    - cron: "3 22 * * *"
+    - cron: "33 22 * * *"
+    - cron: "3 23 * * *"
+    - cron: "33 23 * * *"
+    - cron: "3 0 * * *"
+  workflow_dispatch: {}   # a manual run fetches and saves too (about 30 requests); it sends nothing
+
+permissions:
+  contents: write   # commit the prices, the history and the day's mark
+
+concurrency:
+  group: flight-price
+  cancel-in-progress: false
+
+jobs:
+  save-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Is today's job due?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -c "import botkit; botkit.github_output_daily_due(5, 'flight-price/data/daily_done.json')"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"   # a manual run always runs
+          fi
+
+      - name: Fetch today's fares and save them for the pages and the morning summary
+        if: steps.due.outputs.due == 'true'
+        env:
+          PYTHONUNBUFFERED: "1"
+          TIMEZONE: "Asia/Ho_Chi_Minh"
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          # Optional, under Settings -> Secrets and variables -> Actions -> Variables:
+          DROP_PERCENT: ${{ vars.DROP_PERCENT }}   # a fall this big (%) goes in the morning email; default 10
+          MAX_CALLS: ${{ vars.MAX_CALLS }}         # requests a day at most; default 40
+          MARKET: ${{ vars.MARKET }}               # Aviasales market, e.g. vn; default: the API's choice
+        run: python flight-price/flight_price_emailer.py digest
+
+      - name: Save the prices and the day's mark
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for f in flight-price/data/history.csv flight-price/prices.json flight-price/chart.json flight-price/digest.json flight-price/data/daily_done.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update flight prices [skip ci]"
+            git pull -q --rebase origin "$GITHUB_REF_NAME"
+            git push -q origin "HEAD:$GITHUB_REF_NAME"
+          fi

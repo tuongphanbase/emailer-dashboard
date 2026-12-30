@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giá vé máy bay từ Hà Nội</title>
+<script>
+  // Same light/dark choice as the other tuongphanbase pages, else the system's.
+  (function(){
+    let t = null; try{ t = localStorage.getItem('fleet_theme'); }catch(e){}
+    document.documentElement.setAttribute('data-theme', t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="appbar-name" href="../">tuongphanbase</a>
+  <nav class="appbar-tabs" aria-label="Trang">
+    <a href="../">Bot</a>
+    <a href="../prices.html">Giá hôm nay</a>
+    <a href="../projects.html">Dự án</a>
+  </nav>
+</header>
+<main>
+  <div class="page-head">
+    <div>
+      <h1>Giá vé máy bay từ Hà Nội</h1>
+      <div class="page-sub">Giá rẻ nhất mỗi tháng trong 12 tháng tới, từ Nội Bài đi các nơi trong nước và nước ngoài. Bot lấy giá mỗi sáng từ 5:00 và lưu lại từng ngày để thấy giá lên xuống.</div>
+    </div>
+    <a class="btn" href="https://github.com/tuongphanbase/emailer-dashboard/tree/main/flight-price">Mã nguồn</a>
+  </div>
+  <nav class="subnav" aria-label="Trang của bot vé máy bay">
+    <a href="./" aria-current="page">Bảng giá 12 tháng</a>
+    <a href="di-dau.html">Tháng này đi đâu</a>
+    <a href="le-hoi.html">Lịch lễ hội</a>
+  </nav>
+  <section class="panel" aria-label="Lần chạy gần nhất">
+    <dl class="facts">
+      <div><dt>Lần chạy gần nhất</dt><dd><span class="tag" data-run="state">Đang tải…</span></dd></div>
+      <div><dt>Chạy lúc</dt><dd data-run="time">—</dd></div>
+      <div><dt>Giá lấy ngày</dt><dd id="as-of">—</dd></div>
+      <div><dt>Báo trong email sáng</dt><dd class="small">Khi giá một tháng bay giảm từ 10% so với khoảng một tuần trước</dd></div>
+    </dl>
+    <p class="foot">Giá tham khảo bằng VND, lấy từ dữ liệu tìm kiếm của người dùng Aviasales (qua Travelpayouts) trong mấy ngày gần nhất, không phải giá đặt chỗ trực tiếp, nên có tháng trống và giá ở hãng có thể khác. Ô xanh là tháng rẻ nhất của chặng; rê chuột vào ô để xem hãng, điểm dừng, ngày bay và một chiều hay khứ hồi.</p>
+  </section>
+  <div class="controls" role="group" aria-label="Lọc">
+    <button type="button" data-group="all" aria-pressed="true">Tất cả</button>
+    <button type="button" data-group="vn" aria-pressed="false">Trong nước</button>
+    <button type="button" data-group="intl" aria-pressed="false">Nước ngoài</button>
+  </div>
+  <section class="panel"><div class="scroll" id="grid"><p class="wait" style="padding:12px 16px">Đang tải bảng giá…</p></div></section>
+  <section id="history"><h2>Những ngày qua</h2><p class="wait">Biểu đồ hiện sau vài lần chạy của bot.</p></section>
+  <p class="sources">Giá: <a href="https://www.travelpayouts.com/">Travelpayouts</a> (Aviasales Data API). Mỗi ô ghi giá một chiều hay khứ hồi như dữ liệu trả về; hai loại không so lẫn với nhau.</p>
+</main>
+<script src="../botpage.js"></script>
+<script src="../botchart.js"></script>
+<script src="lib.js"></script>
+<script src="app.js"></script>
+<script>
+  if(window.BotPage) BotPage.mount({repo: 'emailer-dashboard', workflow: 'flight-price.yml'});
+  if(window.BotChart) BotChart.mount(document.getElementById('history'), {repo: 'emailer-dashboard', path: 'flight-price/chart.json'});
+</script>
+</body>
+</html>

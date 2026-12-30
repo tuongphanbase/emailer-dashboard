@@ -1,0 +1,539 @@
+{
+ "origin": "HAN",
+ "origin_name": "Hà Nội (Nội Bài)",
+ "season_note": "Mùa bão, mùa đông khách và ghi chú là ghi theo hiểu biết chung, chưa kiểm với nguồn nào.",
+ "destinations": [
+  {
+   "code": "SGN",
+   "name": "TP. Hồ Chí Minh",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 10.776,
+   "lon": 106.701,
+   "mua_bao": [],
+   "dong_khach": [
+    1,
+    2
+   ],
+   "ghi_chu": "Mùa mưa khoảng tháng 5 đến 11, mưa rào chiều; ít bão."
+  },
+  {
+   "code": "DAD",
+   "name": "Đà Nẵng",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 16.054,
+   "lon": 108.202,
+   "mua_bao": [
+    9,
+    10,
+    11
+   ],
+   "dong_khach": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ghi_chu": "Mưa bão nhiều từ tháng 9 đến 12; hè đông khách, có lễ hội pháo hoa."
+  },
+  {
+   "code": "PQC",
+   "name": "Phú Quốc",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 10.227,
+   "lon": 103.964,
+   "mua_bao": [],
+   "dong_khach": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ghi_chu": "Đẹp nhất từ tháng 11 đến 4; mùa mưa, sóng phía tây từ tháng 5 đến 10."
+  },
+  {
+   "code": "CXR",
+   "name": "Nha Trang (Cam Ranh)",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 12.238,
+   "lon": 109.197,
+   "mua_bao": [
+    10,
+    11
+   ],
+   "dong_khach": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ghi_chu": "Mưa nhiều từ tháng 9 đến 12; nắng đẹp từ tháng 2 đến 8."
+  },
+  {
+   "code": "DLI",
+   "name": "Đà Lạt",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 11.94,
+   "lon": 108.458,
+   "mua_bao": [],
+   "dong_khach": [
+    1,
+    2,
+    6,
+    7,
+    12
+   ],
+   "ghi_chu": "Mùa mưa khoảng tháng 5 đến 10; mùa khô se lạnh từ tháng 11 đến 4."
+  },
+  {
+   "code": "HUI",
+   "name": "Huế",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 16.463,
+   "lon": 107.59,
+   "mua_bao": [
+    9,
+    10,
+    11
+   ],
+   "dong_khach": [
+    4,
+    5,
+    6
+   ],
+   "ghi_chu": "Mưa dầm, lũ từ tháng 9 đến 12; mùa hè rất nóng."
+  },
+  {
+   "code": "UIH",
+   "name": "Quy Nhơn",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 13.776,
+   "lon": 109.224,
+   "mua_bao": [
+    9,
+    10,
+    11
+   ],
+   "dong_khach": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ghi_chu": "Mưa bão từ tháng 9 đến 12; biển đẹp từ tháng 3 đến 8."
+  },
+  {
+   "code": "VCS",
+   "name": "Côn Đảo",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 8.683,
+   "lon": 106.607,
+   "mua_bao": [],
+   "dong_khach": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ghi_chu": "Biển êm từ tháng 3 đến 6; mùa mưa, có lúc biển động từ tháng 7 đến 10."
+  },
+  {
+   "code": "VCA",
+   "name": "Cần Thơ",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 10.045,
+   "lon": 105.747,
+   "mua_bao": [],
+   "dong_khach": [
+    1,
+    2
+   ],
+   "ghi_chu": "Mùa nước nổi khoảng tháng 8 đến 11; mùa khô từ tháng 12 đến 4."
+  },
+  {
+   "code": "BMV",
+   "name": "Buôn Ma Thuột",
+   "country": "Việt Nam",
+   "group": "vn",
+   "lat": 12.668,
+   "lon": 108.038,
+   "mua_bao": [],
+   "dong_khach": [
+    3,
+    11,
+    12
+   ],
+   "ghi_chu": "Mùa mưa khoảng tháng 5 đến 10; mùa thu hoạch cà phê cuối năm."
+  },
+  {
+   "code": "BKK",
+   "name": "Bangkok",
+   "country": "Thái Lan",
+   "group": "intl",
+   "lat": 13.756,
+   "lon": 100.502,
+   "mua_bao": [],
+   "dong_khach": [
+    11,
+    12,
+    1,
+    2,
+    4
+   ],
+   "ghi_chu": "Mát và khô từ tháng 11 đến 2; Tết té nước Songkran giữa tháng 4; mưa từ tháng 5 đến 10."
+  },
+  {
+   "code": "SIN",
+   "name": "Singapore",
+   "country": "Singapore",
+   "group": "intl",
+   "lat": 1.352,
+   "lon": 103.82,
+   "mua_bao": [],
+   "dong_khach": [
+    6,
+    7,
+    12
+   ],
+   "ghi_chu": "Nóng ẩm quanh năm; mưa nhiều từ tháng 11 đến 1."
+  },
+  {
+   "code": "KUL",
+   "name": "Kuala Lumpur",
+   "country": "Malaysia",
+   "group": "intl",
+   "lat": 3.139,
+   "lon": 101.687,
+   "mua_bao": [],
+   "dong_khach": [
+    6,
+    7,
+    12
+   ],
+   "ghi_chu": "Nóng ẩm quanh năm; mưa nhiều tháng 3 đến 4 và 10 đến 11."
+  },
+  {
+   "code": "DPS",
+   "name": "Bali",
+   "country": "Indonesia",
+   "group": "intl",
+   "lat": -8.65,
+   "lon": 115.217,
+   "mua_bao": [],
+   "dong_khach": [
+    7,
+    8,
+    12
+   ],
+   "ghi_chu": "Mùa khô từ tháng 4 đến 10; mùa mưa từ tháng 11 đến 3."
+  },
+  {
+   "code": "MNL",
+   "name": "Manila",
+   "country": "Philippines",
+   "group": "intl",
+   "lat": 14.599,
+   "lon": 120.984,
+   "mua_bao": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "dong_khach": [
+    12,
+    3,
+    4
+   ],
+   "ghi_chu": "Bão nhiều từ tháng 7 đến 10; mùa khô từ tháng 12 đến 5."
+  },
+  {
+   "code": "REP",
+   "name": "Siem Reap (Angkor)",
+   "country": "Campuchia",
+   "group": "intl",
+   "lat": 13.367,
+   "lon": 103.845,
+   "mua_bao": [],
+   "dong_khach": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "ghi_chu": "Mát và khô từ tháng 11 đến 2; nóng nhất tháng 4; mưa từ tháng 5 đến 10."
+  },
+  {
+   "code": "LPQ",
+   "name": "Luang Prabang",
+   "country": "Lào",
+   "group": "intl",
+   "lat": 19.886,
+   "lon": 102.135,
+   "mua_bao": [],
+   "dong_khach": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "ghi_chu": "Mùa khô mát từ tháng 11 đến 2; khói đốt nương tháng 3 đến 4; mưa từ tháng 5 đến 10."
+  },
+  {
+   "code": "TPE",
+   "name": "Đài Bắc",
+   "country": "Đài Loan",
+   "group": "intl",
+   "lat": 25.033,
+   "lon": 121.565,
+   "mua_bao": [
+    7,
+    8,
+    9
+   ],
+   "dong_khach": [
+    1,
+    2,
+    10,
+    11
+   ],
+   "ghi_chu": "Bão từ tháng 7 đến 9; mưa phùn mùa đông, mưa mai tháng 5 đến 6."
+  },
+  {
+   "code": "HKG",
+   "name": "Hồng Kông",
+   "country": "Hồng Kông",
+   "group": "intl",
+   "lat": 22.319,
+   "lon": 114.169,
+   "mua_bao": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "dong_khach": [
+    10,
+    11,
+    12
+   ],
+   "ghi_chu": "Bão từ tháng 6 đến 9; thu và đầu đông khô, đẹp trời."
+  },
+  {
+   "code": "SEL",
+   "name": "Seoul",
+   "country": "Hàn Quốc",
+   "group": "intl",
+   "lat": 37.566,
+   "lon": 126.978,
+   "mua_bao": [
+    8
+   ],
+   "dong_khach": [
+    4,
+    10,
+    11
+   ],
+   "ghi_chu": "Hoa anh đào đầu tháng 4, lá đỏ tháng 10 đến 11; mưa dầm tháng 7; đông rất lạnh."
+  },
+  {
+   "code": "PUS",
+   "name": "Busan",
+   "country": "Hàn Quốc",
+   "group": "intl",
+   "lat": 35.18,
+   "lon": 129.075,
+   "mua_bao": [
+    8,
+    9
+   ],
+   "dong_khach": [
+    4,
+    7,
+    8,
+    10
+   ],
+   "ghi_chu": "Hoa anh đào cuối tháng 3; bãi biển đông vào hè; bão tháng 8 đến 9."
+  },
+  {
+   "code": "TYO",
+   "name": "Tokyo",
+   "country": "Nhật Bản",
+   "group": "intl",
+   "lat": 35.676,
+   "lon": 139.65,
+   "mua_bao": [
+    8,
+    9,
+    10
+   ],
+   "dong_khach": [
+    3,
+    4,
+    11
+   ],
+   "ghi_chu": "Hoa anh đào cuối tháng 3 đến đầu tháng 4; mưa tháng 6; bão tháng 8 đến 10; lá đỏ tháng 11."
+  },
+  {
+   "code": "OSA",
+   "name": "Osaka",
+   "country": "Nhật Bản",
+   "group": "intl",
+   "lat": 34.694,
+   "lon": 135.502,
+   "mua_bao": [
+    8,
+    9
+   ],
+   "dong_khach": [
+    3,
+    4,
+    11
+   ],
+   "ghi_chu": "Hoa anh đào cuối tháng 3 đến đầu tháng 4; mưa tháng 6; lá đỏ tháng 11 ở Kyoto gần đó."
+  },
+  {
+   "code": "SHA",
+   "name": "Thượng Hải",
+   "country": "Trung Quốc",
+   "group": "intl",
+   "lat": 31.23,
+   "lon": 121.474,
+   "mua_bao": [
+    7,
+    8,
+    9
+   ],
+   "dong_khach": [
+    4,
+    5,
+    10
+   ],
+   "ghi_chu": "Mưa mai tháng 6 đến 7; bão tháng 7 đến 9; dịp lễ 1/5 và 1/10 rất đông."
+  },
+  {
+   "code": "DXB",
+   "name": "Dubai",
+   "country": "UAE",
+   "group": "intl",
+   "lat": 25.204,
+   "lon": 55.27,
+   "mua_bao": [],
+   "dong_khach": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "ghi_chu": "Rất nóng từ tháng 6 đến 9; dễ chịu từ tháng 11 đến 3."
+  },
+  {
+   "code": "DEL",
+   "name": "New Delhi",
+   "country": "Ấn Độ",
+   "group": "intl",
+   "lat": 28.614,
+   "lon": 77.209,
+   "mua_bao": [],
+   "dong_khach": [
+    10,
+    11,
+    2,
+    3
+   ],
+   "ghi_chu": "Nóng gắt tháng 4 đến 6; mưa gió mùa tháng 7 đến 9; khói mù tháng 11 đến 1."
+  },
+  {
+   "code": "SYD",
+   "name": "Sydney",
+   "country": "Úc",
+   "group": "intl",
+   "lat": -33.869,
+   "lon": 151.209,
+   "mua_bao": [],
+   "dong_khach": [
+    12,
+    1,
+    2
+   ],
+   "ghi_chu": "Mùa ngược với Việt Nam: hè tháng 12 đến 2, đông tháng 6 đến 8."
+  },
+  {
+   "code": "MEL",
+   "name": "Melbourne",
+   "country": "Úc",
+   "group": "intl",
+   "lat": -37.814,
+   "lon": 144.963,
+   "mua_bao": [],
+   "dong_khach": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "ghi_chu": "Mùa ngược với Việt Nam; thời tiết đổi nhanh trong ngày."
+  },
+  {
+   "code": "PAR",
+   "name": "Paris",
+   "country": "Pháp",
+   "group": "intl",
+   "lat": 48.857,
+   "lon": 2.352,
+   "mua_bao": [],
+   "dong_khach": [
+    6,
+    7,
+    8,
+    12
+   ],
+   "ghi_chu": "Hè đông khách; xuân tháng 4 đến 5 và thu tháng 9 đến 10 dễ chịu; đông lạnh."
+  },
+  {
+   "code": "LON",
+   "name": "London",
+   "country": "Anh",
+   "group": "intl",
+   "lat": 51.507,
+   "lon": -0.128,
+   "mua_bao": [],
+   "dong_khach": [
+    6,
+    7,
+    8,
+    12
+   ],
+   "ghi_chu": "Mưa rải rác quanh năm; hè dài ngày; đông tối sớm."
+  },
+  {
+   "code": "FRA",
+   "name": "Frankfurt",
+   "country": "Đức",
+   "group": "intl",
+   "lat": 50.11,
+   "lon": 8.682,
+   "mua_bao": [],
+   "dong_khach": [
+    6,
+    7,
+    8,
+    12
+   ],
+   "ghi_chu": "Chợ Giáng sinh tháng 12; đông lạnh; hè ấm."
+  }
+ ]
+}

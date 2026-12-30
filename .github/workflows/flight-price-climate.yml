@@ -1,0 +1,39 @@
+name: Flight prices - climate averages
+
+# flight-price/khi-hau.json: average weather of each month for every destination, for
+# the "Tháng này đi đâu" page. The averages hardly change, so this runs only
+# when the list of destinations or the script changes (about 31 requests to
+# Open-Meteo, a few seconds apart), or by hand.
+on:
+  push:
+    branches: [main]
+    paths: ["flight-price/tools/build_climate.py", "flight-price/diem-den.json", ".github/workflows/flight-price-climate.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flight-price-climate
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Fetch and average
+        run: python flight-price/tools/build_climate.py
+      - name: Save flight-price/khi-hau.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add flight-price/khi-hau.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Update climate averages [skip ci]"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"

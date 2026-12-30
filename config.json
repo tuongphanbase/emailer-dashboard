@@ -98,6 +98,8 @@
     "air",
     {"source": "digest", "id": "thien-tai", "title": "Thiên tai", "icon": "⚠️", "repo": "air-quality-emailer",
      "path": "thien-tai/docs/digest.json", "max_age_hours": 12},
+    {"source": "digest", "id": "flights", "title": "Giá vé máy bay từ Hà Nội", "icon": "✈️", "repo": "emailer-dashboard",
+     "path": "flight-price/digest.json"},
     {"source": "digest", "id": "law", "title": "Luật mới trong tuần", "icon": "⚖️", "repo": "law-news-emailer",
      "max_age_hours": 30, "hide_when_old": true},
     {"source": "digest", "id": "house", "title": "Tin đăng nhà Hà Nội", "icon": "🏠", "repo": "house-price-emailer",
@@ -404,6 +406,27 @@
         [
           "Trang trạng thái",
           "https://tuongphanbase.github.io/fuel-price-emailer/"
+        ]
+      ]
+    },
+    {
+      "repo": "emailer-dashboard",
+      "title": "Giá vé máy bay từ Hà Nội",
+      "icon": "✈️",
+      "kind": "bot",
+      "description": "Giá vé rẻ nhất từng tháng trong 12 tháng tới, từ Nội Bài đi 10 nơi trong nước và 21 nơi nước ngoài; báo trong email sáng khi giá giảm rõ. Tạm đặt trong emailer-dashboard.",
+      "links": [
+        [
+          "Bảng giá 12 tháng",
+          "https://tuongphanbase.github.io/emailer-dashboard/flight-price/"
+        ],
+        [
+          "Tháng này đi đâu",
+          "https://tuongphanbase.github.io/emailer-dashboard/flight-price/di-dau.html"
+        ],
+        [
+          "Lịch lễ hội",
+          "https://tuongphanbase.github.io/emailer-dashboard/flight-price/le-hoi.html"
         ]
       ]
     }

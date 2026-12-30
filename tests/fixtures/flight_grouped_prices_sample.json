@@ -1,0 +1,13 @@
+{
+ "_note": "Hand-made sample in the shape the Travelpayouts docs give for grouped_prices (group_by=month); not a saved answer from the API.",
+ "success": true,
+ "currency": "vnd",
+ "error": null,
+ "data": {
+  "2026-12": {"origin": "HAN", "destination": "BKK", "price": 1800000, "airline": "VJ", "flight_number": "901", "departure_at": "2026-12-20T08:00:00+07:00", "return_at": "", "transfers": 0, "link": "/search/HAN2012BKK1?t=x"},
+  "2027-01": {"origin": "HAN", "destination": "BKK", "price": 2150000.4, "airline": "VJ", "flight_number": "901", "departure_at": "2027-01-12T08:00:00+07:00", "return_at": "", "transfers": 0, "link": "/search/HAN1201BKK1?t=x"},
+  "2027-02": {"origin": "HAN", "destination": "BKK", "price": 3900000, "airline": "VN", "flight_number": "611", "departure_at": "2027-02-03T10:30:00+07:00", "return_at": "2027-02-10T13:00:00+07:00", "transfers": 0, "link": "/search/HAN0302BKK1002?t=x"},
+  "2027-03": {"origin": "HAN", "destination": "BKK", "price": "abc", "departure_at": "2027-03-03T10:30:00+07:00"},
+  "2028-05": {"origin": "HAN", "destination": "BKK", "price": 1000000, "departure_at": "2028-05-03T10:30:00+07:00"}
+ }
+}

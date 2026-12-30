@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lịch lễ hội Việt Nam</title>
+<script>
+  // Same light/dark choice as the other tuongphanbase pages, else the system's.
+  (function(){
+    let t = null; try{ t = localStorage.getItem('fleet_theme'); }catch(e){}
+    document.documentElement.setAttribute('data-theme', t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="appbar-name" href="../">tuongphanbase</a>
+  <nav class="appbar-tabs" aria-label="Trang">
+    <a href="../">Bot</a>
+    <a href="../prices.html">Giá hôm nay</a>
+    <a href="../projects.html">Dự án</a>
+  </nav>
+</header>
+<main>
+  <div class="page-head">
+    <div>
+      <h1>Lịch lễ hội Việt Nam</h1>
+      <div class="page-sub">Các lễ hội lớn theo lịch âm, đổi sang ngày dương của lần tới, kèm sân bay gần và giá vé rẻ nhất từ Hà Nội tháng đó. Lễ hội gần Hà Nội thì đi đường bộ, không có giá vé.</div>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="Trang của bot vé máy bay">
+    <a href="./">Bảng giá 12 tháng</a>
+    <a href="di-dau.html">Tháng này đi đâu</a>
+    <a href="le-hoi.html" aria-current="page">Lịch lễ hội</a>
+  </nav>
+  <div class="controls" role="group" aria-label="Lọc">
+    <button type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+    <button type="button" data-filter="fly" aria-pressed="false">Có chuyến bay</button>
+    <button type="button" data-filter="road" aria-pressed="false">Gần Hà Nội</button>
+    <button type="button" data-filter="nation" aria-pressed="false">Cả nước</button>
+  </div>
+  <section class="panel"><div class="list" id="list"><p class="wait" style="padding:12px 16px">Đang tải…</p></div></section>
+  <p class="sources">Ngày âm lịch theo <a href="https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam">Wikipedia: List of traditional festivals in Vietnam</a>; lễ hội ghi "chưa kiểm" là ghi theo hiểu biết chung. Nơi tổ chức và sân bay gần là ghi thêm. Đổi âm sang dương bằng thuật toán của Hồ Ngọc Đức (giờ Việt Nam), cùng bản với trang <a href="../../am-lich/">Lịch âm</a>. Ngày tổ chức thật có năm đổi, nên xem thông báo của địa phương trước khi đi.</p>
+</main>
+<script src="amlich.js"></script>
+<script src="lib.js"></script>
+<script src="le-hoi.js"></script>
+</body>
+</html>

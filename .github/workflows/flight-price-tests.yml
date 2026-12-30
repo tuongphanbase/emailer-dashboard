@@ -1,0 +1,26 @@
+name: Flight prices - page tests
+
+# The page code of flight-price/ (the Python bot is tested by Tests, with
+# the rest of the repo, in tests/test_flight_price.py).
+on:
+  push:
+    branches: [main]
+    paths: ["flight-price/*.js", "flight-price/*.html", "flight-price/diem-den.json", "flight-price/le-hoi.json", "flight-price/test/**", ".github/workflows/flight-price-tests.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Page tests
+        working-directory: flight-price
+        run: node --test test/*.test.js

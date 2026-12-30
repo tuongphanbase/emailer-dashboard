@@ -1,0 +1,668 @@
+{
+ "source_note": "Ngày âm lịch lấy theo bảng của Wikipedia (List of traditional festivals in Vietnam). Ba lễ hội cuối ghi theo hiểu biết chung, chưa kiểm với nguồn nào. Nơi tổ chức và sân bay gần là mình ghi thêm.",
+ "festivals": [
+  {
+   "name": "Tết Nguyên đán",
+   "place": "Cả nước",
+   "from": [
+    1,
+    1
+   ],
+   "to": [
+    5,
+    1
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Theo Wikipedia: từ ngày cuối năm cũ đến mùng 5 tháng Giêng."
+  },
+  {
+   "name": "Lễ hội đền Cửa Ông",
+   "place": "Cẩm Phả, Quảng Ninh",
+   "from": [
+    2,
+    1
+   ],
+   "to": [
+    2,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Gò Đống Đa",
+   "place": "Hà Nội",
+   "from": [
+    5,
+    1
+   ],
+   "to": [
+    5,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Hội vật Liễu Đôi",
+   "place": "Hà Nam",
+   "from": [
+    5,
+    1
+   ],
+   "to": [
+    10,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội chùa Hương",
+   "place": "Mỹ Đức, Hà Nội",
+   "from": [
+    6,
+    1
+   ],
+   "to": [
+    30,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Khai hội mùng 6 tháng Giêng, kéo dài đến hết tháng Ba."
+  },
+  {
+   "name": "Lễ hội Cổ Loa",
+   "place": "Đông Anh, Hà Nội",
+   "from": [
+    6,
+    1
+   ],
+   "to": [
+    16,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội hồ Ba Bể",
+   "place": "Bắc Kạn",
+   "from": [
+    9,
+    1
+   ],
+   "to": [
+    10,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội làng Triều Khúc",
+   "place": "Hà Nội",
+   "from": [
+    9,
+    1
+   ],
+   "to": [
+    11,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Hội vật làng Sình",
+   "place": "Huế",
+   "from": [
+    10,
+    1
+   ],
+   "to": [
+    10,
+    1
+   ],
+   "airport": "HUI",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Yên Tử",
+   "place": "Uông Bí, Quảng Ninh",
+   "from": [
+    10,
+    1
+   ],
+   "to": [
+    30,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Khai hội mùng 10 tháng Giêng, kéo dài đến hết tháng Ba."
+  },
+  {
+   "name": "Hội Lim",
+   "place": "Tiên Du, Bắc Ninh",
+   "from": [
+    13,
+    1
+   ],
+   "to": [
+    13,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Bà Thiên Hậu",
+   "place": "Bình Dương",
+   "from": [
+    13,
+    1
+   ],
+   "to": [
+    15,
+    1
+   ],
+   "airport": "SGN",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Tết Nguyên tiêu (Rằm tháng Giêng)",
+   "place": "Cả nước",
+   "from": [
+    14,
+    1
+   ],
+   "to": [
+    15,
+    1
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Thượng",
+   "place": "Lào Cai",
+   "from": [
+    15,
+    1
+   ],
+   "to": [
+    15,
+    1
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội núi Bà Đen",
+   "place": "Tây Ninh",
+   "from": [
+    18,
+    1
+   ],
+   "to": [
+    19,
+    1
+   ],
+   "airport": "SGN",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Đồng Nhân",
+   "place": "Hà Nội",
+   "from": [
+    3,
+    2
+   ],
+   "to": [
+    6,
+    2
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Phương Viên",
+   "place": "Hà Nội",
+   "from": [
+    12,
+    2
+   ],
+   "to": [
+    14,
+    2
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Cuông",
+   "place": "Diễn Châu, Nghệ An",
+   "from": [
+    14,
+    2
+   ],
+   "to": [
+    16,
+    2
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Gần sân bay Vinh, bot không theo dõi chặng này."
+  },
+  {
+   "name": "Lễ hội Quán Thế Âm (Ngũ Hành Sơn)",
+   "place": "Đà Nẵng",
+   "from": [
+    18,
+    2
+   ],
+   "to": [
+    20,
+    2
+   ],
+   "airport": "DAD",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Tết Hàn thực",
+   "place": "Cả nước",
+   "from": [
+    3,
+    3
+   ],
+   "to": [
+    3,
+    3
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Hội đua voi Tây Nguyên",
+   "place": "Đắk Lắk",
+   "from": [
+    1,
+    3
+   ],
+   "to": [
+    30,
+    3
+   ],
+   "airport": "BMV",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Wikipedia chỉ ghi tháng Ba âm lịch, không ghi ngày."
+  },
+  {
+   "name": "Lễ hội Phủ Dày",
+   "place": "Vụ Bản, Nam Định",
+   "from": [
+    3,
+    3
+   ],
+   "to": [
+    8,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội chùa Thầy",
+   "place": "Quốc Oai, Hà Nội",
+   "from": [
+    4,
+    3
+   ],
+   "to": [
+    7,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Giỗ Tổ Hùng Vương (Lễ hội Đền Hùng)",
+   "place": "Việt Trì, Phú Thọ",
+   "from": [
+    10,
+    3
+   ],
+   "to": [
+    10,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Wikipedia không ghi nơi; lễ chính ở Đền Hùng, Phú Thọ."
+  },
+  {
+   "name": "Lễ hội Trường Yên (Hoa Lư)",
+   "place": "Ninh Bình",
+   "from": [
+    10,
+    3
+   ],
+   "to": [
+    10,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Chử Đồng Tử",
+   "place": "Khoái Châu, Hưng Yên",
+   "from": [
+    10,
+    3
+   ],
+   "to": [
+    12,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Đô",
+   "place": "Từ Sơn, Bắc Ninh",
+   "from": [
+    15,
+    3
+   ],
+   "to": [
+    15,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội làng Lệ Mật",
+   "place": "Long Biên, Hà Nội",
+   "from": [
+    23,
+    3
+   ],
+   "to": [
+    23,
+    3
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Hội Gióng (Phù Đổng)",
+   "place": "Gia Lâm, Hà Nội",
+   "from": [
+    9,
+    4
+   ],
+   "to": [
+    9,
+    4
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Bà Chúa Xứ núi Sam",
+   "place": "Châu Đốc, An Giang",
+   "from": [
+    23,
+    4
+   ],
+   "to": [
+    25,
+    4
+   ],
+   "airport": "VCA",
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": "Sân bay Cần Thơ cách Châu Đốc khoảng 120 km."
+  },
+  {
+   "name": "Tết Đoan ngọ",
+   "place": "Cả nước",
+   "from": [
+    5,
+    5
+   ],
+   "to": [
+    5,
+    5
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ Vu Lan (Rằm tháng Bảy)",
+   "place": "Cả nước",
+   "from": [
+    2,
+    7
+   ],
+   "to": [
+    15,
+    7
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội chọi trâu Đồ Sơn",
+   "place": "Hải Phòng",
+   "from": [
+    9,
+    8
+   ],
+   "to": [
+    9,
+    8
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Tết Trung thu",
+   "place": "Cả nước",
+   "from": [
+    14,
+    8
+   ],
+   "to": [
+    15,
+    8
+   ],
+   "airport": null,
+   "nationwide": true,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Kiếp Bạc",
+   "place": "Chí Linh, Hải Dương",
+   "from": [
+    16,
+    8
+   ],
+   "to": [
+    20,
+    8
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội đền Keo",
+   "place": "Vũ Thư, Thái Bình",
+   "from": [
+    13,
+    9
+   ],
+   "to": [
+    15,
+    9
+   ],
+   "airport": null,
+   "nationwide": false,
+   "source": "https://en.wikipedia.org/wiki/List_of_traditional_festivals_in_Vietnam",
+   "checked": true,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Tháp Bà Ponagar",
+   "place": "Nha Trang, Khánh Hòa",
+   "from": [
+    20,
+    3
+   ],
+   "to": [
+    23,
+    3
+   ],
+   "airport": "CXR",
+   "nationwide": false,
+   "source": "",
+   "checked": false,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Nghinh Ông",
+   "place": "Cần Giờ, TP. Hồ Chí Minh",
+   "from": [
+    14,
+    8
+   ],
+   "to": [
+    17,
+    8
+   ],
+   "airport": "SGN",
+   "nationwide": false,
+   "source": "",
+   "checked": false,
+   "note": ""
+  },
+  {
+   "name": "Lễ hội Ok Om Bok, đua ghe ngo",
+   "place": "Sóc Trăng",
+   "from": [
+    15,
+    10
+   ],
+   "to": [
+    15,
+    10
+   ],
+   "airport": "VCA",
+   "nationwide": false,
+   "source": "",
+   "checked": false,
+   "note": "Ngày đua ghe có năm đổi theo tỉnh."
+  }
+ ]
+}
