@@ -13,6 +13,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import summary_core
 from summary_core import (HISTORY_DAYS, chart, col, daily_last, empty, fetch_file, fetch_runs,
                           parse_history_csv, pct_change, source, table, tiles)
 
@@ -432,7 +433,12 @@ def digest(opt):
     hide_when_old (true for a weekly bot: no section at all on the other days),
     item_hours (items when the last morning email is unknown; default 24),
     limit (items shown, default 12), layout ("links", a list, or "cards",
-    with pictures), image_width (cards; default 72), empty_text."""
+    with pictures), image_width (cards; default 72), empty_text,
+    private (true for a private bot repo, such as train-price-emailer: it can
+    only be read with GH_READ_TOKEN, so without that secret the section is
+    left out of the email instead of showing an error)."""
+    if opt.get("private") and not summary_core.TOKEN:
+        return {**empty("repo riêng tư, cần secret GH_READ_TOKEN"), "digest": True, "hidden": True}
     text = fetch_file(opt["repo"], opt.get("path", "docs/digest.json"), ref=opt.get("ref", "main"))
     hide = bool(opt.get("hide_when_old"))
     data = json.loads(text) if text else None

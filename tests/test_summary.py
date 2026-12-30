@@ -321,6 +321,14 @@ class Sources(unittest.TestCase):
         self.assertTrue(law["hidden"])
         self.assertTrue(self.run_source("digest", repo="missing", hide_when_old=True)["hidden"])
 
+    def test_digest_private_repo_needs_the_token(self):
+        with mock.patch.object(summary_core, "TOKEN", ""):
+            s = self.run_source("digest", repo="ca-dao", private=True)
+        self.assertTrue(s["hidden"])
+        self.assertFalse(s["ok"])
+        with mock.patch.object(summary_core, "TOKEN", "t"):
+            self.assertTrue(self.run_source("digest", repo="ca-dao", private=True)["ok"])
+
     def test_digest_items_since_the_last_email_newest_first(self):
         with mock.patch.object(summary_sources, "items_since", return_value=NOW - timedelta(hours=24)):
             memes = self.run_source("digest", repo="9gag-meme-emailer", max_age_hours=0, layout="cards")
@@ -441,8 +449,11 @@ class ConfigAndEmail(unittest.TestCase):
         orig = summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak
         summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak = fake_fetch, fake_runs, no_streak
         try:
-            sections = [daily_summary.run_source({**e, "fn": summary_core.SOURCES[e["source"]]["fn"]})
-                        for e in daily_summary.load_source_config(os.path.join(ROOT, "config.json"))]
+            # The repo's real data/summary_sent.json says when today's email went out,
+            # which would drop the fixtures' items depending on the time of day.
+            with mock.patch.object(summary_sources, "items_since", return_value=NOW - timedelta(hours=24)):
+                sections = [daily_summary.run_source({**e, "fn": summary_core.SOURCES[e["source"]]["fn"]})
+                            for e in daily_summary.load_source_config(os.path.join(ROOT, "config.json"))]
         finally:
             summary_sources.fetch_file, summary_sources.fetch_runs, summary_sources.failure_streak = orig
         sections.append({"id": "x", "title": "Broken", "ok": False, "reason": "lỗi: boom"})

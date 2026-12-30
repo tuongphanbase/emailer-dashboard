@@ -40,6 +40,7 @@ BOTS = [
     "nong-lich-emailer",
     "ca-dao",
     "am-lich",
+    "train-price-emailer",
 ]
 
 # The bots that draw a history chart.
