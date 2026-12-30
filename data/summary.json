@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:35:47+00:00",
+ "generated_at": "2026-12-30T09:08:19+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -46,7 +46,7 @@
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52668928970"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -82,16 +82,16 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52668654185"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52654905279"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52712573659"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -100,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52668646563"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -181,13 +181,13 @@
    ],
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 13:42 30/12 (1/6 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
-    "interest-rate-emailer: bình thường (0/5 lỗi)",
-    "currency-rate-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
+    "interest-rate-emailer: bình thường (0/6 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/5 lỗi)",
     "air-quality-emailer: bình thường (0/17 lỗi)",
     "9gag-meme-emailer: bình thường (0/9 lỗi)",
@@ -4856,11 +4856,6 @@
        5.4
       ],
       [
-       "MB Bank",
-       6.3,
-       6.2
-      ],
-      [
        "Techcombank",
        6.25,
        6.25
@@ -4879,6 +4874,11 @@
        "VietinBank",
        5.4,
        5.4
+      ],
+      [
+       "HDBank",
+       5.3,
+       5.2
       ]
      ]
     },
@@ -4927,9 +4927,9 @@
     "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
-    "MB Bank: 6,3%",
     "Techcombank: 6,25%",
-    "TPBank: 5,5%"
+    "TPBank: 5,5%",
+    "Vietcombank: 5,4%"
    ]
   },
   {
