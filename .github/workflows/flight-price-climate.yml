@@ -20,15 +20,17 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Fetch and average
-        run: python flight-price/tools/build_climate.py
+      - name: Fetch and average (only the places still missing)
+        run: python -u flight-price/tools/build_climate.py
+      # Saved even when the run is cut short: the script writes after each place.
       - name: Save flight-price/khi-hau.json
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

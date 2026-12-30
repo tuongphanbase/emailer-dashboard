@@ -6,8 +6,12 @@ to Open-Meteo's historical weather API (free for non-commercial use, data
 CC BY 4.0, https://open-meteo.com/), over the 10 full years START..END, with a
 pause between requests so the server is not hammered.
 
-    python tools/build_climate.py            # all destinations
+    python tools/build_climate.py            # only places not in the file yet
+    python tools/build_climate.py --all      # every place again
     python tools/build_climate.py DAD BKK    # only these (others kept)
+
+The file is saved after each place, so a run that is cut short keeps what it
+got, and the next run asks only for the places still missing.
 
 Per month: mean daily high and low (°C), rain (mm in the month), days with at
 least 1 mm of rain, and sunshine (hours a day).
@@ -64,8 +68,19 @@ def fetch(lat, lon):
         "timezone": "auto",
     })
     req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": "flight-price-emailer climate build"})
-    with urllib.request.urlopen(req, timeout=90) as r:
+    with urllib.request.urlopen(req, timeout=40) as r:
         return json.load(r)
+
+
+def save(out):
+    out["source"] = "Open-Meteo, dữ liệu thời tiết lịch sử (ERA5), trung bình " + START[:4] + "–" + END[:4]
+    out["source_url"] = "https://open-meteo.com/"
+    out["license"] = "CC BY 4.0"
+    tmp = OUT + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(tmp, OUT)
 
 
 def main(argv):
@@ -76,26 +91,26 @@ def main(argv):
             out = json.load(f)
     except FileNotFoundError:
         out = {}
-    only = set(argv)
+    every = "--all" in argv
+    only = {a for a in argv if not a.startswith("--")}
     places = out.setdefault("places", {})
-    for i, d in enumerate(dests):
-        if only and d["code"] not in only:
-            continue
+    if only:
+        todo = [d for d in dests if d["code"] in only]
+    else:
+        todo = [d for d in dests if every or d["code"] not in places]
+    for i, d in enumerate(todo):
         if i:
             time.sleep(3)
         try:
             data = fetch(d["lat"], d["lon"])
         except Exception as e:  # noqa: BLE001
-            print(f"{d['code']}: failed ({e}); kept the old values", file=sys.stderr)
+            print(f"{d['code']}: failed ({e}); kept the old values", file=sys.stderr, flush=True)
             continue
         places[d["code"]] = monthly(data["daily"])
-        print(f"{d['code']}: ok")
-    out["source"] = "Open-Meteo, dữ liệu thời tiết lịch sử (ERA5), trung bình " + START[:4] + "–" + END[:4]
-    out["source_url"] = "https://open-meteo.com/"
-    out["license"] = "CC BY 4.0"
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+        save(out)
+        print(f"{d['code']}: ok", flush=True)
+    missing = [d["code"] for d in dests if d["code"] not in places]
+    print(f"{len(places)} places saved; missing: {', '.join(missing) or 'none'}", flush=True)
 
 
 if __name__ == "__main__":
