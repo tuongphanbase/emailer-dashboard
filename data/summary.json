@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:50:52+00:00",
+ "generated_at": "2026-12-30T08:35:47+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -116,7 +116,7 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52701666675"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52706987112"
        ],
        17,
        0,
@@ -136,7 +136,7 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52499459208"
        ],
-       18,
+       14,
        0,
        "bình thường"
       ],
@@ -145,7 +145,7 @@
         "nong-lich-emailer",
         "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/52690974589"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -154,7 +154,7 @@
         "ca-dao",
         "https://github.com/tuongphanbase/ca-dao/actions/runs/52691081560"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -163,7 +163,7 @@
         "am-lich",
         "https://github.com/tuongphanbase/am-lich/actions/runs/52691306234"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -191,10 +191,10 @@
     "fuel-price-emailer: bình thường (0/5 lỗi)",
     "air-quality-emailer: bình thường (0/17 lỗi)",
     "9gag-meme-emailer: bình thường (0/9 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/18 lỗi)",
-    "nong-lich-emailer: bình thường (0/7 lỗi)",
-    "ca-dao: bình thường (0/7 lỗi)",
-    "am-lich: bình thường (0/7 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/14 lỗi)",
+    "nong-lich-emailer: bình thường (0/6 lỗi)",
+    "ca-dao: bình thường (0/6 lỗi)",
+    "am-lich: bình thường (0/6 lỗi)",
     "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 14:10 29/12) (0/1 lỗi)"
    ]
   },
