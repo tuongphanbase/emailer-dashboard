@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:06:26+00:00",
+ "generated_at": "2026-12-30T23:43:24+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "3 bot cần xem lại · 24 giờ qua",
+   "note": "4 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,10 +34,19 @@
      "rows": [
       [
        [
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52819654677"
+       ],
+       5,
+       1,
+       "Deploy Pages lỗi lúc 02:05 31/12"
+      ],
+      [
+       [
         "air-quality-emailer",
         "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52779276819"
        ],
-       19,
+       21,
        1,
        "Deploy Pages lỗi lúc 22:19 30/12"
       ],
@@ -62,7 +71,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52736179249"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52814745424"
        ],
        5,
        0,
@@ -71,7 +80,7 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52698436693"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52799478200"
        ],
        9,
        0,
@@ -80,25 +89,16 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52765168578"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52840942800"
        ],
-       12,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52607287189"
-       ],
-       5,
+       11,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52735924715"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52811619293"
        ],
        5,
        0,
@@ -107,7 +107,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52796472022"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52855299045"
        ],
        6,
        0,
@@ -116,7 +116,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52735945245"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52814631226"
        ],
        5,
        0,
@@ -125,9 +125,9 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52741008060"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52818616727"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -136,7 +136,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52675528811"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
@@ -180,18 +180,18 @@
     }
    ],
    "text": [
-    "air-quality-emailer: Deploy Pages lỗi lúc 22:19 30/12 (1/19 lỗi)",
+    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 02:05 31/12 (1/5 lỗi)",
+    "air-quality-emailer: Deploy Pages lỗi lúc 22:19 30/12 (1/21 lỗi)",
     "apps-gone-free-emailer: Check sources lỗi lúc 13:42 30/12 (1/6 lỗi)",
     "reddit-top-post-emailer: không chạy lần nào (0/8 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
-    "house-price-emailer: bình thường (0/12 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/6 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/5 lỗi)",
-    "9gag-meme-emailer: bình thường (0/7 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "9gag-meme-emailer: bình thường (0/5 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
     "ca-dao: bình thường (0/6 lỗi)",
     "am-lich: bình thường (0/6 lỗi)",
@@ -230,7 +230,7 @@
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -571,6 +571,10 @@
         [
          "2026-12-30",
          133200000
+        ],
+        [
+         "2026-12-31",
+         133200000
         ]
        ]
       },
@@ -907,6 +911,10 @@
         ],
         [
          "2026-12-30",
+         133200000
+        ],
+        [
+         "2026-12-31",
          133200000
         ]
        ]
@@ -1245,6 +1253,10 @@
         [
          "2026-12-30",
          133200000
+        ],
+        [
+         "2026-12-31",
+         133200000
         ]
        ]
       }
@@ -1271,17 +1283,17 @@
       [
        "SJC",
        133200000,
-       -0.89
+       0.0
       ],
       [
        "PNJ",
        133200000,
-       -0.89
+       0.0
       ],
       [
        "DOJI",
        133200000,
-       -0.89
+       0.0
       ]
      ]
     }
@@ -1297,7 +1309,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-30 18:00",
+   "as_of": "2026-12-31 02:01",
    "blocks": [
     {
      "type": "tiles",
@@ -1636,6 +1648,10 @@
         [
          "2026-12-30",
          25954.16
+        ],
+        [
+         "2026-12-31",
+         25954.16
         ]
        ]
       },
@@ -1971,6 +1987,10 @@
         ],
         [
          "2026-12-30",
+         27643.51
+        ],
+        [
+         "2026-12-31",
          27643.51
         ]
        ]
@@ -2308,6 +2328,10 @@
         [
          "2026-12-30",
          159.54
+        ],
+        [
+         "2026-12-31",
+         159.54
         ]
        ]
       },
@@ -2643,6 +2667,10 @@
         ],
         [
          "2026-12-30",
+         3884.08
+        ],
+        [
+         "2026-12-31",
          3884.08
         ]
        ]
@@ -2980,6 +3008,10 @@
         [
          "2026-12-30",
          19.49
+        ],
+        [
+         "2026-12-31",
+         19.49
         ]
        ]
       },
@@ -3315,6 +3347,10 @@
         ],
         [
          "2026-12-30",
+         33117.72
+        ],
+        [
+         "2026-12-31",
          33117.72
         ]
        ]
@@ -3652,6 +3688,10 @@
         [
          "2026-12-30",
          19957.86
+        ],
+        [
+         "2026-12-31",
+         19957.86
         ]
        ]
       },
@@ -3987,6 +4027,10 @@
         ],
         [
          "2026-12-30",
+         16878.55
+        ],
+        [
+         "2026-12-31",
          16878.55
         ]
        ]
@@ -5151,19 +5195,19 @@
       ],
       [
        [
-        "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX",
-        "https://memoryzone.com.vn/ssd-biwin-black-opal-nv7400-512gb-pcie-gen4-x4-nvme-bnv7400512g-rgx"
-       ],
-       "2.550.000",
-       -3.8
-      ],
-      [
-       [
         "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7",
         "https://memoryzone.com.vn/vga-asus-prime-geforce-rtx-5070-white-oc-edition-12gb-gddr7"
        ],
        "29.900.000",
        -3.2
+      ],
+      [
+       [
+        "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG",
+        "https://memoryzone.com.vn/ssd-lexar-1tb-play-m-2-2230-pcie-gen4-x4-nvme-lnmplay001t-rnnng"
+       ],
+       "3.650.000",
+       -2.7
       ]
      ],
      "good": "down"
@@ -5196,6 +5240,14 @@
       ],
       [
        [
+        "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP)",
+        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-5000-blackwell-72gb"
+       ],
+       "390.000.000",
+       11.4
+      ],
+      [
+       [
         "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
         "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx"
        ],
@@ -5217,14 +5269,6 @@
        ],
        "3.650.000",
        5.8
-      ],
-      [
-       [
-        "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG",
-        "https://memoryzone.com.vn/ssd-lexar-nm790-1tb-m-2-pcie-gen4-x4-nvme-lnm790x001t-rnnng"
-       ],
-       "3.850.000",
-       5.5
       ]
      ],
      "good": "down"
@@ -5235,13 +5279,13 @@
     "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
     "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13%)",
     "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 489.900.000 (-6,7%)",
-    "SSD Biwin Black Opal NV7400 512GB PCIe Gen4 x4 NVMe BNV7400512G-RGX: 2.550.000 (-3,8%)",
     "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7: 29.900.000 (-3,2%)",
+    "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG: 3.650.000 (-2,7%)",
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
+    "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP): 390.000.000 (+11,4%)",
     "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)",
     "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.490.000 (+7,4%)",
-    "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX: 3.650.000 (+5,8%)",
-    "SSD Lexar NM790 1TB M.2 PCIe Gen4 x4 NVMe LNM790X001T-RNNNG: 3.850.000 (+5,5%)"
+    "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX: 3.650.000 (+5,8%)"
    ]
   },
   {
@@ -5249,7 +5293,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-29 20:32",
+   "as_of": "2026-12-30 19:05",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5285,18 +5329,8 @@
        ],
        31990000,
        "24hStore",
-       8,
+       7,
        0.0
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 256GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
-       ],
-       38990000,
-       "24hStore",
-       8,
-       -1.27
       ],
       [
        [
@@ -5305,7 +5339,7 @@
        ],
        61990000,
        "Bạch Long Mobile",
-       8,
+       7,
        0.0
       ],
       [
@@ -5315,28 +5349,18 @@
        ],
        35990000,
        "24hStore",
-       7,
+       6,
        -1.64
       ],
       [
        [
-        "Apple iPhone 17 256GB",
-        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+        "Apple iPhone 18 Pro Max 256GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
        ],
-       26290000,
+       38490000,
        "24hStore",
        6,
-       0.0
-      ],
-      [
-       [
-        "Xiaomi Redmi Note 17 128GB",
-        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
-       ],
-       4190000,
-       "24hStore",
-       6,
-       -2.33
+       -2.53
       ],
       [
        [
@@ -5350,16 +5374,6 @@
       ],
       [
        [
-        "Samsung Galaxy A08 64GB",
-        "https://hoanghamobile.com/dien-thoai/samsung-galaxy-a08"
-       ],
-       3790000,
-       "Hoàng Hà Mobile",
-       5,
-       -2.57
-      ],
-      [
-       [
         "Samsung Galaxy Tab A11 64GB",
         "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
        ],
@@ -5370,12 +5384,42 @@
       ],
       [
        [
+        "Xiaomi Redmi Note 17 128GB",
+        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
+       ],
+       4190000,
+       "24hStore",
+       5,
+       -2.33
+      ],
+      [
+       [
+        "Apple iPhone 17 256GB",
+        "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
+       ],
+       26290000,
+       "24hStore",
+       4,
+       0.0
+      ],
+      [
+       [
+        "Samsung Galaxy Tab S10 FE 128GB",
+        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-s10-fe"
+       ],
+       10790000,
+       "Hoàng Hà Mobile",
+       4,
+       0.0
+      ],
+      [
+       [
         "Apple iPad Air M4 11 128GB",
         "https://hoanghamobile.com/may-tinh-bang/ipad-air-m4"
        ],
        18565000,
        "Hoàng Hà Mobile",
-       4,
+       3,
        0.9
       ]
      ],
@@ -5384,14 +5428,14 @@
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 38.990.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 35.990.000 (24hStore)",
-    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
-    "Xiaomi Redmi Note 17 128GB: 4.190.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 38.490.000 (24hStore)",
     "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3.790.000 (Hoàng Hà Mobile)",
     "Samsung Galaxy Tab A11 64GB: 3.506.000 (Hoàng Hà Mobile)",
+    "Xiaomi Redmi Note 17 128GB: 4.190.000 (24hStore)",
+    "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
+    "Samsung Galaxy Tab S10 FE 128GB: 10.790.000 (Hoàng Hà Mobile)",
     "Apple iPad Air M4 11 128GB: 18.565.000 (Hoàng Hà Mobile)"
    ]
   },
@@ -6159,7 +6203,7 @@
    "icon": "⚠️",
    "ok": true,
    "digest": true,
-   "as_of": "2026-12-30 22:19",
+   "as_of": "2026-12-31 05:14",
    "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
    "link": [
     "Bản đồ và biểu đồ",
@@ -6169,20 +6213,22 @@
     {
      "type": "lines",
      "lines": [
-      "- Rét đậm hôm nay: Hà Giang 13,2°C, Lào Cai 14,0°C, Lạng Sơn 14,9°C",
-      "- Rét đậm ngày 01/01: Lạng Sơn 14,6°C"
+      "- Rét đậm ngày mai: Lạng Sơn 14,5°C",
+      "- Gió giật cấp 8 ngày 02/01: Phan Thiết 64 km/h",
+      "- Rét đậm ngày 02/01: Cao Bằng 14,4°C, Lạng Sơn 13,3°C"
      ]
     },
     {
      "type": "lines",
      "lines": [
-      "1 sông lớn đều dưới mức lũ trong 7 ngày tới."
+      "18 sông lớn đều dưới mức lũ trong 7 ngày tới."
      ]
     }
    ],
    "text": [
-    "- Rét đậm hôm nay: Hà Giang 13,2°C, Lào Cai 14,0°C, Lạng Sơn 14,9°C",
-    "- Rét đậm ngày 01/01: Lạng Sơn 14,6°C"
+    "- Rét đậm ngày mai: Lạng Sơn 14,5°C",
+    "- Gió giật cấp 8 ngày 02/01: Phan Thiết 64 km/h",
+    "- Rét đậm ngày 02/01: Cao Bằng 14,4°C, Lạng Sơn 13,3°C"
    ],
    "empty_text": "Không có tin mới."
   },
@@ -6208,10 +6254,96 @@
    "id": "house",
    "title": "Tin đăng nhà Hà Nội",
    "icon": "🏠",
-   "ok": false,
-   "reason": "chưa có docs/digest.json",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2026-12-31 04:18",
+   "note": "và 28 tin khác",
+   "link": [
+    "Xem đầy đủ, có ảnh",
+    "https://tuongphanbase.github.io/house-price-emailer/"
+   ],
+   "blocks": [
+    {
+     "type": "links",
+     "items": [
+      {
+       "title": "Căn hộ tầm tiền cực hiếm ở Hồ Tùng Mậu Cầu Giấy",
+       "url": "https://mogi.vn/quan-cau-giay/mua-can-ho-chung-cu/can-ho-tam-tien-cuc-hiem-o-ho-tung-mau-cau-giay-id22731247",
+       "meta": "Căn hộ / Chung cư · Quận Cầu Giấy · 35 m² · 1 tỷ 990 triệu"
+      },
+      {
+       "title": "Bán căn hộ chung cư mớí xây 7 tầng thang máy .Giá 2,95 tỷ",
+       "url": "https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-can-ho-chung-cu-moi-xay-7-tang-thang-may-gia-2-95-ty-id22726202",
+       "meta": "Căn hộ / Chung cư · Quận Long Biên · 64 m² · 2 tỷ 950 triệu"
+      },
+      {
+       "title": "Lumiere Masterise Cổ Loa Căn Hộ Tinh Hoa Dự Kiến Mở Bán Tuần 2 Tháng12",
+       "url": "https://mogi.vn/huyen-dong-anh/mua-can-ho-chung-cu/lumiere-masterise-co-loa-can-ho-tinh-hoa-du-kien-mo-ban-tuan-2-thang12-id22720202",
+       "meta": "Căn hộ / Chung cư · Huyện Đông Anh · 74 m² · 3 tỷ 100 triệu"
+      },
+      {
+       "title": "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu, Đường Phạm Văn Đồng.",
+       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-duong-pham-van-dong-id22754400",
+       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 50 m² · 3 tỷ 600 triệu"
+      },
+      {
+       "title": "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu - Phạm Văn Đồng.",
+       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-pham-van-dong-id22753449",
+       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 600 triệu"
+      },
+      {
+       "title": "Bán chung cư Thành phố giao lưu, Phạm văn Đồng,Tầng 10, DT 54m, giá 3,",
+       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/ban-chung-cu-thanh-pho-giao-luu-pham-van-dong-tang-10-dt-54m-gia-3-id22753128",
+       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 726 triệu"
+      },
+      {
+       "title": "Chính chủ bán căn hộ 55m² 2PN tại Thành phố Giao Lưu, giá 68Tr/m2",
+       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/chinh-chu-ban-can-ho-55m-2pn-tai-thanh-pho-giao-luu-gia-68tr-m2-id22753267",
+       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 55 m² · 3 tỷ 750 triệu"
+      },
+      {
+       "title": "bán chung cư HOÀNG ĐẠO THÚY – 60m² – 2PN – FULL NỘI THẤT – 3,9 TỶ",
+       "url": "https://mogi.vn/quan-thanh-xuan/mua-can-ho-chung-cu/ban-chung-cu-hoang-dao-thuy-60m-2pn-full-noi-that-3-9-ty-id22731384",
+       "meta": "Căn hộ / Chung cư · Quận Thanh Xuân · 60 m² · 3 tỷ 900 triệu"
+      },
+      {
+       "title": "Chung cư Hoàng Quốc Việt, Căn 2 Ngủ, 60m, 4 tỷ, có sổ",
+       "url": "https://tuongphanbase.github.io/house-price-emailer/",
+       "meta": "Căn hộ / Chung cư · Quận Cầu Giấy · 60 m² · 4 tỷ"
+      },
+      {
+       "title": "Bán nhanh CHCC Khai Sơn City, LB giá 4.2 tỷ, 52m2, mới đẹp",
+       "url": "https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-nhanh-chcc-khai-son-city-lb-gia-4-2-ty-52m2-moi-dep-id22744746",
+       "meta": "Căn hộ / Chung cư · Quận Long Biên · 52 m² · 4 tỷ 200 triệu"
+      },
+      {
+       "title": "Giá đầu tư - Bán căn hộ 151 Nguyễn Đức Cảnh, Hoàng Mai, 70m, 2PN, 2 ba",
+       "url": "https://mogi.vn/quan-hoang-mai/mua-can-ho-chung-cu/gia-dau-tu-ban-can-ho-151-nguyen-duc-canh-hoang-mai-70m-2pn-2-ba-id22760241",
+       "meta": "Căn hộ / Chung cư · Quận Hoàng Mai · 70 m² · 4 tỷ 300 triệu"
+      },
+      {
+       "title": "Chính Chủ Bán Căn CT5 Hồng Hà Ecocity phường Yên Sở, Hà Nội",
+       "url": "https://mogi.vn/huyen-thanh-tri-ha-noi/mua-can-ho-chung-cu/chinh-chu-ban-can-ct5-hong-ha-ecocity-phuong-yen-so-ha-noi-id22732289",
+       "meta": "Căn hộ / Chung cư · Huyện Thanh Trì · 65 m² · 4 tỷ 350 triệu"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "Căn hộ tầm tiền cực hiếm ở Hồ Tùng Mậu Cầu Giấy (Căn hộ / Chung cư · Quận Cầu Giấy · 35 m² · 1 tỷ 990 triệu) - https://mogi.vn/quan-cau-giay/mua-can-ho-chung-cu/can-ho-tam-tien-cuc-hiem-o-ho-tung-mau-cau-giay-id22731247",
+    "Bán căn hộ chung cư mớí xây 7 tầng thang máy .Giá 2,95 tỷ (Căn hộ / Chung cư · Quận Long Biên · 64 m² · 2 tỷ 950 triệu) - https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-can-ho-chung-cu-moi-xay-7-tang-thang-may-gia-2-95-ty-id22726202",
+    "Lumiere Masterise Cổ Loa Căn Hộ Tinh Hoa Dự Kiến Mở Bán Tuần 2 Tháng12 (Căn hộ / Chung cư · Huyện Đông Anh · 74 m² · 3 tỷ 100 triệu) - https://mogi.vn/huyen-dong-anh/mua-can-ho-chung-cu/lumiere-masterise-co-loa-can-ho-tinh-hoa-du-kien-mo-ban-tuan-2-thang12-id22720202",
+    "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu, Đường Phạm Văn Đồng. (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 50 m² · 3 tỷ 600 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-duong-pham-van-dong-id22754400",
+    "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu - Phạm Văn Đồng. (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 600 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-pham-van-dong-id22753449",
+    "Bán chung cư Thành phố giao lưu, Phạm văn Đồng,Tầng 10, DT 54m, giá 3, (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 726 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/ban-chung-cu-thanh-pho-giao-luu-pham-van-dong-tang-10-dt-54m-gia-3-id22753128",
+    "Chính chủ bán căn hộ 55m² 2PN tại Thành phố Giao Lưu, giá 68Tr/m2 (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 55 m² · 3 tỷ 750 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/chinh-chu-ban-can-ho-55m-2pn-tai-thanh-pho-giao-luu-gia-68tr-m2-id22753267",
+    "bán chung cư HOÀNG ĐẠO THÚY – 60m² – 2PN – FULL NỘI THẤT – 3,9 TỶ (Căn hộ / Chung cư · Quận Thanh Xuân · 60 m² · 3 tỷ 900 triệu) - https://mogi.vn/quan-thanh-xuan/mua-can-ho-chung-cu/ban-chung-cu-hoang-dao-thuy-60m-2pn-full-noi-that-3-9-ty-id22731384",
+    "Chung cư Hoàng Quốc Việt, Căn 2 Ngủ, 60m, 4 tỷ, có sổ (Căn hộ / Chung cư · Quận Cầu Giấy · 60 m² · 4 tỷ) - https://tuongphanbase.github.io/house-price-emailer/",
+    "Bán nhanh CHCC Khai Sơn City, LB giá 4.2 tỷ, 52m2, mới đẹp (Căn hộ / Chung cư · Quận Long Biên · 52 m² · 4 tỷ 200 triệu) - https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-nhanh-chcc-khai-son-city-lb-gia-4-2-ty-52m2-moi-dep-id22744746",
+    "Giá đầu tư - Bán căn hộ 151 Nguyễn Đức Cảnh, Hoàng Mai, 70m, 2PN, 2 ba (Căn hộ / Chung cư · Quận Hoàng Mai · 70 m² · 4 tỷ 300 triệu) - https://mogi.vn/quan-hoang-mai/mua-can-ho-chung-cu/gia-dau-tu-ban-can-ho-151-nguyen-duc-canh-hoang-mai-70m-2pn-2-ba-id22760241",
+    "Chính Chủ Bán Căn CT5 Hồng Hà Ecocity phường Yên Sở, Hà Nội (Căn hộ / Chung cư · Huyện Thanh Trì · 65 m² · 4 tỷ 350 triệu) - https://mogi.vn/huyen-thanh-tri-ha-noi/mua-can-ho-chung-cu/chinh-chu-ban-can-ct5-hong-ha-ecocity-phuong-yen-so-ha-noi-id22732289"
+   ],
+   "empty_text": "Không có tin đăng mới."
   },
   {
    "id": "hacker-news",
