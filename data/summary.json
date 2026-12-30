@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:08:19+00:00",
+ "generated_at": "2026-12-30T17:06:26+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "3 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,6 +34,15 @@
      "rows": [
       [
        [
+        "air-quality-emailer",
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52779276819"
+       ],
+       19,
+       1,
+       "Deploy Pages lỗi lúc 22:19 30/12"
+      ],
+      [
+       [
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52696820959"
        ],
@@ -43,8 +52,17 @@
       ],
       [
        [
+        "reddit-top-post-emailer",
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions"
+       ],
+       8,
+       0,
+       "không chạy lần nào"
+      ],
+      [
+       [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52668928970"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52736179249"
        ],
        5,
        0,
@@ -62,9 +80,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52690795771"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52765168578"
        ],
-       11,
+       12,
        0,
        "bình thường"
       ],
@@ -80,7 +98,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52668654185"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52735924715"
        ],
        5,
        0,
@@ -89,7 +107,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52712573659"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52796472022"
        ],
        6,
        0,
@@ -98,7 +116,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52668646563"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52735945245"
        ],
        5,
        0,
@@ -107,18 +125,9 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52672490152"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52741008060"
        ],
        5,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52706987112"
-       ],
-       17,
        0,
        "bình thường"
       ],
@@ -127,16 +136,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/52675528811"
        ],
-       9,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52499459208"
-       ],
-       14,
+       7,
        0,
        "bình thường"
       ],
@@ -180,18 +180,18 @@
     }
    ],
    "text": [
+    "air-quality-emailer: Deploy Pages lỗi lúc 22:19 30/12 (1/19 lỗi)",
     "apps-gone-free-emailer: Check sources lỗi lúc 13:42 30/12 (1/6 lỗi)",
+    "reddit-top-post-emailer: không chạy lần nào (0/8 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/9 lỗi)",
-    "house-price-emailer: bình thường (0/11 lỗi)",
+    "house-price-emailer: bình thường (0/12 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/6 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/5 lỗi)",
-    "air-quality-emailer: bình thường (0/17 lỗi)",
-    "9gag-meme-emailer: bình thường (0/9 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/14 lỗi)",
+    "9gag-meme-emailer: bình thường (0/7 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
     "ca-dao: bình thường (0/6 lỗi)",
     "am-lich: bình thường (0/6 lỗi)",
@@ -570,7 +570,7 @@
         ],
         [
          "2026-12-30",
-         132400000
+         133200000
         ]
        ]
       },
@@ -907,7 +907,7 @@
         ],
         [
          "2026-12-30",
-         132400000
+         133200000
         ]
        ]
       },
@@ -1244,7 +1244,7 @@
         ],
         [
          "2026-12-30",
-         132400000
+         133200000
         ]
        ]
       }
@@ -1270,26 +1270,26 @@
      "rows": [
       [
        "SJC",
-       132400000,
-       -1.49
+       133200000,
+       -0.89
       ],
       [
        "PNJ",
-       132400000,
-       -1.49
+       133200000,
+       -0.89
       ],
       [
        "DOJI",
-       132400000,
-       -1.49
+       133200000,
+       -0.89
       ]
      ]
     }
    ],
    "text": [
-    "SJC: 132.400.000 đ",
-    "PNJ: 132.400.000 đ",
-    "DOJI: 132.400.000 đ"
+    "SJC: 133.200.000 đ",
+    "PNJ: 133.200.000 đ",
+    "DOJI: 133.200.000 đ"
    ]
   },
   {
@@ -1297,7 +1297,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-30 10:10",
+   "as_of": "2026-12-30 18:00",
    "blocks": [
     {
      "type": "tiles",
@@ -4010,7 +4010,7 @@
    "title": "Chứng khoán",
    "icon": "📈",
    "ok": true,
-   "as_of": "2026-12-30 10:10",
+   "as_of": "2026-12-30 18:00",
    "blocks": [
     {
      "type": "tiles",
@@ -4018,14 +4018,10 @@
      "items": [
       {
        "label": "VIC",
-       "value": 244900.0,
-       "change_pct": 0.37,
+       "value": 245000.0,
+       "change_pct": 0.41,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         230000.0
-        ],
         [
          "2026-12-01",
          237000.0
@@ -4104,20 +4100,16 @@
         ],
         [
          "2026-12-30",
-         244900.0
+         245000.0
         ]
        ]
       },
       {
        "label": "VHM",
-       "value": 47950.0,
-       "change_pct": -2.24,
+       "value": 48600.0,
+       "change_pct": 1.25,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         58200.0
-        ],
         [
          "2026-12-01",
          59000.0
@@ -4192,20 +4184,16 @@
         ],
         [
          "2026-12-30",
-         47950.0
+         48600.0
         ]
        ]
       },
       {
        "label": "VCB",
-       "value": 44150.0,
-       "change_pct": 3.03,
+       "value": 44350.0,
+       "change_pct": -0.34,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         49700.0
-        ],
         [
          "2026-12-01",
          50300.0
@@ -4292,20 +4280,16 @@
         ],
         [
          "2026-12-30",
-         44150.0
+         44350.0
         ]
        ]
       },
       {
        "label": "CTG",
-       "value": 27650.0,
-       "change_pct": 0.91,
+       "value": 27750.0,
+       "change_pct": -0.36,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         29950.0
-        ],
         [
          "2026-12-01",
          30300.0
@@ -4392,116 +4376,16 @@
         ],
         [
          "2026-12-30",
-         27650.0
-        ]
-       ]
-      },
-      {
-       "label": "BID",
-       "value": 22900.0,
-       "change_pct": 3.62,
-       "period": "24h",
-       "points": [
-        [
-         "2026-11-30",
-         30200.0
-        ],
-        [
-         "2026-12-02",
-         29900.0
-        ],
-        [
-         "2026-12-03",
-         29600.0
-        ],
-        [
-         "2026-12-04",
-         29900.0
-        ],
-        [
-         "2026-12-07",
-         29350.0
-        ],
-        [
-         "2026-12-08",
-         24500.0
-        ],
-        [
-         "2026-12-09",
-         25100.0
-        ],
-        [
-         "2026-12-10",
-         24750.0
-        ],
-        [
-         "2026-12-11",
-         24500.0
-        ],
-        [
-         "2026-12-14",
-         24300.0
-        ],
-        [
-         "2026-12-15",
-         24800.0
-        ],
-        [
-         "2026-12-16",
-         24550.0
-        ],
-        [
-         "2026-12-17",
-         24400.0
-        ],
-        [
-         "2026-12-18",
-         24850.0
-        ],
-        [
-         "2026-12-21",
-         24100.0
-        ],
-        [
-         "2026-12-22",
-         23650.0
-        ],
-        [
-         "2026-12-23",
-         23150.0
-        ],
-        [
-         "2026-12-24",
-         23050.0
-        ],
-        [
-         "2026-12-25",
-         23000.0
-        ],
-        [
-         "2026-12-28",
-         22450.0
-        ],
-        [
-         "2026-12-29",
-         23050.0
-        ],
-        [
-         "2026-12-30",
-         22900.0
+         27750.0
         ]
        ]
       },
       {
        "label": "TCB",
-       "value": 18150.0,
+       "value": 18200.0,
        "change_pct": 0.28,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         20350.0
-        ],
         [
          "2026-12-01",
          21600.0
@@ -4577,6 +4461,10 @@
         [
          "2026-12-29",
          18150.0
+        ],
+        [
+         "2026-12-30",
+         18200.0
         ]
        ]
       },
@@ -4586,10 +4474,6 @@
        "change_pct": 1.4,
        "period": "24h",
        "points": [
-        [
-         "2026-11-30",
-         20450.0
-        ],
         [
          "2026-12-01",
          20700.0
@@ -4677,82 +4561,190 @@
        ]
       },
       {
-       "label": "VPL",
-       "value": 92000.0,
-       "change_pct": -1.08,
+       "label": "GAS",
+       "value": 66900.0,
+       "change_pct": 1.36,
        "period": "24h",
        "points": [
         [
-         "2026-11-30",
-         95300.0
+         "2026-12-01",
+         72000.0
+        ],
+        [
+         "2026-12-02",
+         72100.0
+        ],
+        [
+         "2026-12-03",
+         70900.0
+        ],
+        [
+         "2026-12-04",
+         72000.0
         ],
         [
          "2026-12-07",
-         96000.0
+         71500.0
         ],
         [
          "2026-12-08",
-         97200.0
+         72900.0
         ],
         [
          "2026-12-09",
-         101900.0
+         71100.0
         ],
         [
          "2026-12-10",
-         103100.0
+         71400.0
         ],
         [
          "2026-12-11",
-         101000.0
+         69300.0
+        ],
+        [
+         "2026-12-14",
+         70200.0
         ],
         [
          "2026-12-15",
-         99400.0
+         70400.0
         ],
         [
          "2026-12-16",
-         96200.0
+         70000.0
         ],
         [
          "2026-12-17",
-         92300.0
+         70300.0
         ],
         [
          "2026-12-18",
-         91000.0
+         70500.0
         ],
         [
          "2026-12-21",
-         88800.0
+         69600.0
         ],
         [
          "2026-12-22",
-         90500.0
+         70700.0
         ],
         [
          "2026-12-23",
-         94000.0
+         71700.0
         ],
         [
          "2026-12-24",
-         94700.0
+         68000.0
         ],
         [
          "2026-12-25",
-         91100.0
+         67300.0
         ],
         [
          "2026-12-28",
-         93000.0
+         67400.0
         ],
         [
          "2026-12-29",
-         93400.0
+         68000.0
         ],
         [
          "2026-12-30",
-         92000.0
+         66900.0
+        ]
+       ]
+      },
+      {
+       "label": "MCH",
+       "value": 121200.0,
+       "change_pct": -1.3,
+       "period": "24h",
+       "points": [
+        [
+         "2026-12-01",
+         130000.0
+        ],
+        [
+         "2026-12-02",
+         129300.0
+        ],
+        [
+         "2026-12-03",
+         128000.0
+        ],
+        [
+         "2026-12-04",
+         133000.0
+        ],
+        [
+         "2026-12-07",
+         140300.0
+        ],
+        [
+         "2026-12-08",
+         130500.0
+        ],
+        [
+         "2026-12-09",
+         126500.0
+        ],
+        [
+         "2026-12-10",
+         124500.0
+        ],
+        [
+         "2026-12-11",
+         122000.0
+        ],
+        [
+         "2026-12-14",
+         122100.0
+        ],
+        [
+         "2026-12-16",
+         120000.0
+        ],
+        [
+         "2026-12-17",
+         116000.0
+        ],
+        [
+         "2026-12-18",
+         113400.0
+        ],
+        [
+         "2026-12-21",
+         114200.0
+        ],
+        [
+         "2026-12-22",
+         117700.0
+        ],
+        [
+         "2026-12-23",
+         118700.0
+        ],
+        [
+         "2026-12-24",
+         121000.0
+        ],
+        [
+         "2026-12-25",
+         118000.0
+        ],
+        [
+         "2026-12-28",
+         120300.0
+        ],
+        [
+         "2026-12-29",
+         122800.0
+        ],
+        [
+         "2026-12-30",
+         121200.0
         ]
        ]
       }
@@ -4787,34 +4779,34 @@
        14.03
       ],
       [
-       "VGR",
-       178000.0,
-       13.38
-      ],
-      [
        "BCM",
-       23500.0,
-       -11.65
+       23200.0,
+       -12.45
       ],
       [
        "LSG",
        20900.0,
        11.17
+      ],
+      [
+       "CRE",
+       4340.0,
+       9.87
       ]
      ]
     }
    ],
    "text": [
-    "VIC: 244.900 (+0,37%)",
-    "VHM: 47.950 (-2,24%)",
-    "VCB: 44.150 (+3,03%)",
-    "CTG: 27.650 (+0,91%)",
-    "BID: 22.900 (+3,62%)",
-    "TCB: 18.150 (+0,28%)",
+    "VIC: 245.000 (+0,41%)",
+    "VHM: 48.600 (+1,25%)",
+    "VCB: 44.350 (-0,34%)",
+    "CTG: 27.750 (-0,36%)",
+    "TCB: 18.200 (+0,28%)",
     "VPB: 18.150 (+1,4%)",
-    "VPL: 92.000 (-1,08%)"
+    "GAS: 66.900 (+1,36%)",
+    "MCH: 121.200 (-1,3%)"
    ],
-   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: HNG"
+   "note": "Giá đã điều chỉnh (chia, thưởng cổ phiếu), không tính biến động: HNG, VGR"
   },
   {
    "id": "interest",
@@ -4964,7 +4956,7 @@
          20930
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          20930
         ]
        ]
@@ -4989,7 +4981,7 @@
          18630
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          18630
         ]
        ]
@@ -5014,7 +5006,7 @@
          17900
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          17900
         ]
        ]
@@ -5039,7 +5031,7 @@
          24450
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          24450
         ]
        ]
@@ -5064,7 +5056,7 @@
          22350
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          22350
         ]
        ]
@@ -5089,7 +5081,7 @@
          22020
         ],
         [
-         "2026-12-30",
+         "2026-12-31",
          22020
         ]
        ]
@@ -6165,10 +6157,34 @@
    "id": "thien-tai",
    "title": "Thiên tai",
    "icon": "⚠️",
-   "ok": false,
-   "reason": "chưa có docs/digest.json",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2026-12-30 22:19",
+   "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
+   "link": [
+    "Bản đồ và biểu đồ",
+    "https://tuongphanbase.github.io/air-quality-emailer/thien-tai/"
+   ],
+   "blocks": [
+    {
+     "type": "lines",
+     "lines": [
+      "- Rét đậm hôm nay: Hà Giang 13,2°C, Lào Cai 14,0°C, Lạng Sơn 14,9°C",
+      "- Rét đậm ngày 01/01: Lạng Sơn 14,6°C"
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "1 sông lớn đều dưới mức lũ trong 7 ngày tới."
+     ]
+    }
+   ],
+   "text": [
+    "- Rét đậm hôm nay: Hà Giang 13,2°C, Lào Cai 14,0°C, Lạng Sơn 14,9°C",
+    "- Rét đậm ngày 01/01: Lạng Sơn 14,6°C"
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "flights",
@@ -6219,10 +6235,32 @@
    "id": "apps-free",
    "title": "App iOS đang miễn phí",
    "icon": "📲",
-   "ok": false,
-   "reason": "chưa có docs/digest.json",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2026-12-30 19:32",
+   "note": null,
+   "link": [
+    "Xem trang app miễn phí",
+    "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
+   ],
+   "blocks": [
+    {
+     "type": "cards",
+     "image_width": 40,
+     "items": [
+      {
+       "title": "Mage Mania",
+       "url": "https://apps.apple.com/us/app/mage-mania/id1020990223?uo=4",
+       "meta": "FREE · Games · 4.2★ (100)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1020990223.jpg"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "Mage Mania (FREE · Games · 4.2★ (100)) - https://apps.apple.com/us/app/mage-mania/id1020990223?uo=4"
+   ],
+   "empty_text": "Không có app mới miễn phí."
   },
   {
    "id": "memes",
