@@ -96,6 +96,8 @@
     "tech",
     "phones",
     "air",
+    {"source": "digest", "id": "thien-tai", "title": "Thiên tai", "icon": "⚠️", "repo": "air-quality-emailer",
+     "path": "thien-tai/docs/digest.json", "max_age_hours": 12},
     {"source": "digest", "id": "law", "title": "Luật mới trong tuần", "icon": "⚖️", "repo": "law-news-emailer",
      "max_age_hours": 30, "hide_when_old": true},
     {"source": "digest", "id": "house", "title": "Tin đăng nhà Hà Nội", "icon": "🏠", "repo": "house-price-emailer",
@@ -376,6 +378,19 @@
         [
           "Trang trạng thái",
           "https://tuongphanbase.github.io/air-quality-emailer/"
+        ]
+      ]
+    },
+    {
+      "repo": "air-quality-emailer",
+      "title": "Cảnh báo thiên tai",
+      "icon": "⚠️",
+      "kind": "bot",
+      "description": "Bão, lũ các sông lớn, mưa lớn, rét hại, nắng nóng, gió mạnh, động đất ở Việt Nam; email riêng khi gấp. Tạm đặt trong thư mục thien-tai của repo không khí.",
+      "links": [
+        [
+          "Bản đồ và biểu đồ",
+          "https://tuongphanbase.github.io/air-quality-emailer/thien-tai/"
         ]
       ]
     },

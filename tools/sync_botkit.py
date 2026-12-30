@@ -41,6 +41,7 @@ BOTS = [
     "ca-dao",
     "am-lich",
     "train-price-emailer",
+    "air-quality-emailer/thien-tai",  # the disaster alert bot, a folder of air-quality-emailer for now
 ]
 
 # The bots that draw a history chart.
