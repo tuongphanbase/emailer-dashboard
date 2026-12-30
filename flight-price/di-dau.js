@@ -45,8 +45,8 @@
         : '<div class="line">Chưa có giá vé cho tháng này.</div>';
       var weather = wx ? '<div class="wx">' +
         '<div>Cao<b>' + num(wx.cao, '°') + '</b></div><div>Thấp<b>' + num(wx.thap, '°') + '</b></div>' +
-        '<div>Mưa<b>' + num(wx.mua_mm, ' mm') + '</b></div><div>Nắng<b>' + num(wx.nang_gio, ' g') + '</b></div></div>' +
-        '<div class="line small">' + num(wx.ngay_mua, '') + ' ngày mưa trong tháng; nắng tính giờ mỗi ngày.</div>'
+        '<div>Mưa<b>' + num(wx.mua_mm, ' mm') + '</b></div><div>Nắng<b>' + num(wx.nang_gio, ' giờ') + '</b></div></div>' +
+        '<div class="line small">' + num(wx.ngay_mua, '') + ' ngày mưa trong tháng; nắng là số giờ mỗi ngày.</div>'
         : '<div class="line small">Chưa có số liệu khí hậu.</div>';
       return '<article class="card"><h3>' + esc(d.name) + ' <span class="muted small">' + esc(d.country) + '</span></h3>' +
         (tags ? '<div>' + tags + '</div>' : '') + price + weather + '<div class="line small">' + esc(d.ghi_chu) + '</div></article>';
