@@ -68,9 +68,9 @@ test('tháng này đi đâu', async () => {
 });
 
 test('lịch lễ hội', async () => {
-  const els = await run(['amlich.js', 'lib.js', 'le-hoi.js'], { 'le-hoi.json': JSON.parse(read('le-hoi.json')), 'prices.json': PRICES }, ['list']);
+  const els = await run(['amlich.js', 'lib.js', 'le-hoi.js'], { 'le-hoi.json': JSON.parse(read('le-hoi.json')), 'prices.json': PRICES, 'diem-den.json': JSON.parse(read('diem-den.json')) }, ['list']);
   assert.match(els.list.innerHTML, /Tết Nguyên đán/);
-  assert.match(els.list.innerHTML, /Gần Hà Nội, đi đường bộ/);
-  assert.match(els.list.innerHTML, /Bay tới/);
+  assert.match(els.list.innerHTML, /Đi đường bộ từ Hà Nội/);
+  assert.match(els.list.innerHTML, /Bay tới Huế \(HUI\)/);
   assert.match(els.list.innerHTML, /chưa kiểm/);
 });

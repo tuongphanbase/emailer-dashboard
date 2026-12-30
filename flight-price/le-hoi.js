@@ -22,12 +22,11 @@
         '<div class="small muted">' + (o.ongoing ? '<span class="tag ok">Đang diễn ra</span>' : 'còn ' + o.inDays + ' ngày') + '</div>';
       var fare;
       if (f.nationwide) fare = '<span class="muted">Cả nước</span>';
-      else if (!f.airport) fare = '<span class="muted">Gần Hà Nội, đi đường bộ</span>';
+      else if (!f.airport) fare = '<span class="muted">Đi đường bộ từ Hà Nội</span>';
       else {
         var month = L.monthKey(o.start[2], o.start[1]);
-        var d = L.destination(r.prices, f.airport);
         var x = L.fareFor(r.prices, f.airport, month);
-        var place = d ? d.name : f.airport;
+        var place = r.names[f.airport] || f.airport;
         fare = 'Bay tới ' + esc(place) + ' (' + esc(f.airport) + ')<br>' + (x ? '<b>' + esc(L.vnd(x.price)) + '</b> <span class="small muted">' + esc(L.KIND[x.kind]) + ', rẻ nhất ' + esc(L.monthLabel(month).toLowerCase()) + '</span>'
           : '<span class="small muted">Chưa có giá ' + esc(L.monthLabel(month).toLowerCase()) + '</span>');
       }
@@ -46,12 +45,14 @@
     });
   });
 
-  Promise.all([L.load('le-hoi.json'), L.load('prices.json')]).then(function (r) {
+  Promise.all([L.load('le-hoi.json'), L.load('prices.json'), L.load('diem-den.json')]).then(function (r) {
     if (!r[0]) { list.innerHTML = '<p class="wait" style="padding:12px 16px">Không tải được danh sách lễ hội.</p>'; return; }
     var prices = r[1] && r[1].destinations ? r[1] : null;
+    var names = {};
+    ((r[2] && r[2].destinations) || []).forEach(function (d) { names[d.code] = d.name; });
     var t = new Date();
     var today = [t.getDate(), t.getMonth() + 1, t.getFullYear()];
-    rows = r[0].festivals.map(function (f) { return { f: f, o: L.nextOccurrence(A, f, today), prices: prices }; })
+    rows = r[0].festivals.map(function (f) { return { f: f, o: L.nextOccurrence(A, f, today), prices: prices, names: names }; })
       .filter(function (x) { return x.o; })
       .sort(function (a, b) { return (b.o.ongoing - a.o.ongoing) || (a.o.startJd - b.o.startJd); });
     draw();
