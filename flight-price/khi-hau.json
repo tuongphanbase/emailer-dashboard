@@ -1,1 +1,2065 @@
-{"places": {}, "source": "Chưa có: tools/build_climate.py chạy trong GitHub Actions (build-climate.yml) sẽ điền."}
+{
+ "places": {
+  "SGN": [
+   {
+    "thang": 1,
+    "cao": 31.8,
+    "thap": 23.0,
+    "mua_mm": 31,
+    "ngay_mua": 3.9,
+    "nang_gio": 10.2
+   },
+   {
+    "thang": 2,
+    "cao": 33.2,
+    "thap": 23.3,
+    "mua_mm": 17,
+    "ngay_mua": 3.1,
+    "nang_gio": 10.9
+   },
+   {
+    "thang": 3,
+    "cao": 34.5,
+    "thap": 24.5,
+    "mua_mm": 18,
+    "ngay_mua": 4.2,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 4,
+    "cao": 34.2,
+    "thap": 25.7,
+    "mua_mm": 78,
+    "ngay_mua": 12.2,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 5,
+    "cao": 32.8,
+    "thap": 26.0,
+    "mua_mm": 241,
+    "ngay_mua": 25.3,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 6,
+    "cao": 31.4,
+    "thap": 25.2,
+    "mua_mm": 266,
+    "ngay_mua": 26.8,
+    "nang_gio": 9.1
+   },
+   {
+    "thang": 7,
+    "cao": 30.7,
+    "thap": 24.9,
+    "mua_mm": 306,
+    "ngay_mua": 29.0,
+    "nang_gio": 8.5
+   },
+   {
+    "thang": 8,
+    "cao": 30.9,
+    "thap": 24.8,
+    "mua_mm": 311,
+    "ngay_mua": 29.3,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 9,
+    "cao": 30.5,
+    "thap": 24.6,
+    "mua_mm": 367,
+    "ngay_mua": 29.3,
+    "nang_gio": 8.1
+   },
+   {
+    "thang": 10,
+    "cao": 30.3,
+    "thap": 24.3,
+    "mua_mm": 313,
+    "ngay_mua": 26.9,
+    "nang_gio": 8.0
+   },
+   {
+    "thang": 11,
+    "cao": 30.6,
+    "thap": 23.9,
+    "mua_mm": 155,
+    "ngay_mua": 18.7,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 12,
+    "cao": 30.7,
+    "thap": 23.0,
+    "mua_mm": 73,
+    "ngay_mua": 9.9,
+    "nang_gio": 9.3
+   }
+  ],
+  "DAD": [
+   {
+    "thang": 1,
+    "cao": 23.8,
+    "thap": 19.9,
+    "mua_mm": 164,
+    "ngay_mua": 20.1,
+    "nang_gio": 7.2
+   },
+   {
+    "thang": 2,
+    "cao": 24.3,
+    "thap": 20.0,
+    "mua_mm": 82,
+    "ngay_mua": 13.8,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 3,
+    "cao": 26.8,
+    "thap": 22.2,
+    "mua_mm": 62,
+    "ngay_mua": 10.2,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 4,
+    "cao": 29.6,
+    "thap": 24.3,
+    "mua_mm": 72,
+    "ngay_mua": 7.4,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 5,
+    "cao": 31.6,
+    "thap": 26.0,
+    "mua_mm": 77,
+    "ngay_mua": 13.4,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 6,
+    "cao": 33.6,
+    "thap": 27.0,
+    "mua_mm": 97,
+    "ngay_mua": 11.1,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 7,
+    "cao": 32.8,
+    "thap": 26.6,
+    "mua_mm": 118,
+    "ngay_mua": 16.0,
+    "nang_gio": 10.5
+   },
+   {
+    "thang": 8,
+    "cao": 33.0,
+    "thap": 26.6,
+    "mua_mm": 133,
+    "ngay_mua": 16.1,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 9,
+    "cao": 30.5,
+    "thap": 25.5,
+    "mua_mm": 255,
+    "ngay_mua": 22.3,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 10,
+    "cao": 28.1,
+    "thap": 24.2,
+    "mua_mm": 491,
+    "ngay_mua": 26.7,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 11,
+    "cao": 26.5,
+    "thap": 23.0,
+    "mua_mm": 362,
+    "ngay_mua": 24.2,
+    "nang_gio": 7.2
+   },
+   {
+    "thang": 12,
+    "cao": 24.2,
+    "thap": 21.1,
+    "mua_mm": 336,
+    "ngay_mua": 25.9,
+    "nang_gio": 5.5
+   }
+  ],
+  "PQC": [
+   {
+    "thang": 1,
+    "cao": 29.8,
+    "thap": 23.9,
+    "mua_mm": 58,
+    "ngay_mua": 10.2,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 2,
+    "cao": 30.4,
+    "thap": 24.0,
+    "mua_mm": 43,
+    "ngay_mua": 10.1,
+    "nang_gio": 10.9
+   },
+   {
+    "thang": 3,
+    "cao": 31.3,
+    "thap": 24.9,
+    "mua_mm": 63,
+    "ngay_mua": 14.8,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 4,
+    "cao": 31.5,
+    "thap": 25.8,
+    "mua_mm": 146,
+    "ngay_mua": 20.0,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 5,
+    "cao": 30.8,
+    "thap": 25.9,
+    "mua_mm": 362,
+    "ngay_mua": 27.6,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 6,
+    "cao": 29.5,
+    "thap": 25.5,
+    "mua_mm": 389,
+    "ngay_mua": 28.1,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 7,
+    "cao": 28.9,
+    "thap": 25.0,
+    "mua_mm": 476,
+    "ngay_mua": 30.2,
+    "nang_gio": 7.6
+   },
+   {
+    "thang": 8,
+    "cao": 28.9,
+    "thap": 25.0,
+    "mua_mm": 419,
+    "ngay_mua": 30.1,
+    "nang_gio": 8.2
+   },
+   {
+    "thang": 9,
+    "cao": 28.7,
+    "thap": 24.7,
+    "mua_mm": 491,
+    "ngay_mua": 28.8,
+    "nang_gio": 7.3
+   },
+   {
+    "thang": 10,
+    "cao": 29.4,
+    "thap": 24.5,
+    "mua_mm": 426,
+    "ngay_mua": 28.2,
+    "nang_gio": 8.2
+   },
+   {
+    "thang": 11,
+    "cao": 29.9,
+    "thap": 24.6,
+    "mua_mm": 180,
+    "ngay_mua": 19.7,
+    "nang_gio": 9.5
+   },
+   {
+    "thang": 12,
+    "cao": 29.8,
+    "thap": 24.1,
+    "mua_mm": 69,
+    "ngay_mua": 11.4,
+    "nang_gio": 9.8
+   }
+  ],
+  "CXR": [
+   {
+    "thang": 1,
+    "cao": 26.4,
+    "thap": 21.7,
+    "mua_mm": 85,
+    "ngay_mua": 13.1,
+    "nang_gio": 9.1
+   },
+   {
+    "thang": 2,
+    "cao": 27.0,
+    "thap": 21.7,
+    "mua_mm": 56,
+    "ngay_mua": 9.6,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 3,
+    "cao": 28.9,
+    "thap": 22.9,
+    "mua_mm": 42,
+    "ngay_mua": 9.1,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 4,
+    "cao": 30.7,
+    "thap": 24.5,
+    "mua_mm": 53,
+    "ngay_mua": 8.8,
+    "nang_gio": 11.4
+   },
+   {
+    "thang": 5,
+    "cao": 32.0,
+    "thap": 26.0,
+    "mua_mm": 84,
+    "ngay_mua": 14.9,
+    "nang_gio": 11.4
+   },
+   {
+    "thang": 6,
+    "cao": 32.9,
+    "thap": 26.4,
+    "mua_mm": 72,
+    "ngay_mua": 11.1,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 7,
+    "cao": 32.5,
+    "thap": 26.1,
+    "mua_mm": 91,
+    "ngay_mua": 15.4,
+    "nang_gio": 10.7
+   },
+   {
+    "thang": 8,
+    "cao": 32.7,
+    "thap": 26.0,
+    "mua_mm": 93,
+    "ngay_mua": 14.6,
+    "nang_gio": 10.9
+   },
+   {
+    "thang": 9,
+    "cao": 31.1,
+    "thap": 25.3,
+    "mua_mm": 172,
+    "ngay_mua": 20.7,
+    "nang_gio": 10.0
+   },
+   {
+    "thang": 10,
+    "cao": 29.2,
+    "thap": 24.3,
+    "mua_mm": 265,
+    "ngay_mua": 25.8,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 11,
+    "cao": 27.8,
+    "thap": 23.5,
+    "mua_mm": 417,
+    "ngay_mua": 22.7,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 12,
+    "cao": 26.6,
+    "thap": 22.5,
+    "mua_mm": 230,
+    "ngay_mua": 18.9,
+    "nang_gio": 7.9
+   }
+  ],
+  "DLI": [
+   {
+    "thang": 1,
+    "cao": 21.8,
+    "thap": 13.2,
+    "mua_mm": 30,
+    "ngay_mua": 6.8,
+    "nang_gio": 10.2
+   },
+   {
+    "thang": 2,
+    "cao": 23.0,
+    "thap": 13.0,
+    "mua_mm": 27,
+    "ngay_mua": 5.2,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 3,
+    "cao": 25.1,
+    "thap": 13.8,
+    "mua_mm": 41,
+    "ngay_mua": 8.6,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 4,
+    "cao": 25.4,
+    "thap": 15.1,
+    "mua_mm": 86,
+    "ngay_mua": 14.6,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 5,
+    "cao": 24.3,
+    "thap": 16.1,
+    "mua_mm": 196,
+    "ngay_mua": 25.7,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 6,
+    "cao": 23.1,
+    "thap": 16.2,
+    "mua_mm": 193,
+    "ngay_mua": 26.5,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 7,
+    "cao": 22.3,
+    "thap": 16.2,
+    "mua_mm": 229,
+    "ngay_mua": 29.4,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 8,
+    "cao": 22.7,
+    "thap": 16.2,
+    "mua_mm": 200,
+    "ngay_mua": 26.5,
+    "nang_gio": 9.5
+   },
+   {
+    "thang": 9,
+    "cao": 22.4,
+    "thap": 15.8,
+    "mua_mm": 300,
+    "ngay_mua": 27.9,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 10,
+    "cao": 22.1,
+    "thap": 15.4,
+    "mua_mm": 273,
+    "ngay_mua": 25.4,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 11,
+    "cao": 21.7,
+    "thap": 15.1,
+    "mua_mm": 177,
+    "ngay_mua": 15.1,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 12,
+    "cao": 21.0,
+    "thap": 14.1,
+    "mua_mm": 63,
+    "ngay_mua": 8.3,
+    "nang_gio": 8.8
+   }
+  ],
+  "UIH": [
+   {
+    "thang": 1,
+    "cao": 25.5,
+    "thap": 20.7,
+    "mua_mm": 97,
+    "ngay_mua": 16.6,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 2,
+    "cao": 26.1,
+    "thap": 20.7,
+    "mua_mm": 52,
+    "ngay_mua": 12.9,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 3,
+    "cao": 28.6,
+    "thap": 22.3,
+    "mua_mm": 39,
+    "ngay_mua": 9.7,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 4,
+    "cao": 31.0,
+    "thap": 24.3,
+    "mua_mm": 43,
+    "ngay_mua": 7.8,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 5,
+    "cao": 32.7,
+    "thap": 25.8,
+    "mua_mm": 116,
+    "ngay_mua": 17.4,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 6,
+    "cao": 34.3,
+    "thap": 26.6,
+    "mua_mm": 86,
+    "ngay_mua": 13.2,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 7,
+    "cao": 34.0,
+    "thap": 26.5,
+    "mua_mm": 113,
+    "ngay_mua": 15.9,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 8,
+    "cao": 34.5,
+    "thap": 26.5,
+    "mua_mm": 135,
+    "ngay_mua": 15.6,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 9,
+    "cao": 31.7,
+    "thap": 25.2,
+    "mua_mm": 259,
+    "ngay_mua": 24.6,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 10,
+    "cao": 29.2,
+    "thap": 24.0,
+    "mua_mm": 392,
+    "ngay_mua": 26.7,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 11,
+    "cao": 27.6,
+    "thap": 23.2,
+    "mua_mm": 374,
+    "ngay_mua": 24.0,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 12,
+    "cao": 25.9,
+    "thap": 21.8,
+    "mua_mm": 238,
+    "ngay_mua": 24.5,
+    "nang_gio": 7.4
+   }
+  ],
+  "VCS": [
+   {
+    "thang": 1,
+    "cao": 25.6,
+    "thap": 24.8,
+    "mua_mm": 26,
+    "ngay_mua": 3.6,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 2,
+    "cao": 25.5,
+    "thap": 24.8,
+    "mua_mm": 6,
+    "ngay_mua": 1.2,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 3,
+    "cao": 26.7,
+    "thap": 25.8,
+    "mua_mm": 12,
+    "ngay_mua": 2.5,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 4,
+    "cao": 28.4,
+    "thap": 27.2,
+    "mua_mm": 35,
+    "ngay_mua": 6.7,
+    "nang_gio": 11.4
+   },
+   {
+    "thang": 5,
+    "cao": 29.5,
+    "thap": 27.5,
+    "mua_mm": 169,
+    "ngay_mua": 21.2,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 6,
+    "cao": 29.2,
+    "thap": 27.2,
+    "mua_mm": 202,
+    "ngay_mua": 24.6,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 7,
+    "cao": 28.7,
+    "thap": 26.7,
+    "mua_mm": 264,
+    "ngay_mua": 26.2,
+    "nang_gio": 9.5
+   },
+   {
+    "thang": 8,
+    "cao": 28.8,
+    "thap": 26.8,
+    "mua_mm": 235,
+    "ngay_mua": 25.6,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 9,
+    "cao": 28.6,
+    "thap": 26.6,
+    "mua_mm": 289,
+    "ngay_mua": 25.3,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 10,
+    "cao": 28.4,
+    "thap": 26.3,
+    "mua_mm": 318,
+    "ngay_mua": 25.8,
+    "nang_gio": 8.8
+   },
+   {
+    "thang": 11,
+    "cao": 27.7,
+    "thap": 26.2,
+    "mua_mm": 260,
+    "ngay_mua": 21.4,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 12,
+    "cao": 26.5,
+    "thap": 25.5,
+    "mua_mm": 128,
+    "ngay_mua": 10.6,
+    "nang_gio": 9.1
+   }
+  ],
+  "BMV": [
+   {
+    "thang": 1,
+    "cao": 27.1,
+    "thap": 18.6,
+    "mua_mm": 15,
+    "ngay_mua": 2.3,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 2,
+    "cao": 29.3,
+    "thap": 19.0,
+    "mua_mm": 7,
+    "ngay_mua": 1.4,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 3,
+    "cao": 32.3,
+    "thap": 20.7,
+    "mua_mm": 20,
+    "ngay_mua": 2.8,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 4,
+    "cao": 33.6,
+    "thap": 22.3,
+    "mua_mm": 61,
+    "ngay_mua": 7.7,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 5,
+    "cao": 31.9,
+    "thap": 22.9,
+    "mua_mm": 242,
+    "ngay_mua": 23.4,
+    "nang_gio": 10.5
+   },
+   {
+    "thang": 6,
+    "cao": 29.7,
+    "thap": 22.3,
+    "mua_mm": 230,
+    "ngay_mua": 25.9,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 7,
+    "cao": 28.7,
+    "thap": 22.0,
+    "mua_mm": 331,
+    "ngay_mua": 29.0,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 8,
+    "cao": 28.9,
+    "thap": 22.1,
+    "mua_mm": 239,
+    "ngay_mua": 27.7,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 9,
+    "cao": 28.3,
+    "thap": 21.6,
+    "mua_mm": 388,
+    "ngay_mua": 27.7,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 10,
+    "cao": 28.1,
+    "thap": 21.3,
+    "mua_mm": 255,
+    "ngay_mua": 21.1,
+    "nang_gio": 8.6
+   },
+   {
+    "thang": 11,
+    "cao": 27.5,
+    "thap": 20.8,
+    "mua_mm": 151,
+    "ngay_mua": 10.0,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 12,
+    "cao": 26.1,
+    "thap": 19.4,
+    "mua_mm": 31,
+    "ngay_mua": 5.4,
+    "nang_gio": 8.4
+   }
+  ],
+  "BKK": [
+   {
+    "thang": 1,
+    "cao": 31.5,
+    "thap": 22.4,
+    "mua_mm": 23,
+    "ngay_mua": 3.9,
+    "nang_gio": 10.2
+   },
+   {
+    "thang": 2,
+    "cao": 32.4,
+    "thap": 23.5,
+    "mua_mm": 35,
+    "ngay_mua": 6.2,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 3,
+    "cao": 33.6,
+    "thap": 25.9,
+    "mua_mm": 45,
+    "ngay_mua": 7.7,
+    "nang_gio": 10.9
+   },
+   {
+    "thang": 4,
+    "cao": 34.3,
+    "thap": 26.9,
+    "mua_mm": 84,
+    "ngay_mua": 11.8,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 5,
+    "cao": 33.4,
+    "thap": 26.6,
+    "mua_mm": 179,
+    "ngay_mua": 20.8,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 6,
+    "cao": 32.5,
+    "thap": 26.0,
+    "mua_mm": 152,
+    "ngay_mua": 23.7,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 7,
+    "cao": 31.5,
+    "thap": 25.6,
+    "mua_mm": 207,
+    "ngay_mua": 26.1,
+    "nang_gio": 7.7
+   },
+   {
+    "thang": 8,
+    "cao": 31.6,
+    "thap": 25.5,
+    "mua_mm": 193,
+    "ngay_mua": 25.9,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 9,
+    "cao": 31.0,
+    "thap": 25.0,
+    "mua_mm": 297,
+    "ngay_mua": 27.1,
+    "nang_gio": 7.9
+   },
+   {
+    "thang": 10,
+    "cao": 30.9,
+    "thap": 24.4,
+    "mua_mm": 245,
+    "ngay_mua": 22.6,
+    "nang_gio": 8.8
+   },
+   {
+    "thang": 11,
+    "cao": 31.2,
+    "thap": 23.7,
+    "mua_mm": 82,
+    "ngay_mua": 10.6,
+    "nang_gio": 9.6
+   },
+   {
+    "thang": 12,
+    "cao": 31.1,
+    "thap": 22.4,
+    "mua_mm": 19,
+    "ngay_mua": 4.1,
+    "nang_gio": 10.1
+   }
+  ],
+  "SIN": [
+   {
+    "thang": 1,
+    "cao": 28.8,
+    "thap": 23.3,
+    "mua_mm": 292,
+    "ngay_mua": 25.8,
+    "nang_gio": 8.8
+   },
+   {
+    "thang": 2,
+    "cao": 29.8,
+    "thap": 23.4,
+    "mua_mm": 121,
+    "ngay_mua": 19.2,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 3,
+    "cao": 30.4,
+    "thap": 23.8,
+    "mua_mm": 227,
+    "ngay_mua": 25.3,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 4,
+    "cao": 30.1,
+    "thap": 24.2,
+    "mua_mm": 304,
+    "ngay_mua": 27.5,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 5,
+    "cao": 30.0,
+    "thap": 24.9,
+    "mua_mm": 312,
+    "ngay_mua": 28.2,
+    "nang_gio": 9.5
+   },
+   {
+    "thang": 6,
+    "cao": 29.4,
+    "thap": 24.8,
+    "mua_mm": 292,
+    "ngay_mua": 25.3,
+    "nang_gio": 9.1
+   },
+   {
+    "thang": 7,
+    "cao": 29.4,
+    "thap": 24.8,
+    "mua_mm": 202,
+    "ngay_mua": 23.4,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 8,
+    "cao": 29.3,
+    "thap": 24.5,
+    "mua_mm": 242,
+    "ngay_mua": 25.8,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 9,
+    "cao": 29.4,
+    "thap": 24.3,
+    "mua_mm": 220,
+    "ngay_mua": 24.7,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 10,
+    "cao": 29.7,
+    "thap": 24.0,
+    "mua_mm": 301,
+    "ngay_mua": 27.2,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 11,
+    "cao": 29.3,
+    "thap": 23.7,
+    "mua_mm": 372,
+    "ngay_mua": 27.8,
+    "nang_gio": 8.0
+   },
+   {
+    "thang": 12,
+    "cao": 29.2,
+    "thap": 23.5,
+    "mua_mm": 319,
+    "ngay_mua": 28.0,
+    "nang_gio": 8.6
+   }
+  ],
+  "KUL": [
+   {
+    "thang": 1,
+    "cao": 30.1,
+    "thap": 23.2,
+    "mua_mm": 236,
+    "ngay_mua": 23.8,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 2,
+    "cao": 31.4,
+    "thap": 23.4,
+    "mua_mm": 129,
+    "ngay_mua": 18.0,
+    "nang_gio": 10.0
+   },
+   {
+    "thang": 3,
+    "cao": 31.5,
+    "thap": 23.7,
+    "mua_mm": 219,
+    "ngay_mua": 25.0,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 4,
+    "cao": 31.2,
+    "thap": 24.0,
+    "mua_mm": 300,
+    "ngay_mua": 28.2,
+    "nang_gio": 9.1
+   },
+   {
+    "thang": 5,
+    "cao": 30.9,
+    "thap": 24.3,
+    "mua_mm": 269,
+    "ngay_mua": 27.3,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 6,
+    "cao": 30.8,
+    "thap": 23.9,
+    "mua_mm": 184,
+    "ngay_mua": 22.4,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 7,
+    "cao": 31.1,
+    "thap": 23.8,
+    "mua_mm": 172,
+    "ngay_mua": 21.0,
+    "nang_gio": 9.6
+   },
+   {
+    "thang": 8,
+    "cao": 30.7,
+    "thap": 23.6,
+    "mua_mm": 214,
+    "ngay_mua": 24.6,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 9,
+    "cao": 30.6,
+    "thap": 23.5,
+    "mua_mm": 242,
+    "ngay_mua": 24.4,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 10,
+    "cao": 30.5,
+    "thap": 23.6,
+    "mua_mm": 258,
+    "ngay_mua": 23.5,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 11,
+    "cao": 29.9,
+    "thap": 23.5,
+    "mua_mm": 370,
+    "ngay_mua": 28.9,
+    "nang_gio": 7.3
+   },
+   {
+    "thang": 12,
+    "cao": 29.8,
+    "thap": 23.3,
+    "mua_mm": 322,
+    "ngay_mua": 27.4,
+    "nang_gio": 8.0
+   }
+  ],
+  "DPS": [
+   {
+    "thang": 1,
+    "cao": 29.2,
+    "thap": 24.5,
+    "mua_mm": 319,
+    "ngay_mua": 27.9,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 2,
+    "cao": 29.2,
+    "thap": 24.3,
+    "mua_mm": 335,
+    "ngay_mua": 26.1,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 3,
+    "cao": 29.6,
+    "thap": 24.4,
+    "mua_mm": 233,
+    "ngay_mua": 26.8,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 4,
+    "cao": 29.6,
+    "thap": 24.4,
+    "mua_mm": 153,
+    "ngay_mua": 22.1,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 5,
+    "cao": 29.2,
+    "thap": 24.6,
+    "mua_mm": 131,
+    "ngay_mua": 21.7,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 6,
+    "cao": 28.3,
+    "thap": 24.0,
+    "mua_mm": 109,
+    "ngay_mua": 19.6,
+    "nang_gio": 10.6
+   },
+   {
+    "thang": 7,
+    "cao": 27.3,
+    "thap": 23.4,
+    "mua_mm": 90,
+    "ngay_mua": 18.2,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 8,
+    "cao": 27.4,
+    "thap": 22.9,
+    "mua_mm": 61,
+    "ngay_mua": 19.7,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 9,
+    "cao": 28.2,
+    "thap": 23.1,
+    "mua_mm": 96,
+    "ngay_mua": 19.2,
+    "nang_gio": 11.2
+   },
+   {
+    "thang": 10,
+    "cao": 29.3,
+    "thap": 23.6,
+    "mua_mm": 115,
+    "ngay_mua": 20.5,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 11,
+    "cao": 29.7,
+    "thap": 24.2,
+    "mua_mm": 223,
+    "ngay_mua": 24.8,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 12,
+    "cao": 29.5,
+    "thap": 24.4,
+    "mua_mm": 288,
+    "ngay_mua": 27.0,
+    "nang_gio": 9.5
+   }
+  ],
+  "MNL": [
+   {
+    "thang": 1,
+    "cao": 29.3,
+    "thap": 23.0,
+    "mua_mm": 73,
+    "ngay_mua": 10.7,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 2,
+    "cao": 30.2,
+    "thap": 23.0,
+    "mua_mm": 41,
+    "ngay_mua": 7.6,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 3,
+    "cao": 32.0,
+    "thap": 24.1,
+    "mua_mm": 27,
+    "ngay_mua": 7.5,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 4,
+    "cao": 33.6,
+    "thap": 25.7,
+    "mua_mm": 41,
+    "ngay_mua": 9.8,
+    "nang_gio": 11.5
+   },
+   {
+    "thang": 5,
+    "cao": 33.5,
+    "thap": 26.6,
+    "mua_mm": 146,
+    "ngay_mua": 18.7,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 6,
+    "cao": 31.2,
+    "thap": 25.9,
+    "mua_mm": 278,
+    "ngay_mua": 26.2,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 7,
+    "cao": 30.0,
+    "thap": 25.5,
+    "mua_mm": 435,
+    "ngay_mua": 28.6,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 8,
+    "cao": 29.7,
+    "thap": 25.5,
+    "mua_mm": 354,
+    "ngay_mua": 27.2,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 9,
+    "cao": 29.6,
+    "thap": 25.2,
+    "mua_mm": 358,
+    "ngay_mua": 27.7,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 10,
+    "cao": 29.9,
+    "thap": 25.0,
+    "mua_mm": 246,
+    "ngay_mua": 25.7,
+    "nang_gio": 8.8
+   },
+   {
+    "thang": 11,
+    "cao": 30.5,
+    "thap": 24.7,
+    "mua_mm": 134,
+    "ngay_mua": 17.3,
+    "nang_gio": 9.5
+   },
+   {
+    "thang": 12,
+    "cao": 29.7,
+    "thap": 24.1,
+    "mua_mm": 158,
+    "ngay_mua": 16.3,
+    "nang_gio": 9.1
+   }
+  ],
+  "REP": [
+   {
+    "thang": 1,
+    "cao": 31.1,
+    "thap": 21.6,
+    "mua_mm": 18,
+    "ngay_mua": 2.1,
+    "nang_gio": 10.2
+   },
+   {
+    "thang": 2,
+    "cao": 32.7,
+    "thap": 22.5,
+    "mua_mm": 25,
+    "ngay_mua": 3.8,
+    "nang_gio": 10.7
+   },
+   {
+    "thang": 3,
+    "cao": 34.2,
+    "thap": 24.8,
+    "mua_mm": 59,
+    "ngay_mua": 10.0,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 4,
+    "cao": 34.4,
+    "thap": 25.6,
+    "mua_mm": 112,
+    "ngay_mua": 14.7,
+    "nang_gio": 10.7
+   },
+   {
+    "thang": 5,
+    "cao": 33.3,
+    "thap": 25.9,
+    "mua_mm": 221,
+    "ngay_mua": 24.3,
+    "nang_gio": 9.9
+   },
+   {
+    "thang": 6,
+    "cao": 32.6,
+    "thap": 25.6,
+    "mua_mm": 168,
+    "ngay_mua": 22.4,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 7,
+    "cao": 31.8,
+    "thap": 25.2,
+    "mua_mm": 233,
+    "ngay_mua": 26.4,
+    "nang_gio": 8.1
+   },
+   {
+    "thang": 8,
+    "cao": 31.9,
+    "thap": 25.2,
+    "mua_mm": 225,
+    "ngay_mua": 25.9,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 9,
+    "cao": 30.7,
+    "thap": 24.5,
+    "mua_mm": 343,
+    "ngay_mua": 28.0,
+    "nang_gio": 7.4
+   },
+   {
+    "thang": 10,
+    "cao": 30.5,
+    "thap": 23.8,
+    "mua_mm": 259,
+    "ngay_mua": 23.5,
+    "nang_gio": 8.6
+   },
+   {
+    "thang": 11,
+    "cao": 30.4,
+    "thap": 22.9,
+    "mua_mm": 105,
+    "ngay_mua": 12.7,
+    "nang_gio": 9.4
+   },
+   {
+    "thang": 12,
+    "cao": 30.0,
+    "thap": 21.5,
+    "mua_mm": 28,
+    "ngay_mua": 4.2,
+    "nang_gio": 9.9
+   }
+  ],
+  "TYO": [
+   {
+    "thang": 1,
+    "cao": 9.1,
+    "thap": -0.2,
+    "mua_mm": 51,
+    "ngay_mua": 4.9,
+    "nang_gio": 7.6
+   },
+   {
+    "thang": 2,
+    "cao": 10.4,
+    "thap": 0.8,
+    "mua_mm": 51,
+    "ngay_mua": 6.7,
+    "nang_gio": 8.1
+   },
+   {
+    "thang": 3,
+    "cao": 14.4,
+    "thap": 4.6,
+    "mua_mm": 143,
+    "ngay_mua": 12.1,
+    "nang_gio": 7.9
+   },
+   {
+    "thang": 4,
+    "cao": 18.8,
+    "thap": 9.5,
+    "mua_mm": 135,
+    "ngay_mua": 11.6,
+    "nang_gio": 8.5
+   },
+   {
+    "thang": 5,
+    "cao": 23.0,
+    "thap": 14.3,
+    "mua_mm": 154,
+    "ngay_mua": 12.0,
+    "nang_gio": 8.6
+   },
+   {
+    "thang": 6,
+    "cao": 26.2,
+    "thap": 18.6,
+    "mua_mm": 192,
+    "ngay_mua": 14.8,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 7,
+    "cao": 30.3,
+    "thap": 23.0,
+    "mua_mm": 178,
+    "ngay_mua": 15.8,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 8,
+    "cao": 31.7,
+    "thap": 24.3,
+    "mua_mm": 140,
+    "ngay_mua": 14.3,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 9,
+    "cao": 27.7,
+    "thap": 20.8,
+    "mua_mm": 208,
+    "ngay_mua": 15.5,
+    "nang_gio": 7.6
+   },
+   {
+    "thang": 10,
+    "cao": 21.5,
+    "thap": 14.2,
+    "mua_mm": 201,
+    "ngay_mua": 13.0,
+    "nang_gio": 6.5
+   },
+   {
+    "thang": 11,
+    "cao": 16.6,
+    "thap": 8.0,
+    "mua_mm": 83,
+    "ngay_mua": 8.6,
+    "nang_gio": 7.4
+   },
+   {
+    "thang": 12,
+    "cao": 11.4,
+    "thap": 2.2,
+    "mua_mm": 56,
+    "ngay_mua": 6.7,
+    "nang_gio": 7.5
+   }
+  ],
+  "OSA": [
+   {
+    "thang": 1,
+    "cao": 8.9,
+    "thap": 0.9,
+    "mua_mm": 50,
+    "ngay_mua": 6.1,
+    "nang_gio": 7.4
+   },
+   {
+    "thang": 2,
+    "cao": 9.7,
+    "thap": 1.1,
+    "mua_mm": 62,
+    "ngay_mua": 6.9,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 3,
+    "cao": 13.9,
+    "thap": 4.4,
+    "mua_mm": 110,
+    "ngay_mua": 10.6,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 4,
+    "cao": 18.8,
+    "thap": 9.3,
+    "mua_mm": 148,
+    "ngay_mua": 9.8,
+    "nang_gio": 8.8
+   },
+   {
+    "thang": 5,
+    "cao": 23.0,
+    "thap": 14.1,
+    "mua_mm": 189,
+    "ngay_mua": 11.6,
+    "nang_gio": 9.1
+   },
+   {
+    "thang": 6,
+    "cao": 26.6,
+    "thap": 18.9,
+    "mua_mm": 237,
+    "ngay_mua": 14.1,
+    "nang_gio": 8.7
+   },
+   {
+    "thang": 7,
+    "cao": 30.8,
+    "thap": 24.1,
+    "mua_mm": 241,
+    "ngay_mua": 16.0,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 8,
+    "cao": 32.7,
+    "thap": 25.4,
+    "mua_mm": 160,
+    "ngay_mua": 13.4,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 9,
+    "cao": 29.2,
+    "thap": 21.8,
+    "mua_mm": 213,
+    "ngay_mua": 14.7,
+    "nang_gio": 8.6
+   },
+   {
+    "thang": 10,
+    "cao": 22.7,
+    "thap": 14.6,
+    "mua_mm": 193,
+    "ngay_mua": 11.1,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 11,
+    "cao": 17.0,
+    "thap": 8.1,
+    "mua_mm": 74,
+    "ngay_mua": 7.3,
+    "nang_gio": 7.9
+   },
+   {
+    "thang": 12,
+    "cao": 11.4,
+    "thap": 3.1,
+    "mua_mm": 56,
+    "ngay_mua": 6.6,
+    "nang_gio": 7.4
+   }
+  ],
+  "SHA": [
+   {
+    "thang": 1,
+    "cao": 9.4,
+    "thap": 1.7,
+    "mua_mm": 64,
+    "ngay_mua": 8.0,
+    "nang_gio": 5.9
+   },
+   {
+    "thang": 2,
+    "cao": 10.6,
+    "thap": 2.5,
+    "mua_mm": 62,
+    "ngay_mua": 8.9,
+    "nang_gio": 6.1
+   },
+   {
+    "thang": 3,
+    "cao": 15.9,
+    "thap": 6.8,
+    "mua_mm": 81,
+    "ngay_mua": 10.3,
+    "nang_gio": 7.0
+   },
+   {
+    "thang": 4,
+    "cao": 21.0,
+    "thap": 11.5,
+    "mua_mm": 101,
+    "ngay_mua": 9.6,
+    "nang_gio": 7.8
+   },
+   {
+    "thang": 5,
+    "cao": 25.3,
+    "thap": 16.3,
+    "mua_mm": 128,
+    "ngay_mua": 11.6,
+    "nang_gio": 8.0
+   },
+   {
+    "thang": 6,
+    "cao": 28.1,
+    "thap": 20.8,
+    "mua_mm": 242,
+    "ngay_mua": 17.0,
+    "nang_gio": 6.8
+   },
+   {
+    "thang": 7,
+    "cao": 32.3,
+    "thap": 25.6,
+    "mua_mm": 220,
+    "ngay_mua": 18.2,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 8,
+    "cao": 32.9,
+    "thap": 25.9,
+    "mua_mm": 124,
+    "ngay_mua": 14.9,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 9,
+    "cao": 28.4,
+    "thap": 22.0,
+    "mua_mm": 184,
+    "ngay_mua": 14.3,
+    "nang_gio": 8.0
+   },
+   {
+    "thang": 10,
+    "cao": 23.0,
+    "thap": 16.3,
+    "mua_mm": 77,
+    "ngay_mua": 7.9,
+    "nang_gio": 7.0
+   },
+   {
+    "thang": 11,
+    "cao": 18.0,
+    "thap": 10.3,
+    "mua_mm": 69,
+    "ngay_mua": 8.5,
+    "nang_gio": 6.5
+   },
+   {
+    "thang": 12,
+    "cao": 11.3,
+    "thap": 3.5,
+    "mua_mm": 39,
+    "ngay_mua": 6.2,
+    "nang_gio": 6.4
+   }
+  ],
+  "DXB": [
+   {
+    "thang": 1,
+    "cao": 24.0,
+    "thap": 15.3,
+    "mua_mm": 22,
+    "ngay_mua": 2.2,
+    "nang_gio": 9.6
+   },
+   {
+    "thang": 2,
+    "cao": 24.9,
+    "thap": 16.2,
+    "mua_mm": 16,
+    "ngay_mua": 2.1,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 3,
+    "cao": 28.4,
+    "thap": 18.7,
+    "mua_mm": 15,
+    "ngay_mua": 2.1,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 4,
+    "cao": 32.6,
+    "thap": 21.8,
+    "mua_mm": 15,
+    "ngay_mua": 1.0,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 5,
+    "cao": 36.6,
+    "thap": 25.2,
+    "mua_mm": 2,
+    "ngay_mua": 0.1,
+    "nang_gio": 12.1
+   },
+   {
+    "thang": 6,
+    "cao": 39.5,
+    "thap": 28.1,
+    "mua_mm": 0,
+    "ngay_mua": 0.0,
+    "nang_gio": 12.3
+   },
+   {
+    "thang": 7,
+    "cao": 41.0,
+    "thap": 30.7,
+    "mua_mm": 3,
+    "ngay_mua": 0.3,
+    "nang_gio": 11.4
+   },
+   {
+    "thang": 8,
+    "cao": 41.0,
+    "thap": 30.3,
+    "mua_mm": 0,
+    "ngay_mua": 0.1,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 9,
+    "cao": 39.1,
+    "thap": 28.0,
+    "mua_mm": 0,
+    "ngay_mua": 0.0,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 10,
+    "cao": 35.1,
+    "thap": 24.8,
+    "mua_mm": 2,
+    "ngay_mua": 0.5,
+    "nang_gio": 10.7
+   },
+   {
+    "thang": 11,
+    "cao": 30.6,
+    "thap": 20.9,
+    "mua_mm": 5,
+    "ngay_mua": 1.1,
+    "nang_gio": 10.0
+   },
+   {
+    "thang": 12,
+    "cao": 26.4,
+    "thap": 17.3,
+    "mua_mm": 9,
+    "ngay_mua": 1.3,
+    "nang_gio": 9.5
+   }
+  ],
+  "DEL": [
+   {
+    "thang": 1,
+    "cao": 19.4,
+    "thap": 8.1,
+    "mua_mm": 31,
+    "ngay_mua": 3.6,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 2,
+    "cao": 23.9,
+    "thap": 11.4,
+    "mua_mm": 20,
+    "ngay_mua": 3.1,
+    "nang_gio": 9.8
+   },
+   {
+    "thang": 3,
+    "cao": 29.8,
+    "thap": 16.3,
+    "mua_mm": 24,
+    "ngay_mua": 3.8,
+    "nang_gio": 10.8
+   },
+   {
+    "thang": 4,
+    "cao": 36.8,
+    "thap": 22.1,
+    "mua_mm": 7,
+    "ngay_mua": 2.6,
+    "nang_gio": 11.3
+   },
+   {
+    "thang": 5,
+    "cao": 38.8,
+    "thap": 25.5,
+    "mua_mm": 36,
+    "ngay_mua": 5.2,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 6,
+    "cao": 38.4,
+    "thap": 27.8,
+    "mua_mm": 69,
+    "ngay_mua": 9.3,
+    "nang_gio": 10.7
+   },
+   {
+    "thang": 7,
+    "cao": 33.9,
+    "thap": 26.8,
+    "mua_mm": 236,
+    "ngay_mua": 22.7,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 8,
+    "cao": 32.6,
+    "thap": 26.2,
+    "mua_mm": 168,
+    "ngay_mua": 20.5,
+    "nang_gio": 8.9
+   },
+   {
+    "thang": 9,
+    "cao": 32.7,
+    "thap": 25.0,
+    "mua_mm": 127,
+    "ngay_mua": 11.7,
+    "nang_gio": 10.0
+   },
+   {
+    "thang": 10,
+    "cao": 31.9,
+    "thap": 20.2,
+    "mua_mm": 20,
+    "ngay_mua": 2.5,
+    "nang_gio": 10.3
+   },
+   {
+    "thang": 11,
+    "cao": 27.0,
+    "thap": 14.7,
+    "mua_mm": 6,
+    "ngay_mua": 1.1,
+    "nang_gio": 9.7
+   },
+   {
+    "thang": 12,
+    "cao": 21.7,
+    "thap": 9.7,
+    "mua_mm": 7,
+    "ngay_mua": 1.3,
+    "nang_gio": 9.0
+   }
+  ],
+  "SYD": [
+   {
+    "thang": 1,
+    "cao": 26.4,
+    "thap": 19.1,
+    "mua_mm": 107,
+    "ngay_mua": 13.2,
+    "nang_gio": 10.5
+   },
+   {
+    "thang": 2,
+    "cao": 25.9,
+    "thap": 18.8,
+    "mua_mm": 109,
+    "ngay_mua": 13.3,
+    "nang_gio": 10.4
+   },
+   {
+    "thang": 3,
+    "cao": 24.7,
+    "thap": 17.9,
+    "mua_mm": 157,
+    "ngay_mua": 15.8,
+    "nang_gio": 9.3
+   },
+   {
+    "thang": 4,
+    "cao": 22.5,
+    "thap": 14.3,
+    "mua_mm": 77,
+    "ngay_mua": 10.0,
+    "nang_gio": 9.4
+   },
+   {
+    "thang": 5,
+    "cao": 19.4,
+    "thap": 10.9,
+    "mua_mm": 78,
+    "ngay_mua": 8.6,
+    "nang_gio": 8.4
+   },
+   {
+    "thang": 6,
+    "cao": 16.6,
+    "thap": 8.4,
+    "mua_mm": 74,
+    "ngay_mua": 9.6,
+    "nang_gio": 7.9
+   },
+   {
+    "thang": 7,
+    "cao": 16.8,
+    "thap": 7.8,
+    "mua_mm": 75,
+    "ngay_mua": 7.3,
+    "nang_gio": 8.3
+   },
+   {
+    "thang": 8,
+    "cao": 17.9,
+    "thap": 8.4,
+    "mua_mm": 69,
+    "ngay_mua": 7.4,
+    "nang_gio": 9.0
+   },
+   {
+    "thang": 9,
+    "cao": 20.7,
+    "thap": 10.4,
+    "mua_mm": 54,
+    "ngay_mua": 7.2,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 10,
+    "cao": 22.4,
+    "thap": 13.0,
+    "mua_mm": 73,
+    "ngay_mua": 11.1,
+    "nang_gio": 10.1
+   },
+   {
+    "thang": 11,
+    "cao": 23.6,
+    "thap": 15.1,
+    "mua_mm": 81,
+    "ngay_mua": 11.0,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 12,
+    "cao": 25.7,
+    "thap": 17.3,
+    "mua_mm": 65,
+    "ngay_mua": 10.5,
+    "nang_gio": 11.3
+   }
+  ],
+  "FRA": [
+   {
+    "thang": 1,
+    "cao": 5.4,
+    "thap": 0.1,
+    "mua_mm": 70,
+    "ngay_mua": 13.1,
+    "nang_gio": 3.5
+   },
+   {
+    "thang": 2,
+    "cao": 7.9,
+    "thap": 0.7,
+    "mua_mm": 53,
+    "ngay_mua": 11.2,
+    "nang_gio": 5.5
+   },
+   {
+    "thang": 3,
+    "cao": 11.4,
+    "thap": 2.2,
+    "mua_mm": 51,
+    "ngay_mua": 12.1,
+    "nang_gio": 7.5
+   },
+   {
+    "thang": 4,
+    "cao": 15.6,
+    "thap": 5.1,
+    "mua_mm": 51,
+    "ngay_mua": 10.6,
+    "nang_gio": 10.0
+   },
+   {
+    "thang": 5,
+    "cao": 19.9,
+    "thap": 9.7,
+    "mua_mm": 71,
+    "ngay_mua": 10.5,
+    "nang_gio": 11.1
+   },
+   {
+    "thang": 6,
+    "cao": 25.2,
+    "thap": 14.5,
+    "mua_mm": 65,
+    "ngay_mua": 10.5,
+    "nang_gio": 12.2
+   },
+   {
+    "thang": 7,
+    "cao": 26.0,
+    "thap": 15.5,
+    "mua_mm": 62,
+    "ngay_mua": 10.5,
+    "nang_gio": 12.0
+   },
+   {
+    "thang": 8,
+    "cao": 26.1,
+    "thap": 15.7,
+    "mua_mm": 59,
+    "ngay_mua": 9.8,
+    "nang_gio": 11.0
+   },
+   {
+    "thang": 9,
+    "cao": 21.7,
+    "thap": 11.9,
+    "mua_mm": 58,
+    "ngay_mua": 9.3,
+    "nang_gio": 9.2
+   },
+   {
+    "thang": 10,
+    "cao": 15.7,
+    "thap": 8.0,
+    "mua_mm": 64,
+    "ngay_mua": 12.0,
+    "nang_gio": 6.1
+   },
+   {
+    "thang": 11,
+    "cao": 9.1,
+    "thap": 3.3,
+    "mua_mm": 58,
+    "ngay_mua": 13.3,
+    "nang_gio": 4.0
+   },
+   {
+    "thang": 12,
+    "cao": 6.1,
+    "thap": 1.1,
+    "mua_mm": 69,
+    "ngay_mua": 12.8,
+    "nang_gio": 2.7
+   }
+  ]
+ },
+ "source": "Open-Meteo, dữ liệu thời tiết lịch sử (ERA5), trung bình 2016–2025",
+ "source_url": "https://open-meteo.com/",
+ "license": "CC BY 4.0"
+}
