@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:18:25+00:00",
+ "generated_at": "2026-12-31T23:41:49+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -38,13 +38,13 @@
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52918513505"
        ],
        5,
-       2,
+       1,
        "Check sources lỗi lúc 13:48 31/12"
       ],
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52988022824"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53041149457"
        ],
        5,
        0,
@@ -53,16 +53,16 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52919573688"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53007758136"
        ],
-       5,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/52980122129"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53039832670"
        ],
        9,
        0,
@@ -71,7 +71,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/52965516453"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53032231412"
        ],
        5,
        0,
@@ -80,7 +80,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52961160022"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53030456878"
        ],
        4,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52987098318"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53041082492"
        ],
        5,
        0,
@@ -98,7 +98,7 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52991864466"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53042970750"
        ],
        4,
        0,
@@ -116,7 +116,7 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53001010058"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53048490258"
        ],
        5,
        0,
@@ -180,9 +180,9 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Check sources lỗi lúc 13:48 31/12 (2/5 lỗi)",
+    "phone-tablet-price-emailer: Check sources lỗi lúc 13:48 31/12 (1/5 lỗi)",
     "gold-price-emailer: bình thường (0/5 lỗi)",
-    "tech-price-mailer: bình thường (0/5 lỗi)",
+    "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
@@ -202,146 +202,35 @@
    "id": "nong-lich",
    "title": "Nông lịch hôm nay",
    "icon": "🌾",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:08",
    "digest": true,
-   "as_of": "2026-12-31 09:08",
-   "note": "Thời tiết: Open-Meteo",
-   "link": null,
-   "blocks": [
-    {
-     "type": "lines",
-     "heading": "Thứ năm, 31/12/2026",
-     "lines": [
-      "Âm lịch: 23 tháng Mười một năm Bính Ngọ",
-      "Ngày Kỷ Mão, tháng Canh Tý, năm Bính Ngọ"
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "Tiết khí",
-     "lines": [
-      "Đông chí (từ 22/12, ngày thứ 10). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
-      "Tiết sau: Tiểu hàn ngày 5/1 (còn 5 ngày). Bắt đầu những đợt rét đậm."
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "Thời tiết Hà Nội",
-     "lines": [
-      "Hôm nay: Nhiều mây, âm u, 16–23°C, khả năng mưa 8%",
-      "Lúc 09:00: 18°C (cảm giác 19°C), độ ẩm 85%",
-      "Gió tới 17 km/h, UV 4.8, mặt trời mọc 06:32, lặn 17:25",
-      "- Sáng và tối trời lạnh, nhớ mang áo ấm.",
-      "Ngày mai 1/1: Nhiều mây, âm u, 14–20°C, khả năng mưa 6%",
-      "Thứ bảy 2/1: Nhiều mây, âm u, 12–18°C, khả năng mưa 0%"
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "7 ngày tới",
-     "lines": [
-      "1/1 (24 tháng Mười một): Tết Dương lịch"
-     ]
-    }
-   ],
-   "text": [
-    "Thứ năm, 31/12/2026: Âm lịch: 23 tháng Mười một năm Bính Ngọ",
-    "Ngày Kỷ Mão, tháng Canh Tý, năm Bính Ngọ",
-    "Tiết khí: Đông chí (từ 22/12, ngày thứ 10). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
-    "Tiết sau: Tiểu hàn ngày 5/1 (còn 5 ngày). Bắt đầu những đợt rét đậm.",
-    "Thời tiết Hà Nội: Hôm nay: Nhiều mây, âm u, 16–23°C, khả năng mưa 8%",
-    "Lúc 09:00: 18°C (cảm giác 19°C), độ ẩm 85%",
-    "Gió tới 17 km/h, UV 4.8, mặt trời mọc 06:32, lặn 17:25",
-    "Sáng và tối trời lạnh, nhớ mang áo ấm.",
-    "Ngày mai 1/1: Nhiều mây, âm u, 14–20°C, khả năng mưa 6%",
-    "Thứ bảy 2/1: Nhiều mây, âm u, 12–18°C, khả năng mưa 0%",
-    "7 ngày tới: 1/1 (24 tháng Mười một): Tết Dương lịch"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "am-lich",
    "title": "Lịch âm",
    "icon": "🌙",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:26",
    "digest": true,
-   "as_of": "2026-12-31 09:26",
-   "note": null,
-   "link": [
-    "Xem lịch âm dương",
-    "https://tuongphanbase.github.io/am-lich/"
-   ],
-   "blocks": [
-    {
-     "type": "lines",
-     "lines": [
-      "Hôm nay Thứ năm, 31/12/2026, tức 23 tháng Mười một năm Bính Ngọ.",
-      "- Ngày mai (1/1, 24 tháng Mười một năm Bính Ngọ): Tết Dương lịch (nghỉ lễ)"
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "30 ngày tới",
-     "lines": [
-      "1/1: Tết Dương lịch",
-      "8/1: Mùng một tháng Chạp",
-      "22/1: Rằm tháng Chạp",
-      "30/1: Ông Công Ông Táo về trời"
-     ]
-    }
-   ],
-   "text": [
-    "Hôm nay Thứ năm, 31/12/2026, tức 23 tháng Mười một năm Bính Ngọ.",
-    "Ngày mai (1/1, 24 tháng Mười một năm Bính Ngọ): Tết Dương lịch (nghỉ lễ)",
-    "1/1: Tết Dương lịch",
-    "8/1: Mùng một tháng Chạp",
-    "22/1: Rằm tháng Chạp",
-    "30/1: Ông Công Ông Táo về trời"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "ca-dao",
    "title": "Ca dao hôm nay",
    "icon": "📜",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:23",
    "digest": true,
-   "as_of": "2026-12-31 09:23",
-   "note": null,
-   "link": [
-    "Chơi đoán vế sau",
-    "https://tuongphanbase.github.io/ca-dao/doan.html?id=cd070"
-   ],
-   "blocks": [
-    {
-     "type": "lines",
-     "size": "large",
-     "lines": [
-      "Dù ai đi ngược về xuôi\nNhớ ngày giỗ Tổ mùng mười tháng ba."
-     ]
-    },
-    {
-     "type": "lines",
-     "lines": [
-      "Ca dao · Quê hương đất nước",
-      "Nghĩa: Nhắc mọi người nhớ ngày giỗ Tổ Hùng Vương."
-     ]
-    }
-   ],
-   "text": [
-    "Dù ai đi ngược về xuôi",
-    "Nhớ ngày giỗ Tổ mùng mười tháng ba.",
-    "Ca dao · Quê hương đất nước",
-    "Nghĩa: Nhắc mọi người nhớ ngày giỗ Tổ Hùng Vương."
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "gold",
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -686,6 +575,10 @@
         [
          "2026-12-31",
          133100000
+        ],
+        [
+         "2027-01-01",
+         133100000
         ]
        ]
       },
@@ -1026,6 +919,10 @@
         ],
         [
          "2026-12-31",
+         133100000
+        ],
+        [
+         "2027-01-01",
          133100000
         ]
        ]
@@ -1368,6 +1265,10 @@
         [
          "2026-12-31",
          133200000
+        ],
+        [
+         "2027-01-01",
+         133200000
         ]
        ]
       }
@@ -1394,12 +1295,12 @@
       [
        "SJC",
        133100000,
-       -0.08
+       0.0
       ],
       [
        "PNJ",
        133100000,
-       -0.08
+       0.0
       ],
       [
        "DOJI",
@@ -1420,7 +1321,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-31 22:04",
+   "as_of": "2027-01-01 04:27",
    "blocks": [
     {
      "type": "tiles",
@@ -1763,6 +1664,10 @@
         [
          "2026-12-31",
          25947.58
+        ],
+        [
+         "2027-01-01",
+         25947.58
         ]
        ]
       },
@@ -2102,6 +2007,10 @@
         ],
         [
          "2026-12-31",
+         27512.87
+        ],
+        [
+         "2027-01-01",
          27512.87
         ]
        ]
@@ -2443,6 +2352,10 @@
         [
          "2026-12-31",
          159.72
+        ],
+        [
+         "2027-01-01",
+         159.72
         ]
        ]
       },
@@ -2782,6 +2695,10 @@
         ],
         [
          "2026-12-31",
+         3887.04
+        ],
+        [
+         "2027-01-01",
          3887.04
         ]
        ]
@@ -3123,6 +3040,10 @@
         [
          "2026-12-31",
          19.45
+        ],
+        [
+         "2027-01-01",
+         19.45
         ]
        ]
       },
@@ -3462,6 +3383,10 @@
         ],
         [
          "2026-12-31",
+         32975.56
+        ],
+        [
+         "2027-01-01",
          32975.56
         ]
        ]
@@ -3803,6 +3728,10 @@
         [
          "2026-12-31",
          19926.63
+        ],
+        [
+         "2027-01-01",
+         19926.63
         ]
        ]
       },
@@ -4142,6 +4071,10 @@
         ],
         [
          "2026-12-31",
+         16797.1
+        ],
+        [
+         "2027-01-01",
          16797.1
         ]
        ]
@@ -5014,6 +4947,11 @@
        5.4
       ],
       [
+       "MB Bank",
+       6.3,
+       6.2
+      ],
+      [
        "Techcombank",
        6.25,
        6.25
@@ -5032,11 +4970,6 @@
        "VietinBank",
        5.4,
        5.4
-      ],
-      [
-       "HDBank",
-       5.3,
-       5.2
       ]
      ]
     },
@@ -5085,9 +5018,9 @@
     "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
+    "MB Bank: 6,3%",
     "Techcombank: 6,25%",
-    "TPBank: 5,5%",
-    "Vietcombank: 5,4%"
+    "TPBank: 5,5%"
    ]
   },
   {
@@ -5095,7 +5028,7 @@
    "title": "Giá xăng dầu",
    "icon": "⛽",
    "ok": true,
-   "as_of": "2026-12-31 22:36",
+   "as_of": "2027-01-01 04:43",
    "note": "Giá Vùng 1, đ/lít, thay đổi so với kỳ điều chỉnh trước",
    "blocks": [
     {
@@ -5104,10 +5037,10 @@
      "items": [
       {
        "label": "Xăng E10 RON 95-V",
-       "value": 21200,
+       "value": 23090,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": 1.29,
+       "change_pct": 8.92,
        "points": [
         [
          "2026-12-22",
@@ -5127,16 +5060,16 @@
         ],
         [
          "2027-01-01",
-         21200
+         23090
         ]
        ]
       },
       {
        "label": "Xăng E10 RON 95-III",
-       "value": 18900,
+       "value": 20790,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": 1.45,
+       "change_pct": 10.0,
        "points": [
         [
          "2026-12-22",
@@ -5156,16 +5089,16 @@
         ],
         [
          "2027-01-01",
-         18900
+         20790
         ]
        ]
       },
       {
        "label": "Xăng E5 RON 92-II",
-       "value": 18140,
+       "value": 19950,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": 1.34,
+       "change_pct": 9.98,
        "points": [
         [
          "2026-12-22",
@@ -5185,16 +5118,16 @@
         ],
         [
          "2027-01-01",
-         18140
+         19950
         ]
        ]
       },
       {
        "label": "DO 0,001S-V",
-       "value": 23610,
+       "value": 25760,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": -3.44,
+       "change_pct": 9.11,
        "points": [
         [
          "2026-12-22",
@@ -5214,16 +5147,16 @@
         ],
         [
          "2027-01-01",
-         23610
+         25760
         ]
        ]
       },
       {
        "label": "DO 0,05S-II",
-       "value": 21510,
+       "value": 23660,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": -3.76,
+       "change_pct": 10.0,
        "points": [
         [
          "2026-12-22",
@@ -5243,16 +5176,16 @@
         ],
         [
          "2027-01-01",
-         21510
+         23660
         ]
        ]
       },
       {
        "label": "Dầu hỏa 2-K",
-       "value": 20930,
+       "value": 23030,
        "period": "so với kỳ trước",
        "note": "kỳ đầu",
-       "change_pct": -4.95,
+       "change_pct": 10.03,
        "points": [
         [
          "2026-12-22",
@@ -5272,7 +5205,7 @@
         ],
         [
          "2027-01-01",
-         20930
+         23030
         ]
        ]
       }
@@ -5282,12 +5215,12 @@
     }
    ],
    "text": [
-    "Xăng E10 RON 95-V: 21.200 đ (+1,29%)",
-    "Xăng E10 RON 95-III: 18.900 đ (+1,45%)",
-    "Xăng E5 RON 92-II: 18.140 đ (+1,34%)",
-    "DO 0,001S-V: 23.610 đ (-3,44%)",
-    "DO 0,05S-II: 21.510 đ (-3,76%)",
-    "Dầu hỏa 2-K: 20.930 đ (-4,95%)"
+    "Xăng E10 RON 95-V: 23.090 đ (+8,92%)",
+    "Xăng E10 RON 95-III: 20.790 đ (+10%)",
+    "Xăng E5 RON 92-II: 19.950 đ (+9,98%)",
+    "DO 0,001S-V: 25.760 đ (+9,11%)",
+    "DO 0,05S-II: 23.660 đ (+10%)",
+    "Dầu hỏa 2-K: 23.030 đ (+10,03%)"
    ]
   },
   {
@@ -5317,43 +5250,43 @@
      "rows": [
       [
        [
-        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
+        "Laptop gaming Acer Aspire 7 A715-59G-59RD (Core 5-210H/ RTX 3050 4GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11)",
+        "https://gearvn.com/products/laptop-gaming-acer-aspire-7-a715-59g-59rd"
        ],
-       "11.999.000",
-       -20.0
+       "23.690.000",
+       -34.2
       ],
       [
        [
-        "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING)",
-        "https://www.anphatpc.com.vn/vga-asus-rog-astral-rtx-5080-16gb-gddr7-oc.html"
+        "Laptop gaming Acer Nitro ProPanel ANV16-I12-53VH (Core 5-205H/ RTX 3050 4GB/ 16GB/ 512GB/ 16\" FHD 165Hz/ Win 11)",
+        "https://gearvn.com/products/laptop-gaming-acer-nitro-propanel-anv16-i12-53vh-core-5-205h-rtx-3050-4gb-16gb-512gb-16-fhd-165hz-win-11"
        ],
-       "59.999.000",
-       -13.0
+       "26.690.000",
+       -27.8
       ],
       [
        [
-        "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W)",
-        "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-6000-blackwell"
+        "Laptop gaming ASUS TUF Gaming A15 FA506NCG-HN396W (Ryzen 7-155/ RTX 3050 4GB/ 8GB/ 512GB/ 15.6\" FHD 144Hz/ Win 11)",
+        "https://gearvn.com/products/laptop-gaming-asus-tuf-gaming-a15-fa506ncg-hn396w-ryzen-7-155-rtx-3050-4gb-8gb-512gb-15-6-fhd-144hz-win-11"
        ],
-       "489.900.000",
-       -6.7
+       "24.790.000",
+       -24.9
       ],
       [
        [
-        "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7",
-        "https://memoryzone.com.vn/vga-asus-prime-geforce-rtx-5070-white-oc-edition-12gb-gddr7"
+        "Laptop gaming Acer Nitro ProPanel ANV15-52-50VA (Core 5-210H/ RTX 3050/ 16GB/ 512GB/ 15.6\" FHD/ Win 11)",
+        "https://gearvn.com/products/laptop-gaming-acer-nitro-v-15-propanel-anv15-52-50va"
        ],
-       "29.900.000",
-       -3.2
+       "26.990.000",
+       -20.6
       ],
       [
        [
-        "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG",
-        "https://memoryzone.com.vn/ssd-lexar-1tb-play-m-2-2230-pcie-gen4-x4-nvme-lnmplay001t-rnnng"
+        "Laptop gaming Acer Nitro ProPanel ANV15-52-50RB (Core 5-210H/ RTX 4050 6GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11)",
+        "https://gearvn.com/products/laptop-gaming-acer-nitro-v-15-propanel-anv15-52-50rb"
        ],
-       "3.650.000",
-       -2.7
+       "30.190.000",
+       -16.1
       ]
      ],
      "good": "down"
@@ -5394,19 +5327,19 @@
       ],
       [
        [
-        "Màn hình đồ họa AOC U32U3CV/74 (32 inch/ 4K/ IPS/ 60Hz/ USB-C 96W/ Loa)",
-        "https://hoanghapc.vn/man-hinh-aoc-u32u3cv-74"
-       ],
-       "12.000.000",
-       20.1
-      ],
-      [
-       [
         "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP)",
         "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-5000-blackwell-72gb"
        ],
        "390.000.000",
        11.4
+      ],
+      [
+       [
+        "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-anchor-oc-gddr7.html"
+       ],
+       "14.779.000",
+       9.6
       ],
       [
        [
@@ -5422,15 +5355,15 @@
    ],
    "empty_text": null,
    "text": [
-    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
-    "VGA Asus ROG Astral RTX 5080 16GB GDDR7 OC (ROG-ASTRAL-RTX5080-O16G-GAMING): 59.999.000 (-13%)",
-    "VGA LEADTEK NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB (GDDR7, 512-bit, 4x DisplayPort, 600W): 489.900.000 (-6,7%)",
-    "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7: 29.900.000 (-3,2%)",
-    "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG: 3.650.000 (-2,7%)",
+    "Laptop gaming Acer Aspire 7 A715-59G-59RD (Core 5-210H/ RTX 3050 4GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 23.690.000 (-34,2%)",
+    "Laptop gaming Acer Nitro ProPanel ANV16-I12-53VH (Core 5-205H/ RTX 3050 4GB/ 16GB/ 512GB/ 16\" FHD 165Hz/ Win 11): 26.690.000 (-27,8%)",
+    "Laptop gaming ASUS TUF Gaming A15 FA506NCG-HN396W (Ryzen 7-155/ RTX 3050 4GB/ 8GB/ 512GB/ 15.6\" FHD 144Hz/ Win 11): 24.790.000 (-24,9%)",
+    "Laptop gaming Acer Nitro ProPanel ANV15-52-50VA (Core 5-210H/ RTX 3050/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 26.990.000 (-20,6%)",
+    "Laptop gaming Acer Nitro ProPanel ANV15-52-50RB (Core 5-210H/ RTX 4050 6GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 30.190.000 (-16,1%)",
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
     "RAM Server DDR5 V-Color PC5-44800 96GB 5600MHz ECC REG - CL46 (TR596G56D446): 99.990.000 (+25%)",
-    "Màn hình đồ họa AOC U32U3CV/74 (32 inch/ 4K/ IPS/ 60Hz/ USB-C 96W/ Loa): 12.000.000 (+20,1%)",
     "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP): 390.000.000 (+11,4%)",
+    "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.779.000 (+9,6%)",
     "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)"
    ]
   },
@@ -5439,7 +5372,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2026-12-31 03:07",
+   "as_of": "2026-12-31 18:15",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5480,12 +5413,22 @@
       ],
       [
        [
+        "Apple iPhone 18 Pro Max 256GB",
+        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
+       ],
+       38490000,
+       "24hStore",
+       7,
+       -2.53
+      ],
+      [
+       [
         "Apple iPhone Duo Apple 256GB",
         "https://bachlongmobile.com/products/iphone-duo-256gb-chinh-hang-zpa/"
        ],
        61990000,
        "Bạch Long Mobile",
-       8,
+       7,
        0.0
       ],
       [
@@ -5495,18 +5438,8 @@
        ],
        35990000,
        "24hStore",
-       7,
+       6,
        -1.64
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 256GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-256gb-p12566"
-       ],
-       38490000,
-       "24hStore",
-       7,
-       -2.53
       ],
       [
        [
@@ -5531,12 +5464,12 @@
       [
        [
         "Samsung Galaxy Tab A11 64GB",
-        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
+        "https://24hstore.vn/samsung-tablet/samsung-galaxy-tab-a11-5g-4gb-64gb-p12148"
        ],
-       2954000,
-       "Hoàng Hà Mobile",
+       3590000,
+       "24hStore",
        5,
-       -14.38
+       4.06
       ],
       [
        [
@@ -5550,16 +5483,6 @@
       ],
       [
        [
-        "Apple iPhone 15 128GB",
-        "https://24hstore.vn/iphone-15-moi/iphone-15-128gb-p8980"
-       ],
-       19490000,
-       "24hStore",
-       4,
-       0.0
-      ],
-      [
-       [
         "Apple iPhone 18 Pro Max 512GB",
         "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-512gb-p12567"
        ],
@@ -5567,6 +5490,16 @@
        "24hStore",
        4,
        -2.17
+      ],
+      [
+       [
+        "Samsung Galaxy A08 64GB",
+        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Silver-DDVNew"
+       ],
+       3790000,
+       "Di Động Việt",
+       4,
+       -2.57
       ]
      ],
      "good": "down"
@@ -5574,15 +5507,15 @@
    ],
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 31.990.000 (24hStore)",
+    "Apple iPhone 18 Pro Max 256GB: 38.490.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 35.990.000 (24hStore)",
-    "Apple iPhone 18 Pro Max 256GB: 38.490.000 (24hStore)",
     "Apple iPhone 17 256GB: 26.290.000 (24hStore)",
     "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)",
-    "Samsung Galaxy Tab A11 64GB: 2.954.000 (Hoàng Hà Mobile)",
+    "Samsung Galaxy Tab A11 64GB: 3.590.000 (24hStore)",
     "Xiaomi Redmi Note 17 128GB: 4.190.000 (24hStore)",
-    "Apple iPhone 15 128GB: 19.490.000 (24hStore)",
-    "Apple iPhone 18 Pro Max 512GB: 44.990.000 (24hStore)"
+    "Apple iPhone 18 Pro Max 512GB: 44.990.000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)"
    ]
   },
   {
@@ -6349,7 +6282,7 @@
    "icon": "⚠️",
    "ok": true,
    "digest": true,
-   "as_of": "2026-12-31 19:26",
+   "as_of": "2027-01-01 03:35",
    "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
    "link": [
     "Bản đồ và biểu đồ",
@@ -6359,10 +6292,11 @@
     {
      "type": "lines",
      "lines": [
-      "- Rét hại ngày 02/01: Lạng Sơn 12,7°C",
-      "- Rét đậm ngày mai: Cao Bằng 14,0°C, Lạng Sơn 13,4°C",
-      "- Gió giật cấp 8 ngày 02/01: Phan Thiết 65 km/h, Vũng Tàu 62 km/h",
-      "- Rét đậm ngày 02/01: Cao Bằng 13,1°C, Sơn La 14,8°C"
+      "- Rét hại ngày mai: Lạng Sơn 12,6°C",
+      "- Rét đậm hôm nay: Cao Bằng 14,2°C, Lạng Sơn 13,9°C",
+      "- Gió giật cấp 8 ngày mai: Phan Thiết 63 km/h",
+      "- Rét đậm ngày mai: Cao Bằng 13,3°C, Sơn La 15,0°C",
+      "- Rét đậm ngày 03/01: Lào Cai 13,9°C, Lạng Sơn 14,1°C"
      ]
     },
     {
@@ -6373,10 +6307,11 @@
     }
    ],
    "text": [
-    "- Rét hại ngày 02/01: Lạng Sơn 12,7°C",
-    "- Rét đậm ngày mai: Cao Bằng 14,0°C, Lạng Sơn 13,4°C",
-    "- Gió giật cấp 8 ngày 02/01: Phan Thiết 65 km/h, Vũng Tàu 62 km/h",
-    "- Rét đậm ngày 02/01: Cao Bằng 13,1°C, Sơn La 14,8°C"
+    "- Rét hại ngày mai: Lạng Sơn 12,6°C",
+    "- Rét đậm hôm nay: Cao Bằng 14,2°C, Lạng Sơn 13,9°C",
+    "- Gió giật cấp 8 ngày mai: Phan Thiết 63 km/h",
+    "- Rét đậm ngày mai: Cao Bằng 13,3°C, Sơn La 15,0°C",
+    "- Rét đậm ngày 03/01: Lào Cai 13,9°C, Lạng Sơn 14,1°C"
    ],
    "empty_text": "Không có tin mới."
   },
@@ -6384,19 +6319,10 @@
    "id": "flights",
    "title": "Giá vé máy bay từ Hà Nội",
    "icon": "✈️",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:19",
    "digest": true,
-   "as_of": "2026-12-31 09:19",
-   "note": null,
-   "link": [
-    "Cách thêm khóa",
-    "https://github.com/tuongphanbase/emailer-dashboard/tree/main/flight-price#readme"
-   ],
-   "blocks": [],
-   "text": [
-    "Chưa có khóa TRAVELPAYOUTS_TOKEN nên bot chưa lấy giá vé."
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "law",
@@ -6427,197 +6353,19 @@
    "id": "hacker-news",
    "title": "Hacker News",
    "icon": "🟧",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:15",
    "digest": true,
-   "as_of": "2026-12-31 09:15",
-   "note": "và 5 tin khác",
-   "link": [
-    "Trang nhất Hacker News",
-    "https://news.ycombinator.com/"
-   ],
-   "blocks": [
-    {
-     "type": "links",
-     "items": [
-      {
-       "title": "Unauthorized exfiltration from a testing environment",
-       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-       "meta": "1,760 points · 871 comments · blog.google"
-      },
-      {
-       "title": "A 26-year-old glibc bug that gives you root without a password",
-       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-       "meta": "1,397 points · 633 comments · wakefield.co"
-      },
-      {
-       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-       "url": "https://news.ycombinator.com/item?id=51090202",
-       "meta": "1,089 points · 739 comments"
-      },
-      {
-       "title": "Ladybird is now available for Windows",
-       "url": "https://ladybird.org/posts/windows-alpha/",
-       "meta": "937 points · 463 comments · ladybird.org"
-      },
-      {
-       "title": "How LLMs work, an intuitive and visual guide",
-       "url": "https://www.jonathanlhuang.com/llms/",
-       "meta": "751 points · 165 comments · jonathanlhuang.com"
-      },
-      {
-       "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-       "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-       "meta": "531 points · 281 comments · washingtonpost.com"
-      },
-      {
-       "title": "SpaceX used Anthropic AI to train Grok",
-       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-       "meta": "455 points · 390 comments · nytimes.com"
-      },
-      {
-       "title": "Shrooms.md – recreational drugs for your agent",
-       "url": "https://github.com/xraymemory/shrooms.md",
-       "meta": "404 points · 131 comments · github.com"
-      },
-      {
-       "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-       "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-       "meta": "397 points · 251 comments · reddit.com"
-      },
-      {
-       "title": "A list of websites that are closed for the holidays",
-       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-       "meta": "373 points · 225 comments · adriankrebs.ch"
-      },
-      {
-       "title": "RSS is the best social media network/platform/protocol, here's why",
-       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-       "meta": "330 points · 127 comments · chrs.wales"
-      },
-      {
-       "title": "Down the USB-C rabbit hole",
-       "url": "https://chuck.is/usb-c/",
-       "meta": "319 points · 193 comments · chuck.is"
-      },
-      {
-       "title": "NIST – Cryptographic Algorithm Transitions",
-       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-       "meta": "304 points · 134 comments · csrc.nist.gov"
-      },
-      {
-       "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-       "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-       "meta": "258 points · 215 comments · lawcommentary.com"
-      },
-      {
-       "title": "Withings' reverses banning GrapheneOS after pressure",
-       "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-       "meta": "232 points · 63 comments · support.withings.com"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "Unauthorized exfiltration from a testing environment (1,760 points · 871 comments · blog.google) - https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "A 26-year-old glibc bug that gives you root without a password (1,397 points · 633 comments · wakefield.co) - https://wakefield.co/research/glibc-local-privilege-escalation",
-    "Ask HN: Is requiring Full Disk Access for a coding test normal now? (1,089 points · 739 comments) - https://news.ycombinator.com/item?id=51090202",
-    "Ladybird is now available for Windows (937 points · 463 comments · ladybird.org) - https://ladybird.org/posts/windows-alpha/",
-    "How LLMs work, an intuitive and visual guide (751 points · 165 comments · jonathanlhuang.com) - https://www.jonathanlhuang.com/llms/",
-    "'I'd like to speak to a human.' In California, that will soon be a right (531 points · 281 comments · washingtonpost.com) - https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-    "SpaceX used Anthropic AI to train Grok (455 points · 390 comments · nytimes.com) - https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "Shrooms.md – recreational drugs for your agent (404 points · 131 comments · github.com) - https://github.com/xraymemory/shrooms.md",
-    "1700 rave tapes from 1988-1995 uploaded to Internet Archive (397 points · 251 comments · reddit.com) - https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-    "A list of websites that are closed for the holidays (373 points · 225 comments · adriankrebs.ch) - https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-    "RSS is the best social media network/platform/protocol, here's why (330 points · 127 comments · chrs.wales) - https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "Down the USB-C rabbit hole (319 points · 193 comments · chuck.is) - https://chuck.is/usb-c/",
-    "NIST – Cryptographic Algorithm Transitions (304 points · 134 comments · csrc.nist.gov) - https://csrc.nist.gov/projects/crypto-transitions",
-    "IBM ends U.S. visa sponsorship for most positions in its consulting division (258 points · 215 comments · lawcommentary.com) - https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-    "Withings' reverses banning GrapheneOS after pressure (232 points · 63 comments · support.withings.com) - https://support.withings.com/hc/en-us/community/posts/54581480694033"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "github-trending",
    "title": "GitHub nổi bật",
    "icon": "⭐",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:15",
    "digest": true,
-   "as_of": "2026-12-31 09:15",
-   "note": null,
-   "link": [
-    "GitHub Trending",
-    "https://github.com/trending"
-   ],
-   "blocks": [
-    {
-     "type": "links",
-     "items": [
-      {
-       "title": "cursor/plugins",
-       "url": "https://github.com/cursor/plugins",
-       "meta": "+2.574 sao hôm nay · TypeScript · tiện ích mở rộng · Cursor plugin specification and official plugins"
-      },
-      {
-       "title": "0x0funky/agent-sprite-forge",
-       "url": "https://github.com/0x0funky/agent-sprite-forge",
-       "meta": "+2.326 sao hôm nay · Python · AI · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-      },
-      {
-       "title": "BitterSecurity/Decepticon",
-       "url": "https://github.com/BitterSecurity/Decepticon",
-       "meta": "+2.052 sao hôm nay · Python · AI · Autonomous Hacking Agent for Red Team"
-      },
-      {
-       "title": "mattpocock/skills",
-       "url": "https://github.com/mattpocock/skills",
-       "meta": "+1.689 sao hôm nay · Shell · AI · Skills for Real Engineers. Straight from my .agents directory."
-      },
-      {
-       "title": "physicsdolphin/nv-uefi-unlocker",
-       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-       "meta": "+1.170 sao hôm nay · Rust · UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 ->…"
-      },
-      {
-       "title": "togg53192-cmd/jailbreaks",
-       "url": "https://github.com/togg53192-cmd/jailbreaks",
-       "meta": "+1.164 sao hôm nay · danh sách tổng hợp · LIST OF ALL MY JAILBREAKS"
-      },
-      {
-       "title": "pbakaus/impeccable",
-       "url": "https://github.com/pbakaus/impeccable",
-       "meta": "+1.065 sao hôm nay · Rust · AI · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-      },
-      {
-       "title": "thisnick/agent-wechat",
-       "url": "https://github.com/thisnick/agent-wechat",
-       "meta": "+1.024 sao hôm nay · HTML · Paused. Updates: thisnick.me/updates"
-      },
-      {
-       "title": "NousResearch/hermes-agent",
-       "url": "https://github.com/NousResearch/hermes-agent",
-       "meta": "+776 sao hôm nay · Python · AI · The agent that grows with you"
-      },
-      {
-       "title": "infiniflow/ragflow",
-       "url": "https://github.com/infiniflow/ragflow",
-       "meta": "+635 sao hôm nay · Go · AI · RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-      }
-     ]
-    }
-   ],
-   "text": [
-    "cursor/plugins (+2.574 sao hôm nay · TypeScript · tiện ích mở rộng · Cursor plugin specification and official plugins) - https://github.com/cursor/plugins",
-    "0x0funky/agent-sprite-forge (+2.326 sao hôm nay · Python · AI · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.) - https://github.com/0x0funky/agent-sprite-forge",
-    "BitterSecurity/Decepticon (+2.052 sao hôm nay · Python · AI · Autonomous Hacking Agent for Red Team) - https://github.com/BitterSecurity/Decepticon",
-    "mattpocock/skills (+1.689 sao hôm nay · Shell · AI · Skills for Real Engineers. Straight from my .agents directory.) - https://github.com/mattpocock/skills",
-    "physicsdolphin/nv-uefi-unlocker (+1.170 sao hôm nay · Rust · UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 ->…) - https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "togg53192-cmd/jailbreaks (+1.164 sao hôm nay · danh sách tổng hợp · LIST OF ALL MY JAILBREAKS) - https://github.com/togg53192-cmd/jailbreaks",
-    "pbakaus/impeccable (+1.065 sao hôm nay · Rust · AI · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.) - https://github.com/pbakaus/impeccable",
-    "thisnick/agent-wechat (+1.024 sao hôm nay · HTML · Paused. Updates: thisnick.me/updates) - https://github.com/thisnick/agent-wechat",
-    "NousResearch/hermes-agent (+776 sao hôm nay · Python · AI · The agent that grows with you) - https://github.com/NousResearch/hermes-agent",
-    "infiniflow/ragflow (+635 sao hôm nay · Go · AI · RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.) - https://github.com/infiniflow/ragflow"
-   ],
-   "empty_text": "Không có repo mới đang lên."
+   "hidden": false
   },
   {
    "id": "apps-free",
@@ -6625,7 +6373,7 @@
    "icon": "📲",
    "ok": true,
    "digest": true,
-   "as_of": "2026-12-31 15:18",
+   "as_of": "2027-01-01 05:28",
    "note": null,
    "link": [
     "Xem trang app miễn phí",
@@ -6636,6 +6384,12 @@
      "type": "cards",
      "image_width": 40,
      "items": [
+      {
+       "title": "WeatherPulse",
+       "url": "https://apps.apple.com/us/app/weatherpulse/id6738031200?uo=4",
+       "meta": "FREE · Weather · 4.9★ (180)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6738031200.jpg"
+      },
       {
        "title": "What to Wear Weather: Drip",
        "url": "https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
@@ -6676,6 +6430,7 @@
     }
    ],
    "text": [
+    "WeatherPulse (FREE · Weather · 4.9★ (180)) - https://apps.apple.com/us/app/weatherpulse/id6738031200?uo=4",
     "What to Wear Weather: Drip (FREE · Weather · 4.4★ (44)) - https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
     "GifJif – Custom Gif Creator (FREE · Entertainment · 4.9★ (12,958)) - https://apps.apple.com/us/app/gifjif-custom-gif-creator/id1078038667?uo=4",
     "ToPack: Trip Packing Checklist (FREE · Travel · 4.0★ (62)) - https://apps.apple.com/us/app/topack-trip-packing-checklist/id1215187022?uo=4",
@@ -6689,88 +6444,10 @@
    "id": "memes",
    "title": "Meme 9GAG",
    "icon": "😂",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2026-12-31 09:04",
    "digest": true,
-   "as_of": "2026-12-31 09:04",
-   "note": null,
-   "link": [
-    "Xem thêm trên 9GAG",
-    "https://9gag.com/hot"
-   ],
-   "blocks": [
-    {
-     "type": "cards",
-     "image_width": 140,
-     "items": [
-      {
-       "title": "True legends walk among us",
-       "url": "http://9gag.com/gag/aO2qnwE",
-       "meta": "5,261 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/photo_01_5261_True_legends_walk_among_us.jpg"
-      },
-      {
-       "title": "That would be awkward",
-       "url": "http://9gag.com/gag/a3GYDY8",
-       "meta": "3,694 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/photo_02_3694_That_would_be_awkward.jpg"
-      },
-      {
-       "title": "Title",
-       "url": "http://9gag.com/gag/abe5Dgp",
-       "meta": "3,381 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/photo_03_3381_Title.jpg"
-      },
-      {
-       "title": "That's just how it is..... EVERYWHERE...",
-       "url": "http://9gag.com/gag/aD70q4G",
-       "meta": "3,904 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/video_01_3904_That_s_just_how_it_is_EVERYWHERE.gif"
-      },
-      {
-       "title": "O_o",
-       "url": "http://9gag.com/gag/a8AW9Wd",
-       "meta": "3,200 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/video_02_3200_O_o.gif"
-      },
-      {
-       "title": "Worth A Shot",
-       "url": "http://9gag.com/gag/advNWwQ",
-       "meta": "3,018 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/video_03_3018_Worth_A_Shot.gif"
-      },
-      {
-       "title": "Good job.",
-       "url": "http://9gag.com/gag/a6DweQA",
-       "meta": "1,875 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/gif_01_1875_Good_job.gif"
-      },
-      {
-       "title": "The stair",
-       "url": "http://9gag.com/gag/awgr98W",
-       "meta": "1,583 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/gif_02_1583_The_stair.gif"
-      },
-      {
-       "title": "The 9gag comments section. Every single time:",
-       "url": "http://9gag.com/gag/aBZKMg1",
-       "meta": "608 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/52882892687/gif_03_608_The_9gag_comments_section_Every_single_time.gif"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "True legends walk among us (5,261 upvotes) - http://9gag.com/gag/aO2qnwE",
-    "That would be awkward (3,694 upvotes) - http://9gag.com/gag/a3GYDY8",
-    "Title (3,381 upvotes) - http://9gag.com/gag/abe5Dgp",
-    "That's just how it is..... EVERYWHERE... (3,904 upvotes · GIF) - http://9gag.com/gag/aD70q4G",
-    "O_o (3,200 upvotes · GIF) - http://9gag.com/gag/a8AW9Wd",
-    "Worth A Shot (3,018 upvotes · GIF) - http://9gag.com/gag/advNWwQ",
-    "Good job. (1,875 upvotes · GIF) - http://9gag.com/gag/a6DweQA",
-    "The stair (1,583 upvotes · GIF) - http://9gag.com/gag/awgr98W",
-    "The 9gag comments section. Every single time: (608 upvotes · GIF) - http://9gag.com/gag/aBZKMg1"
-   ],
-   "empty_text": "Không có meme mới."
+   "hidden": false
   }
  ]
 }
