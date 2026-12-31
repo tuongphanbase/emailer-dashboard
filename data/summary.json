@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:41:54+00:00",
+ "generated_at": "2026-12-31T07:12:27+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "3 bot cần xem lại · 24 giờ qua",
+   "note": "2 bot cần xem lại · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -35,43 +35,34 @@
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52819654677"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52918513505"
        ],
        5,
-       1,
-       "Deploy Pages lỗi lúc 02:05 31/12"
+       2,
+       "Check sources lỗi lúc 13:48 31/12"
       ],
       [
        [
         "air-quality-emailer",
         "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/52779276819"
        ],
-       23,
+       21,
        1,
        "Deploy Pages lỗi lúc 22:19 30/12"
       ],
       [
        [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52696820959"
+        "gold-price-emailer",
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52919897184"
        ],
        5,
-       1,
-       "Check sources lỗi lúc 13:42 30/12"
-      ],
-      [
-       [
-        "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/52868755762"
-       ],
-       4,
        0,
        "bình thường"
       ],
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52865168688"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/52919573688"
        ],
        7,
        0,
@@ -107,7 +98,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52868519991"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/52919730208"
        ],
        5,
        0,
@@ -116,9 +107,18 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52870195665"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/52920342707"
        ],
-       3,
+       4,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52876646792"
+       ],
+       4,
        0,
        "bình thường"
       ],
@@ -136,7 +136,7 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/52909200312"
        ],
-       16,
+       11,
        0,
        "bình thường"
       ],
@@ -180,18 +180,18 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Deploy Pages lỗi lúc 02:05 31/12 (1/5 lỗi)",
-    "air-quality-emailer: Deploy Pages lỗi lúc 22:19 30/12 (1/23 lỗi)",
-    "apps-gone-free-emailer: Check sources lỗi lúc 13:42 30/12 (1/5 lỗi)",
-    "gold-price-emailer: bình thường (0/4 lỗi)",
+    "phone-tablet-price-emailer: Check sources lỗi lúc 13:48 31/12 (2/5 lỗi)",
+    "air-quality-emailer: Deploy Pages lỗi lúc 22:19 30/12 (1/21 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/5 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/3 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
     "9gag-meme-emailer: bình thường (0/11 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/16 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
     "ca-dao: bình thường (0/6 lỗi)",
     "am-lich: bình thường (0/6 lỗi)",
@@ -685,7 +685,7 @@
         ],
         [
          "2026-12-31",
-         133200000
+         133100000
         ]
        ]
       },
@@ -1026,7 +1026,7 @@
         ],
         [
          "2026-12-31",
-         133200000
+         133100000
         ]
        ]
       },
@@ -1393,13 +1393,13 @@
      "rows": [
       [
        "SJC",
-       133200000,
-       0.0
+       133100000,
+       -0.08
       ],
       [
        "PNJ",
-       133200000,
-       0.0
+       133100000,
+       -0.08
       ],
       [
        "DOJI",
@@ -1410,8 +1410,8 @@
     }
    ],
    "text": [
-    "SJC: 133.200.000 đ",
-    "PNJ: 133.200.000 đ",
+    "SJC: 133.100.000 đ",
+    "PNJ: 133.100.000 đ",
     "DOJI: 133.200.000 đ"
    ]
   },
@@ -1420,7 +1420,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2026-12-31 07:13",
+   "as_of": "2026-12-31 13:58",
    "blocks": [
     {
      "type": "tiles",
@@ -1429,7 +1429,7 @@
       {
        "label": "USD",
        "value": 25947.58,
-       "change_pct": -0.1,
+       "change_pct": -0.03,
        "period": "24h",
        "points": [
         [
@@ -1769,7 +1769,7 @@
       {
        "label": "EUR",
        "value": 27512.87,
-       "change_pct": -0.81,
+       "change_pct": -0.47,
        "period": "24h",
        "points": [
         [
@@ -2109,7 +2109,7 @@
       {
        "label": "JPY",
        "value": 159.72,
-       "change_pct": -0.03,
+       "change_pct": 0.11,
        "period": "24h",
        "points": [
         [
@@ -2449,7 +2449,7 @@
       {
        "label": "CNY",
        "value": 3887.04,
-       "change_pct": 0.14,
+       "change_pct": 0.08,
        "period": "24h",
        "points": [
         [
@@ -2789,7 +2789,7 @@
       {
        "label": "KRW",
        "value": 19.45,
-       "change_pct": 0.25,
+       "change_pct": -0.22,
        "period": "24h",
        "points": [
         [
@@ -3129,7 +3129,7 @@
       {
        "label": "GBP",
        "value": 32975.56,
-       "change_pct": -0.61,
+       "change_pct": -0.43,
        "period": "24h",
        "points": [
         [
@@ -3469,7 +3469,7 @@
       {
        "label": "SGD",
        "value": 19926.63,
-       "change_pct": -0.18,
+       "change_pct": -0.16,
        "period": "24h",
        "points": [
         [
@@ -3809,7 +3809,7 @@
       {
        "label": "AUD",
        "value": 16797.1,
-       "change_pct": -0.6,
+       "change_pct": -0.48,
        "period": "24h",
        "points": [
         [
@@ -4150,14 +4150,14 @@
     }
    ],
    "text": [
-    "USD: 25.947,58 (-0,1%)",
-    "EUR: 27.512,87 (-0,81%)",
-    "JPY: 159,72 (-0,03%)",
-    "CNY: 3.887,04 (+0,14%)",
-    "KRW: 19,45 (+0,25%)",
-    "GBP: 32.975,56 (-0,61%)",
-    "SGD: 19.926,63 (-0,18%)",
-    "AUD: 16.797,1 (-0,6%)"
+    "USD: 25.947,58 (-0,03%)",
+    "EUR: 27.512,87 (-0,47%)",
+    "JPY: 159,72 (+0,11%)",
+    "CNY: 3.887,04 (+0,08%)",
+    "KRW: 19,45 (-0,22%)",
+    "GBP: 32.975,56 (-0,43%)",
+    "SGD: 19.926,63 (-0,16%)",
+    "AUD: 16.797,1 (-0,48%)"
    ]
   },
   {
@@ -5375,6 +5375,22 @@
       ],
       [
        [
+        "RAM Server DDR5 V-Color PC5-44800 96GB 5600MHz ECC REG - CL46 (TR596G56D446)",
+        "https://hoanghapc.vn/ram-server-d5-v-color-pc5-44800-96gb-5600mhz-ecc-reg-cl46"
+       ],
+       "99.990.000",
+       25.0
+      ],
+      [
+       [
+        "Màn hình đồ họa AOC U32U3CV/74 (32 inch/ 4K/ IPS/ 60Hz/ USB-C 96W/ Loa)",
+        "https://hoanghapc.vn/man-hinh-aoc-u32u3cv-74"
+       ],
+       "12.000.000",
+       20.1
+      ],
+      [
+       [
         "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP)",
         "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-5000-blackwell-72gb"
        ],
@@ -5388,22 +5404,6 @@
        ],
        "2.650.000",
        8.2
-      ],
-      [
-       [
-        "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR)",
-        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-anchor-oc-gddr7.html"
-       ],
-       "14.490.000",
-       7.4
-      ],
-      [
-       [
-        "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX",
-        "https://memoryzone.com.vn/ssd-biwin-black-opal-nv7400-1tb-m-2-pcie-gen4-x4-nvme-bnv740001tb-rgx"
-       ],
-       "3.650.000",
-       5.8
       ]
      ],
      "good": "down"
@@ -5417,10 +5417,10 @@
     "VGA Asus PRIME GeForce RTX 5070 White OC Edition 12GB GDDR7: 29.900.000 (-3,2%)",
     "SSD Lexar 1TB PLAY M.2 2230 PCIe Gen4 x4 NVMe LNMPLAY001T-RNNNG: 3.650.000 (-2,7%)",
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
+    "RAM Server DDR5 V-Color PC5-44800 96GB 5600MHz ECC REG - CL46 (TR596G56D446): 99.990.000 (+25%)",
+    "Màn hình đồ họa AOC U32U3CV/74 (32 inch/ 4K/ IPS/ 60Hz/ USB-C 96W/ Loa): 12.000.000 (+20,1%)",
     "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP): 390.000.000 (+11,4%)",
-    "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)",
-    "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.490.000 (+7,4%)",
-    "SSD Biwin Black Opal NV7400 1TB M.2 PCIe Gen4 x4 NVMe BNV740001TB-RGX: 3.650.000 (+5,8%)"
+    "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)"
    ]
   },
   {
