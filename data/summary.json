@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:54:21+00:00",
+ "generated_at": "2026-12-31T08:34:09+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -91,7 +91,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/52894496539"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -116,9 +116,9 @@
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52876646792"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/52930034876"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
@@ -186,10 +186,10 @@
     "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/5 lỗi)",
+    "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/4 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/4 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/5 lỗi)",
     "9gag-meme-emailer: bình thường (0/11 lỗi)",
     "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
@@ -6614,14 +6614,64 @@
    "icon": "📲",
    "ok": true,
    "digest": true,
-   "as_of": "2026-12-31 08:12",
+   "as_of": "2026-12-31 15:18",
    "note": null,
    "link": [
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
    ],
-   "blocks": [],
-   "text": [],
+   "blocks": [
+    {
+     "type": "cards",
+     "image_width": 40,
+     "items": [
+      {
+       "title": "What to Wear Weather: Drip",
+       "url": "https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
+       "meta": "FREE · Weather · 4.4★ (44)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1536836018.jpg"
+      },
+      {
+       "title": "GifJif – Custom Gif Creator",
+       "url": "https://apps.apple.com/us/app/gifjif-custom-gif-creator/id1078038667?uo=4",
+       "meta": "FREE · Entertainment · 4.9★ (12,958)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1078038667.jpg"
+      },
+      {
+       "title": "ToPack: Trip Packing Checklist",
+       "url": "https://apps.apple.com/us/app/topack-trip-packing-checklist/id1215187022?uo=4",
+       "meta": "FREE · Travel · 4.0★ (62)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1215187022.jpg"
+      },
+      {
+       "title": "Wrist for GroupMe",
+       "url": "https://apps.apple.com/us/app/wrist-for-groupme/id1444534358?uo=4",
+       "meta": "FREE · Social Networking · 3.7★ (632)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1444534358.jpg"
+      },
+      {
+       "title": "big O’Clock",
+       "url": "https://apps.apple.com/us/app/big-oclock/id1524090504?uo=4",
+       "meta": "FREE · Lifestyle · 4.5★ (11)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1524090504.jpg"
+      },
+      {
+       "title": "Fit-Stitch Progress Tracker",
+       "url": "https://apps.apple.com/us/app/fit-stitch-progress-tracker/id711835190?uo=4",
+       "meta": "FREE · Health & Fitness · 4.8★ (331)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/711835190.jpg"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "What to Wear Weather: Drip (FREE · Weather · 4.4★ (44)) - https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
+    "GifJif – Custom Gif Creator (FREE · Entertainment · 4.9★ (12,958)) - https://apps.apple.com/us/app/gifjif-custom-gif-creator/id1078038667?uo=4",
+    "ToPack: Trip Packing Checklist (FREE · Travel · 4.0★ (62)) - https://apps.apple.com/us/app/topack-trip-packing-checklist/id1215187022?uo=4",
+    "Wrist for GroupMe (FREE · Social Networking · 3.7★ (632)) - https://apps.apple.com/us/app/wrist-for-groupme/id1444534358?uo=4",
+    "big O’Clock (FREE · Lifestyle · 4.5★ (11)) - https://apps.apple.com/us/app/big-oclock/id1524090504?uo=4",
+    "Fit-Stitch Progress Tracker (FREE · Health & Fitness · 4.8★ (331)) - https://apps.apple.com/us/app/fit-stitch-progress-tracker/id711835190?uo=4"
+   ],
    "empty_text": "Không có app mới miễn phí."
   },
   {
