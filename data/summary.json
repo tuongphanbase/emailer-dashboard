@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:32:07+00:00",
+ "generated_at": "2027-01-01T07:08:31+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -34,19 +34,19 @@
      "rows": [
       [
        [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/52918513505"
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53104680249"
        ],
        5,
        1,
-       "Check sources lỗi lúc 13:48 31/12"
+       "Check sources lỗi lúc 14:06 01/01"
       ],
       [
        [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53072749082"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -55,16 +55,25 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53057428039"
        ],
-       7,
+       4,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53039832670"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53100917876"
        ],
-       8,
+       11,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53080822792"
+       ],
+       4,
        0,
        "bình thường"
       ],
@@ -73,7 +82,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53069327126"
        ],
-       3,
+       4,
        0,
        "bình thường"
       ],
@@ -82,7 +91,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53069793444"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
@@ -91,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53072636753"
        ],
-       5,
+       4,
        0,
        "bình thường"
       ],
@@ -100,25 +109,16 @@
         "fuel-price-emailer",
         "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53075593236"
        ],
-       4,
+       3,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53085752558"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53104704868"
        ],
        16,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53079706733"
-       ],
-       5,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53098786718"
        ],
-       12,
+       13,
        0,
        "bình thường"
       ],
@@ -143,27 +143,27 @@
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53084954259"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53101375005"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "ca-dao",
-        "https://github.com/tuongphanbase/ca-dao/actions/runs/53085342074"
+        "https://github.com/tuongphanbase/ca-dao/actions/runs/53101498922"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
       [
        [
         "am-lich",
-        "https://github.com/tuongphanbase/am-lich/actions/runs/53085298189"
+        "https://github.com/tuongphanbase/am-lich/actions/runs/53101546612"
        ],
-       5,
+       6,
        0,
        "bình thường"
       ],
@@ -180,21 +180,21 @@
     }
    ],
    "text": [
-    "phone-tablet-price-emailer: Check sources lỗi lúc 13:48 31/12 (1/5 lỗi)",
-    "gold-price-emailer: bình thường (0/5 lỗi)",
-    "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/8 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/3 lỗi)",
-    "interest-rate-emailer: bình thường (0/4 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
-    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/5 lỗi)",
+    "gold-price-emailer: bình thường (0/4 lỗi)",
+    "tech-price-mailer: bình thường (0/4 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/4 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/4 lỗi)",
+    "interest-rate-emailer: bình thường (0/3 lỗi)",
+    "currency-rate-emailer: bình thường (0/4 lỗi)",
+    "fuel-price-emailer: bình thường (0/3 lỗi)",
     "air-quality-emailer: bình thường (0/16 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/5 lỗi)",
-    "9gag-meme-emailer: bình thường (0/12 lỗi)",
+    "9gag-meme-emailer: bình thường (0/13 lỗi)",
     "reddit-top-post-emailer: bình thường (0/11 lỗi)",
-    "nong-lich-emailer: bình thường (0/5 lỗi)",
-    "ca-dao: bình thường (0/5 lỗi)",
-    "am-lich: bình thường (0/5 lỗi)",
+    "nong-lich-emailer: bình thường (0/6 lỗi)",
+    "ca-dao: bình thường (0/6 lỗi)",
+    "am-lich: bình thường (0/6 lỗi)",
     "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 14:10 29/12) (0/1 lỗi)"
    ]
   },
@@ -6600,65 +6600,8 @@
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
    ],
-   "blocks": [
-    {
-     "type": "cards",
-     "image_width": 40,
-     "items": [
-      {
-       "title": "WeatherPulse",
-       "url": "https://apps.apple.com/us/app/weatherpulse/id6738031200?uo=4",
-       "meta": "FREE · Weather · 4.9★ (180)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6738031200.jpg"
-      },
-      {
-       "title": "What to Wear Weather: Drip",
-       "url": "https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
-       "meta": "FREE · Weather · 4.4★ (44)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1536836018.jpg"
-      },
-      {
-       "title": "GifJif – Custom Gif Creator",
-       "url": "https://apps.apple.com/us/app/gifjif-custom-gif-creator/id1078038667?uo=4",
-       "meta": "FREE · Entertainment · 4.9★ (12,958)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1078038667.jpg"
-      },
-      {
-       "title": "ToPack: Trip Packing Checklist",
-       "url": "https://apps.apple.com/us/app/topack-trip-packing-checklist/id1215187022?uo=4",
-       "meta": "FREE · Travel · 4.0★ (62)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1215187022.jpg"
-      },
-      {
-       "title": "Wrist for GroupMe",
-       "url": "https://apps.apple.com/us/app/wrist-for-groupme/id1444534358?uo=4",
-       "meta": "FREE · Social Networking · 3.7★ (632)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1444534358.jpg"
-      },
-      {
-       "title": "big O’Clock",
-       "url": "https://apps.apple.com/us/app/big-oclock/id1524090504?uo=4",
-       "meta": "FREE · Lifestyle · 4.5★ (11)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1524090504.jpg"
-      },
-      {
-       "title": "Fit-Stitch Progress Tracker",
-       "url": "https://apps.apple.com/us/app/fit-stitch-progress-tracker/id711835190?uo=4",
-       "meta": "FREE · Health & Fitness · 4.8★ (331)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/711835190.jpg"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "WeatherPulse (FREE · Weather · 4.9★ (180)) - https://apps.apple.com/us/app/weatherpulse/id6738031200?uo=4",
-    "What to Wear Weather: Drip (FREE · Weather · 4.4★ (44)) - https://apps.apple.com/us/app/what-to-wear-weather-drip/id1536836018?uo=4",
-    "GifJif – Custom Gif Creator (FREE · Entertainment · 4.9★ (12,958)) - https://apps.apple.com/us/app/gifjif-custom-gif-creator/id1078038667?uo=4",
-    "ToPack: Trip Packing Checklist (FREE · Travel · 4.0★ (62)) - https://apps.apple.com/us/app/topack-trip-packing-checklist/id1215187022?uo=4",
-    "Wrist for GroupMe (FREE · Social Networking · 3.7★ (632)) - https://apps.apple.com/us/app/wrist-for-groupme/id1444534358?uo=4",
-    "big O’Clock (FREE · Lifestyle · 4.5★ (11)) - https://apps.apple.com/us/app/big-oclock/id1524090504?uo=4",
-    "Fit-Stitch Progress Tracker (FREE · Health & Fitness · 4.8★ (331)) - https://apps.apple.com/us/app/fit-stitch-progress-tracker/id711835190?uo=4"
-   ],
+   "blocks": [],
+   "text": [],
    "empty_text": "Không có app mới miễn phí."
   },
   {
