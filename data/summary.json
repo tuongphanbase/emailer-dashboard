@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:05:52+00:00",
+ "generated_at": "2027-01-01T08:53:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,7 +37,7 @@
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53104680249"
        ],
-       5,
+       4,
        1,
        "Check sources lỗi lúc 14:06 01/01"
       ],
@@ -80,9 +80,9 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53069327126"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53115035513"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
@@ -116,9 +116,9 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53108058346"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53112488346"
        ],
-       16,
+       18,
        0,
        "bình thường"
       ],
@@ -180,16 +180,16 @@
     }
    ],
    "text": [
-    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/5 lỗi)",
+    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/4 lỗi)",
     "gold-price-emailer: bình thường (0/4 lỗi)",
     "tech-price-mailer: bình thường (0/7 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/7 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/4 lỗi)",
     "fuel-price-emailer: bình thường (0/3 lỗi)",
-    "air-quality-emailer: bình thường (0/16 lỗi)",
+    "air-quality-emailer: bình thường (0/18 lỗi)",
     "9gag-meme-emailer: bình thường (0/13 lỗi)",
     "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
