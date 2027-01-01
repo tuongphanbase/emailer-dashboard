@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:33:26+00:00",
+ "generated_at": "2027-01-01T23:49:29+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -44,34 +44,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53120097814"
-       ],
-       5,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53106157084"
-       ],
-       7,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53171729747"
-       ],
-       15,
-       0,
-       "bình thường"
-      ],
-      [
-       [
-        "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53080822792"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53213935652"
        ],
        6,
        0,
@@ -79,8 +52,35 @@
       ],
       [
        [
+        "tech-price-mailer",
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53174390696"
+       ],
+       11,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "house-price-emailer",
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53216258303"
+       ],
+       13,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "phone-tablet-price-emailer",
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53180964761"
+       ],
+       9,
+       0,
+       "bình thường"
+      ],
+      [
+       [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53169738582"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53210342020"
        ],
        8,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53119944473"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53177298459"
        ],
        8,
        0,
@@ -98,16 +98,16 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53118880231"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53213058722"
        ],
-       5,
+       8,
        0,
        "bình thường"
       ],
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53122704010"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53180110224"
        ],
        6,
        0,
@@ -181,13 +181,13 @@
    ],
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/6 lỗi)",
-    "gold-price-emailer: bình thường (0/5 lỗi)",
-    "tech-price-mailer: bình thường (0/7 lỗi)",
-    "house-price-emailer: bình thường (0/15 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/6 lỗi)",
+    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/11 lỗi)",
+    "house-price-emailer: bình thường (0/13 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/8 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
-    "currency-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/8 lỗi)",
     "fuel-price-emailer: bình thường (0/6 lỗi)",
     "air-quality-emailer: bình thường (0/20 lỗi)",
     "9gag-meme-emailer: bình thường (0/14 lỗi)",
@@ -202,143 +202,35 @@
    "id": "nong-lich",
    "title": "Nông lịch hôm nay",
    "icon": "🌾",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:24",
    "digest": true,
-   "as_of": "2027-01-01 09:24",
-   "note": "Thời tiết: Open-Meteo",
-   "link": null,
-   "blocks": [
-    {
-     "type": "lines",
-     "heading": "Thứ sáu, 1/1/2027",
-     "lines": [
-      "Âm lịch: 24 tháng Mười một năm Bính Ngọ",
-      "Ngày Canh Thìn, tháng Canh Tý, năm Bính Ngọ",
-      "Hôm nay: Tết Dương lịch"
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "Tiết khí",
-     "lines": [
-      "Đông chí (từ 22/12, ngày thứ 11). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
-      "Tiết sau: Tiểu hàn ngày 5/1 (còn 4 ngày). Bắt đầu những đợt rét đậm."
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "Thời tiết Hà Nội",
-     "lines": [
-      "Hôm nay: Nhiều mây, âm u, 14–20°C, khả năng mưa 0%",
-      "Lúc 09:15: 16°C (cảm giác 14°C), độ ẩm 56%",
-      "Gió tới 17 km/h, UV 1.1, mặt trời mọc 06:33, lặn 17:26",
-      "- Sáng và tối trời lạnh, nhớ mang áo ấm.",
-      "Ngày mai 2/1: Nhiều mây, âm u, 13–18°C, khả năng mưa 0%",
-      "Chủ nhật 3/1: Nhiều mây, âm u, 13–19°C, khả năng mưa 0%"
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "7 ngày tới",
-     "lines": [
-      "8/1 (mùng 1 tháng Chạp): Mùng một tháng Chạp"
-     ]
-    }
-   ],
-   "text": [
-    "Thứ sáu, 1/1/2027: Âm lịch: 24 tháng Mười một năm Bính Ngọ",
-    "Ngày Canh Thìn, tháng Canh Tý, năm Bính Ngọ",
-    "Hôm nay: Tết Dương lịch",
-    "Tiết khí: Đông chí (từ 22/12, ngày thứ 11). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
-    "Tiết sau: Tiểu hàn ngày 5/1 (còn 4 ngày). Bắt đầu những đợt rét đậm.",
-    "Thời tiết Hà Nội: Hôm nay: Nhiều mây, âm u, 14–20°C, khả năng mưa 0%",
-    "Lúc 09:15: 16°C (cảm giác 14°C), độ ẩm 56%",
-    "Gió tới 17 km/h, UV 1.1, mặt trời mọc 06:33, lặn 17:26",
-    "Sáng và tối trời lạnh, nhớ mang áo ấm.",
-    "Ngày mai 2/1: Nhiều mây, âm u, 13–18°C, khả năng mưa 0%",
-    "Chủ nhật 3/1: Nhiều mây, âm u, 13–19°C, khả năng mưa 0%",
-    "7 ngày tới: 8/1 (mùng 1 tháng Chạp): Mùng một tháng Chạp"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "am-lich",
    "title": "Lịch âm",
    "icon": "🌙",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:37",
    "digest": true,
-   "as_of": "2027-01-01 09:37",
-   "note": null,
-   "link": [
-    "Xem lịch âm dương",
-    "https://tuongphanbase.github.io/am-lich/"
-   ],
-   "blocks": [
-    {
-     "type": "lines",
-     "lines": [
-      "Hôm nay Thứ sáu, 1/1/2027, tức 24 tháng Mười một năm Bính Ngọ."
-     ]
-    },
-    {
-     "type": "lines",
-     "heading": "30 ngày tới",
-     "lines": [
-      "8/1: Mùng một tháng Chạp",
-      "22/1: Rằm tháng Chạp",
-      "30/1: Ông Công Ông Táo về trời"
-     ]
-    }
-   ],
-   "text": [
-    "Hôm nay Thứ sáu, 1/1/2027, tức 24 tháng Mười một năm Bính Ngọ.",
-    "8/1: Mùng một tháng Chạp",
-    "22/1: Rằm tháng Chạp",
-    "30/1: Ông Công Ông Táo về trời"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "ca-dao",
    "title": "Ca dao hôm nay",
    "icon": "📜",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:35",
    "digest": true,
-   "as_of": "2027-01-01 09:35",
-   "note": null,
-   "link": [
-    "Chơi đoán vế sau",
-    "https://tuongphanbase.github.io/ca-dao/doan.html?id=cd107"
-   ],
-   "blocks": [
-    {
-     "type": "lines",
-     "size": "large",
-     "lines": [
-      "Ném đá giấu tay."
-     ]
-    },
-    {
-     "type": "lines",
-     "lines": [
-      "Tục ngữ · Châm biếm, phê phán",
-      "Nghĩa: Làm hại người mà giấu mặt."
-     ]
-    }
-   ],
-   "text": [
-    "Ném đá giấu tay.",
-    "Tục ngữ · Châm biếm, phê phán",
-    "Nghĩa: Làm hại người mà giấu mặt."
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "gold",
    "title": "Giá vàng",
    "icon": "🪙",
    "ok": true,
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "Giá bán, VND/lượng",
    "blocks": [
     {
@@ -687,6 +579,10 @@
         [
          "2027-01-01",
          133100000
+        ],
+        [
+         "2027-01-02",
+         133100000
         ]
        ]
       },
@@ -1031,6 +927,10 @@
         ],
         [
          "2027-01-01",
+         133100000
+        ],
+        [
+         "2027-01-02",
          133100000
         ]
        ]
@@ -1377,6 +1277,10 @@
         [
          "2027-01-01",
          133100000
+        ],
+        [
+         "2027-01-02",
+         133100000
         ]
        ]
       }
@@ -1413,7 +1317,7 @@
       [
        "DOJI",
        133100000,
-       -0.08
+       0.0
       ]
      ]
     }
@@ -1429,7 +1333,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2027-01-01 16:23",
+   "as_of": "2027-01-02 06:00",
    "blocks": [
     {
      "type": "tiles",
@@ -1776,6 +1680,10 @@
         [
          "2027-01-01",
          26007.24
+        ],
+        [
+         "2027-01-02",
+         26007.24
         ]
        ]
       },
@@ -2119,6 +2027,10 @@
         ],
         [
          "2027-01-01",
+         27495.14
+        ],
+        [
+         "2027-01-02",
          27495.14
         ]
        ]
@@ -2464,6 +2376,10 @@
         [
          "2027-01-01",
          159.81
+        ],
+        [
+         "2027-01-02",
+         159.81
         ]
        ]
       },
@@ -2807,6 +2723,10 @@
         ],
         [
          "2027-01-01",
+         3895.46
+        ],
+        [
+         "2027-01-02",
          3895.46
         ]
        ]
@@ -3152,6 +3072,10 @@
         [
          "2027-01-01",
          19.56
+        ],
+        [
+         "2027-01-02",
+         19.56
         ]
        ]
       },
@@ -3495,6 +3419,10 @@
         ],
         [
          "2027-01-01",
+         33015.56
+        ],
+        [
+         "2027-01-02",
          33015.56
         ]
        ]
@@ -3840,6 +3768,10 @@
         [
          "2027-01-01",
          19956.14
+        ],
+        [
+         "2027-01-02",
+         19956.14
         ]
        ]
       },
@@ -4183,6 +4115,10 @@
         ],
         [
          "2027-01-01",
+         16851.28
+        ],
+        [
+         "2027-01-02",
          16851.28
         ]
        ]
@@ -5370,11 +5306,11 @@
       ],
       [
        [
-        "Laptop gaming Acer Nitro ProPanel ANV15-52-50VA (Core 5-210H/ RTX 3050/ 16GB/ 512GB/ 15.6\" FHD/ Win 11)",
-        "https://gearvn.com/products/laptop-gaming-acer-nitro-v-15-propanel-anv15-52-50va"
+        "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)",
+        "https://www.anphatpc.com.vn/vga-asus-dual-rtx-5060-8gb-gddr7-oc-dual-rtx5060-o8g.html"
        ],
-       "26.990.000",
-       -20.6
+       "11.999.000",
+       -20.0
       ],
       [
        [
@@ -5423,6 +5359,14 @@
       ],
       [
        [
+        "VGA Gigabyte RTX 5080 Windforce OC V2 SFF 16GB (GV-N5080WF3OC V2 SFF-16GD)",
+        "https://www.anphatpc.com.vn/vga-gigabyte-rtx-5080-16gb-gv-n5080wf3oc-v2-sff-16gd.html"
+       ],
+       "55.799.000",
+       11.6
+      ],
+      [
+       [
         "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP)",
         "https://hoanghapc.vn/vga-leadtek-nvidia-rtx-pro-5000-blackwell-72gb"
        ],
@@ -5436,14 +5380,6 @@
        ],
        "14.779.000",
        9.6
-      ],
-      [
-       [
-        "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
-        "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx"
-       ],
-       "2.650.000",
-       8.2
       ]
      ],
      "good": "down"
@@ -5454,13 +5390,13 @@
     "Laptop gaming Acer Aspire 7 A715-59G-59RD (Core 5-210H/ RTX 3050 4GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 22.690.000 (-37%)",
     "Laptop gaming Acer Nitro ProPanel ANV16-I12-53VH (Core 5-205H/ RTX 3050 4GB/ 16GB/ 512GB/ 16\" FHD 165Hz/ Win 11): 25.690.000 (-30,5%)",
     "Laptop gaming ASUS TUF Gaming A15 FA506NCG-HN396W (Ryzen 7-155/ RTX 3050 4GB/ 8GB/ 512GB/ 15.6\" FHD 144Hz/ Win 11): 24.790.000 (-24,9%)",
-    "Laptop gaming Acer Nitro ProPanel ANV15-52-50VA (Core 5-210H/ RTX 3050/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 26.990.000 (-20,6%)",
+    "VGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G): 11.999.000 (-20%)",
     "Laptop gaming Acer Nitro ProPanel ANV15-52-50RB (Core 5-210H/ RTX 4050 6GB/ 16GB/ 512GB/ 15.6\" FHD/ Win 11): 29.190.000 (-18,9%)",
     "Laptop ASUS Vivobook Go 14 E1404FA-EB935W (AMD Mendocino R5 | AMD Radeon Graphics | 14.0-inch FHD | 16GB | 512GB | Windows 11 | Bạc): 25.490.000 (+34,2%)",
     "RAM Server DDR5 V-Color PC5-44800 96GB 5600MHz ECC REG - CL46 (TR596G56D446): 99.990.000 (+25%)",
+    "VGA Gigabyte RTX 5080 Windforce OC V2 SFF 16GB (GV-N5080WF3OC V2 SFF-16GD): 55.799.000 (+11,6%)",
     "VGA LEADTEK NVIDIA RTX PRO 5000 BLACKWELL 72GB (GDDR7, 384-bit, 4x DP): 390.000.000 (+11,4%)",
-    "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.779.000 (+9,6%)",
-    "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX: 2.650.000 (+8,2%)"
+    "VGA ASUS Dual RTX 5060 8GB ANCHOR OC GDDR7 (DUAL-RTX5060-O8G-ANCHOR): 14.779.000 (+9,6%)"
    ]
   },
   {
@@ -5468,7 +5404,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2027-01-01 03:18",
+   "as_of": "2027-01-01 18:34",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5514,8 +5450,18 @@
        ],
        39290000,
        "24hStore",
-       7,
+       8,
        -0.51
+      ],
+      [
+       [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36290000,
+       "24hStore",
+       7,
+       -0.82
       ],
       [
        [
@@ -5529,22 +5475,12 @@
       ],
       [
        [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
-       ],
-       36290000,
-       "24hStore",
-       6,
-       -0.82
-      ],
-      [
-       [
         "Apple iPhone 17 256GB",
         "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
        ],
        26790000,
        "24hStore",
-       5,
+       6,
        1.9
       ],
       [
@@ -5559,43 +5495,43 @@
       ],
       [
        [
+        "Samsung Galaxy A08 64GB",
+        "https://didongviet.vn/dien-thoai/samsung-galaxy-a08.html?sku=CMH1113S1445-Green-DDVNew"
+       ],
+       3790000,
+       "Di Động Việt",
+       5,
+       -2.57
+      ],
+      [
+       [
         "Samsung Galaxy Tab A11 64GB",
         "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
        ],
-       2954000,
+       3506000,
        "Hoàng Hà Mobile",
        5,
-       -14.38
+       1.62
       ],
       [
        [
-        "Apple iPad Pro M5 11 256GB",
-        "https://hoanghamobile.com/may-tinh-bang/ipad-pro-m5-11-inch-wifi-256gb-chinh-hang-apple-viet-nam"
+        "Xiaomi Redmi Note 17 128GB",
+        "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
        ],
-       32891000,
-       "Hoàng Hà Mobile",
-       4,
-       0.91
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro Max 512GB",
-        "https://24hstore.vn/iphone-18-pro-max/iphone-18-pro-max-512gb-p12567"
-       ],
-       45990000,
+       4190000,
        "24hStore",
-       4,
-       0.0
+       5,
+       -2.33
       ],
       [
        [
-        "Samsung Galaxy A08 64GB",
-        "https://hoanghamobile.com/dien-thoai/samsung-galaxy-a08"
+        "Apple iPad Air M4 11 128GB",
+        "https://hoanghamobile.com/may-tinh-bang/ipad-air-m4"
        ],
-       3448000,
+       18762000,
        "Hoàng Hà Mobile",
        4,
-       -11.36
+       1.47
       ]
      ],
      "good": "down"
@@ -5604,14 +5540,14 @@
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 32.790.000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39.290.000 (24hStore)",
-    "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 18 Pro 256GB: 36.290.000 (24hStore)",
+    "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
     "Apple iPhone 17 256GB: 26.790.000 (24hStore)",
     "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)",
-    "Samsung Galaxy Tab A11 64GB: 2.954.000 (Hoàng Hà Mobile)",
-    "Apple iPad Pro M5 11 256GB: 32.891.000 (Hoàng Hà Mobile)",
-    "Apple iPhone 18 Pro Max 512GB: 45.990.000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3.448.000 (Hoàng Hà Mobile)"
+    "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
+    "Samsung Galaxy Tab A11 64GB: 3.506.000 (Hoàng Hà Mobile)",
+    "Xiaomi Redmi Note 17 128GB: 4.190.000 (24hStore)",
+    "Apple iPad Air M4 11 128GB: 18.762.000 (Hoàng Hà Mobile)"
    ]
   },
   {
@@ -6378,7 +6314,7 @@
    "icon": "⚠️",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-01 19:55",
+   "as_of": "2027-01-02 03:53",
    "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
    "link": [
     "Bản đồ và biểu đồ",
@@ -6388,10 +6324,10 @@
     {
      "type": "lines",
      "lines": [
-      "- Rét đậm hôm nay: Cao Bằng 15,0°C, Lạng Sơn 14,7°C",
-      "- Gió giật cấp 8 ngày mai: Phan Thiết 65 km/h",
-      "- Rét đậm ngày mai: Cao Bằng 14,6°C, Lạng Sơn 13,6°C",
-      "- Rét đậm ngày 03/01: Lào Cai 13,9°C, Lạng Sơn 14,2°C"
+      "- Rét hại ngày 04/01: Lào Cai 12,9°C, Lạng Sơn 13,0°C",
+      "- Rét đậm hôm nay: Cao Bằng 14,8°C, Lạng Sơn 13,1°C, Sơn La 14,8°C",
+      "- Rét đậm ngày mai: Lào Cai 13,6°C, Lạng Sơn 13,8°C, Sơn La 14,3°C",
+      "- Rét đậm ngày 04/01: Cao Bằng 13,6°C"
      ]
     },
     {
@@ -6402,10 +6338,10 @@
     }
    ],
    "text": [
-    "- Rét đậm hôm nay: Cao Bằng 15,0°C, Lạng Sơn 14,7°C",
-    "- Gió giật cấp 8 ngày mai: Phan Thiết 65 km/h",
-    "- Rét đậm ngày mai: Cao Bằng 14,6°C, Lạng Sơn 13,6°C",
-    "- Rét đậm ngày 03/01: Lào Cai 13,9°C, Lạng Sơn 14,2°C"
+    "- Rét hại ngày 04/01: Lào Cai 12,9°C, Lạng Sơn 13,0°C",
+    "- Rét đậm hôm nay: Cao Bằng 14,8°C, Lạng Sơn 13,1°C, Sơn La 14,8°C",
+    "- Rét đậm ngày mai: Lào Cai 13,6°C, Lạng Sơn 13,8°C, Sơn La 14,3°C",
+    "- Rét đậm ngày 04/01: Cao Bằng 13,6°C"
    ],
    "empty_text": "Không có tin mới."
   },
@@ -6413,19 +6349,10 @@
    "id": "flights",
    "title": "Giá vé máy bay từ Hà Nội",
    "icon": "✈️",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:32",
    "digest": true,
-   "as_of": "2027-01-01 09:32",
-   "note": null,
-   "link": [
-    "Cách thêm khóa",
-    "https://github.com/tuongphanbase/emailer-dashboard/tree/main/flight-price#readme"
-   ],
-   "blocks": [],
-   "text": [
-    "Chưa có khóa TRAVELPAYOUTS_TOKEN nên bot chưa lấy giá vé."
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "law",
@@ -6535,185 +6462,19 @@
    "id": "hacker-news",
    "title": "Hacker News",
    "icon": "🟧",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:30",
    "digest": true,
-   "as_of": "2027-01-01 09:30",
-   "note": "và 5 tin khác",
-   "link": [
-    "Trang nhất Hacker News",
-    "https://news.ycombinator.com/"
-   ],
-   "blocks": [
-    {
-     "type": "links",
-     "items": [
-      {
-       "title": "ChatGPT Desktop uploads local code with training and analytics off",
-       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-       "meta": "1,322 points · 470 comments · mooth.ai"
-      },
-      {
-       "title": "Tell HN: Happy New Year",
-       "url": "https://news.ycombinator.com/item?id=51130763",
-       "meta": "729 points · 250 comments"
-      },
-      {
-       "title": "Grok 5",
-       "url": "https://spacexsi.com/news/grok-5",
-       "meta": "721 points · 518 comments · spacexsi.com"
-      },
-      {
-       "title": "Claude Sift Beacon Evidence",
-       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-       "meta": "680 points · 537 comments · github.com"
-      },
-      {
-       "title": "River-1-Base: 2.66T-parameter open-weight model",
-       "url": "https://river.ai/river-1-base",
-       "meta": "606 points · 147 comments · river.ai"
-      },
-      {
-       "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-       "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-       "meta": "409 points · 275 comments · finance.yahoo.com"
-      },
-      {
-       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-       "url": "https://twitter.com/thdxr/status/2138493207973376212",
-       "meta": "349 points · 136 comments · twitter.com"
-      },
-      {
-       "title": "Performance Prompts",
-       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-       "meta": "316 points · 56 comments · brendangregg.com"
-      },
-      {
-       "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-       "url": "https://news.ycombinator.com/item?id=51139671",
-       "meta": "283 points · 198 comments"
-      },
-      {
-       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-       "meta": "272 points · 84 comments · f-droid.org"
-      },
-      {
-       "title": "\"Good Enough\" Local Inference on Mac",
-       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-       "meta": "252 points · 148 comments · wwws.nightwatchcybersecurity.com"
-      },
-      {
-       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-       "url": "https://github.com/sunmodza/picgrep",
-       "meta": "209 points · 40 comments · github.com"
-      },
-      {
-       "title": "What Do People Do All Day?",
-       "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-       "meta": "203 points · 154 comments · bcantrill.dtrace.org"
-      },
-      {
-       "title": "ARTEX attacks and how to stop them",
-       "url": "https://stopartex.com/ttps",
-       "meta": "181 points · 96 comments · stopartex.com"
-      },
-      {
-       "title": "Niri 26.12 Released",
-       "url": "https://lwn.net/Articles/1117144/",
-       "meta": "180 points · 80 comments · lwn.net"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "ChatGPT Desktop uploads local code with training and analytics off (1,322 points · 470 comments · mooth.ai) - https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "Tell HN: Happy New Year (729 points · 250 comments) - https://news.ycombinator.com/item?id=51130763",
-    "Grok 5 (721 points · 518 comments · spacexsi.com) - https://spacexsi.com/news/grok-5",
-    "Claude Sift Beacon Evidence (680 points · 537 comments · github.com) - https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "River-1-Base: 2.66T-parameter open-weight model (606 points · 147 comments · river.ai) - https://river.ai/river-1-base",
-    "US enacts first law banning prediction market contracts tied to war, terrorism (409 points · 275 comments · finance.yahoo.com) - https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-    "Opus 5.6 refuses to engage in jokes about Anthropic or Dario (349 points · 136 comments · twitter.com) - https://twitter.com/thdxr/status/2138493207973376212",
-    "Performance Prompts (316 points · 56 comments · brendangregg.com) - https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "Tattle HN: Opus 5.5 is aggressivly checking licenses (283 points · 198 comments) - https://news.ycombinator.com/item?id=51139671",
-    "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid (272 points · 84 comments · f-droid.org) - https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-    "\"Good Enough\" Local Inference on Mac (252 points · 148 comments · wwws.nightwatchcybersecurity.com) - https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-    "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP (209 points · 40 comments · github.com) - https://github.com/sunmodza/picgrep",
-    "What Do People Do All Day? (203 points · 154 comments · bcantrill.dtrace.org) - https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-    "ARTEX attacks and how to stop them (181 points · 96 comments · stopartex.com) - https://stopartex.com/ttps",
-    "Niri 26.12 Released (180 points · 80 comments · lwn.net) - https://lwn.net/Articles/1117144/"
-   ],
-   "empty_text": "Không có tin mới."
+   "hidden": false
   },
   {
    "id": "github-trending",
    "title": "GitHub nổi bật",
    "icon": "⭐",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:30",
    "digest": true,
-   "as_of": "2027-01-01 09:30",
-   "note": null,
-   "link": [
-    "GitHub Trending",
-    "https://github.com/trending"
-   ],
-   "blocks": [
-    {
-     "type": "links",
-     "items": [
-      {
-       "title": "firecrawl/firecrawl",
-       "url": "https://github.com/firecrawl/firecrawl",
-       "meta": "+1.189 sao hôm nay · TypeScript · AI, thư viện · Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-      },
-      {
-       "title": "opendatalab/MinerU",
-       "url": "https://github.com/opendatalab/MinerU",
-       "meta": "+968 sao hôm nay · Python · AI · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-      },
-      {
-       "title": "bytedance/deer-flow",
-       "url": "https://github.com/bytedance/deer-flow",
-       "meta": "+376 sao hôm nay · Python · An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message…"
-      },
-      {
-       "title": "shinyobjectz/raea",
-       "url": "https://github.com/shinyobjectz/raea",
-       "meta": "+318 sao hôm nay · TypeScript · AI · Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU…"
-      },
-      {
-       "title": "OpenBMB/MiniCPM-o",
-       "url": "https://github.com/OpenBMB/MiniCPM-o",
-       "meta": "+213 sao hôm nay · Python · See, listen, and speak while thinking and acting."
-      },
-      {
-       "title": "KeygraphHQ/shannon",
-       "url": "https://github.com/KeygraphHQ/shannon",
-       "meta": "+207 sao hôm nay · TypeScript · AI · Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove…"
-      },
-      {
-       "title": "soxoj/maigret",
-       "url": "https://github.com/soxoj/maigret",
-       "meta": "+152 sao hôm nay · Python · 🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
-      },
-      {
-       "title": "hatchet-dev/hatchet",
-       "url": "https://github.com/hatchet-dev/hatchet",
-       "meta": "+35 sao hôm nay · Go · AI · 🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "firecrawl/firecrawl (+1.189 sao hôm nay · TypeScript · AI, thư viện · Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.) - https://github.com/firecrawl/firecrawl",
-    "opendatalab/MinerU (+968 sao hôm nay · Python · AI · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.) - https://github.com/opendatalab/MinerU",
-    "bytedance/deer-flow (+376 sao hôm nay · Python · An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message…) - https://github.com/bytedance/deer-flow",
-    "shinyobjectz/raea (+318 sao hôm nay · TypeScript · AI · Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU…) - https://github.com/shinyobjectz/raea",
-    "OpenBMB/MiniCPM-o (+213 sao hôm nay · Python · See, listen, and speak while thinking and acting.) - https://github.com/OpenBMB/MiniCPM-o",
-    "KeygraphHQ/shannon (+207 sao hôm nay · TypeScript · AI · Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove…) - https://github.com/KeygraphHQ/shannon",
-    "soxoj/maigret (+152 sao hôm nay · Python · 🕵️‍♂️ Collect a dossier on a person by username from 30K websites) - https://github.com/soxoj/maigret",
-    "hatchet-dev/hatchet (+35 sao hôm nay · Go · AI · 🪓 An orchestration engine for background tasks, AI agents, and durable workflows) - https://github.com/hatchet-dev/hatchet"
-   ],
-   "empty_text": "Không có repo mới đang lên."
+   "hidden": false
   },
   {
    "id": "apps-free",
@@ -6721,8 +6482,8 @@
    "icon": "📲",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-01 18:38",
-   "note": null,
+   "as_of": "2027-01-02 02:26",
+   "note": "và 7 tin khác",
    "link": [
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
@@ -6733,65 +6494,79 @@
      "image_width": 40,
      "items": [
       {
+       "title": "Cameramel: Video Selfie Camera",
+       "url": "https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
+       "meta": "FREE · Photo & Video",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6852452462.jpg"
+      },
+      {
+       "title": "& Brooklyn: StandBy Widget",
+       "url": "https://apps.apple.com/us/app/brooklyn-standby-widget/id6839957469?uo=4",
+       "meta": "FREE+ · Lifestyle · 5.0★ (7)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6839957469.jpg"
+      },
+      {
+       "title": "Songturn: Sheet Music Reader",
+       "url": "https://apps.apple.com/us/app/songturn-sheet-music-reader/id6838434495?uo=4",
+       "meta": "FREE+ · Music · 4.8★ (8)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6838434495.jpg"
+      },
+      {
+       "title": "Grumbly: Fasting Timer",
+       "url": "https://apps.apple.com/us/app/grumbly-fasting-timer/id6841515900?uo=4",
+       "meta": "FREE+ · Health & Fitness · 4.8★ (6)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6841515900.jpg"
+      },
+      {
+       "title": "Mohla: Screen Time & Focus",
+       "url": "https://apps.apple.com/us/app/mohla-screen-time-focus/id6823827781?uo=4",
+       "meta": "FREE+ · Productivity · 4.3★ (49)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6823827781.jpg"
+      },
+      {
+       "title": "Dig Deeper: Screen Time Game",
+       "url": "https://apps.apple.com/us/app/dig-deeper-screen-time-game/id6836367453?uo=4",
+       "meta": "FREE+ · Productivity · 4.9★ (17)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6836367453.jpg"
+      },
+      {
+       "title": "Jingle+",
+       "url": "https://apps.apple.com/us/app/jingle/id737479996?uo=4",
+       "meta": "FREE · Music · 4.5★ (350)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/737479996.jpg"
+      },
+      {
+       "title": "Tipease",
+       "url": "https://apps.apple.com/us/app/tipease/id1315337618?uo=4",
+       "meta": "FREE · Utilities · 4.3★ (14)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1315337618.jpg"
+      },
+      {
+       "title": "Backgammon HD",
+       "url": "https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4",
+       "meta": "FREE · Games · 4.6★ (3,076)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/363949050.jpg"
+      },
+      {
        "title": "Spotter Tools Pro: Storm Radar",
        "url": "https://apps.apple.com/us/app/spotter-tools-pro-storm-radar/id6775985245?uo=4",
        "meta": "FREE+ · Weather · 5.0★ (10)",
        "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6775985245.jpg"
-      },
-      {
-       "title": "Car Crash Simulator Extreme",
-       "url": "https://apps.apple.com/us/app/car-crash-simulator-extreme/id6463210260?uo=4",
-       "meta": "FREE · Games · 4.3★ (216)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6463210260.jpg"
-      },
-      {
-       "title": "Mango 5Star",
-       "url": "https://apps.apple.com/us/app/mango-5star/id1473088658?uo=4",
-       "meta": "FREE+ · Developer Tools · 4.7★ (14)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1473088658.jpg"
-      },
-      {
-       "title": "iComics",
-       "url": "https://apps.apple.com/us/app/icomics/id493845493?uo=4",
-       "meta": "FREE+ · Entertainment · 4.8★ (3,335)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/493845493.jpg"
-      },
-      {
-       "title": "punti+ chores tasks & rewards",
-       "url": "https://apps.apple.com/us/app/punti-chores-tasks-rewards/id1441199873?uo=4",
-       "meta": "FREE · Education · 4.6★ (19)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1441199873.jpg"
-      },
-      {
-       "title": "FlinkGolf - Scorecard",
-       "url": "https://apps.apple.com/us/app/flinkgolf-scorecard/id1406552192?uo=4",
-       "meta": "FREE+ · Sports · 3.7★ (15)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1406552192.jpg"
-      },
-      {
-       "title": "Ultimate Car Audio App",
-       "url": "https://apps.apple.com/us/app/ultimate-car-audio-app/id1052058556?uo=4",
-       "meta": "FREE · Utilities · 4.3★ (92)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1052058556.jpg"
-      },
-      {
-       "title": "Schumann Resonance",
-       "url": "https://apps.apple.com/us/app/schumann-resonance/id1462584573?uo=4",
-       "meta": "FREE · Health & Fitness · 4.5★ (259)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1462584573.jpg"
       }
      ]
     }
    ],
    "text": [
-    "Spotter Tools Pro: Storm Radar (FREE+ · Weather · 5.0★ (10)) - https://apps.apple.com/us/app/spotter-tools-pro-storm-radar/id6775985245?uo=4",
-    "Car Crash Simulator Extreme (FREE · Games · 4.3★ (216)) - https://apps.apple.com/us/app/car-crash-simulator-extreme/id6463210260?uo=4",
-    "Mango 5Star (FREE+ · Developer Tools · 4.7★ (14)) - https://apps.apple.com/us/app/mango-5star/id1473088658?uo=4",
-    "iComics (FREE+ · Entertainment · 4.8★ (3,335)) - https://apps.apple.com/us/app/icomics/id493845493?uo=4",
-    "punti+ chores tasks & rewards (FREE · Education · 4.6★ (19)) - https://apps.apple.com/us/app/punti-chores-tasks-rewards/id1441199873?uo=4",
-    "FlinkGolf - Scorecard (FREE+ · Sports · 3.7★ (15)) - https://apps.apple.com/us/app/flinkgolf-scorecard/id1406552192?uo=4",
-    "Ultimate Car Audio App (FREE · Utilities · 4.3★ (92)) - https://apps.apple.com/us/app/ultimate-car-audio-app/id1052058556?uo=4",
-    "Schumann Resonance (FREE · Health & Fitness · 4.5★ (259)) - https://apps.apple.com/us/app/schumann-resonance/id1462584573?uo=4"
+    "Cameramel: Video Selfie Camera (FREE · Photo & Video) - https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
+    "& Brooklyn: StandBy Widget (FREE+ · Lifestyle · 5.0★ (7)) - https://apps.apple.com/us/app/brooklyn-standby-widget/id6839957469?uo=4",
+    "Songturn: Sheet Music Reader (FREE+ · Music · 4.8★ (8)) - https://apps.apple.com/us/app/songturn-sheet-music-reader/id6838434495?uo=4",
+    "Grumbly: Fasting Timer (FREE+ · Health & Fitness · 4.8★ (6)) - https://apps.apple.com/us/app/grumbly-fasting-timer/id6841515900?uo=4",
+    "Mohla: Screen Time & Focus (FREE+ · Productivity · 4.3★ (49)) - https://apps.apple.com/us/app/mohla-screen-time-focus/id6823827781?uo=4",
+    "Dig Deeper: Screen Time Game (FREE+ · Productivity · 4.9★ (17)) - https://apps.apple.com/us/app/dig-deeper-screen-time-game/id6836367453?uo=4",
+    "Jingle+ (FREE · Music · 4.5★ (350)) - https://apps.apple.com/us/app/jingle/id737479996?uo=4",
+    "Tipease (FREE · Utilities · 4.3★ (14)) - https://apps.apple.com/us/app/tipease/id1315337618?uo=4",
+    "Backgammon HD (FREE · Games · 4.6★ (3,076)) - https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4",
+    "Spotter Tools Pro: Storm Radar (FREE+ · Weather · 5.0★ (10)) - https://apps.apple.com/us/app/spotter-tools-pro-storm-radar/id6775985245?uo=4"
    ],
    "empty_text": "Không có app mới miễn phí."
   },
@@ -6799,88 +6574,10 @@
    "id": "memes",
    "title": "Meme 9GAG",
    "icon": "😂",
-   "ok": true,
+   "ok": false,
+   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:20",
    "digest": true,
-   "as_of": "2027-01-01 09:20",
-   "note": null,
-   "link": [
-    "Xem thêm trên 9GAG",
-    "https://9gag.com/hot"
-   ],
-   "blocks": [
-    {
-     "type": "cards",
-     "image_width": 140,
-     "items": [
-      {
-       "title": "Parenting struggles are real",
-       "url": "http://9gag.com/gag/ayq5rYV",
-       "meta": "3,052 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/photo_01_3052_Parenting_struggles_are_real.jpg"
-      },
-      {
-       "title": "Kids in the 80s",
-       "url": "http://9gag.com/gag/axWNKdL",
-       "meta": "2,934 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/photo_02_2934_Kids_in_the_80s.jpg"
-      },
-      {
-       "title": "'GREED'",
-       "url": "http://9gag.com/gag/a8AW9G1",
-       "meta": "2,821 upvotes",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/photo_03_2821_GREED.jpg"
-      },
-      {
-       "title": "Scene from the new Netflix adaptation of Harry Potter",
-       "url": "http://9gag.com/gag/aPxvLQG",
-       "meta": "4,993 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/video_01_4993_Scene_from_the_new_Netflix_adaptation_of_Harry_Pot.gif"
-      },
-      {
-       "title": "Spicy",
-       "url": "http://9gag.com/gag/agQybog",
-       "meta": "4,141 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/video_02_4141_Spicy.gif"
-      },
-      {
-       "title": "I don’t know where it flew in from",
-       "url": "http://9gag.com/gag/aGL9vrX",
-       "meta": "3,001 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/video_03_3001_I_don_t_know_where_it_flew_in_from.gif"
-      },
-      {
-       "title": "How you doing? I'm holding on :",
-       "url": "http://9gag.com/gag/az5bwoq",
-       "meta": "1,382 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/gif_01_1382_How_you_doing_I_m_holding_on.gif"
-      },
-      {
-       "title": "Ozempet",
-       "url": "http://9gag.com/gag/anOYZjb",
-       "meta": "1,032 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/gif_02_1032_Ozempet.gif"
-      },
-      {
-       "title": "\"Religion of peace\" has everyone running for their lives...",
-       "url": "http://9gag.com/gag/aMd1576",
-       "meta": "313 upvotes · GIF",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53074752397/gif_03_313_Religion_of_peace_has_everyone_running_for_their_l.gif"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "Parenting struggles are real (3,052 upvotes) - http://9gag.com/gag/ayq5rYV",
-    "Kids in the 80s (2,934 upvotes) - http://9gag.com/gag/axWNKdL",
-    "'GREED' (2,821 upvotes) - http://9gag.com/gag/a8AW9G1",
-    "Scene from the new Netflix adaptation of Harry Potter (4,993 upvotes · GIF) - http://9gag.com/gag/aPxvLQG",
-    "Spicy (4,141 upvotes · GIF) - http://9gag.com/gag/agQybog",
-    "I don’t know where it flew in from (3,001 upvotes · GIF) - http://9gag.com/gag/aGL9vrX",
-    "How you doing? I'm holding on : (1,382 upvotes · GIF) - http://9gag.com/gag/az5bwoq",
-    "Ozempet (1,032 upvotes · GIF) - http://9gag.com/gag/anOYZjb",
-    "\"Religion of peace\" has everyone running for their lives... (313 upvotes · GIF) - http://9gag.com/gag/aMd1576"
-   ],
-   "empty_text": "Không có meme mới."
+   "hidden": false
   }
  ]
 }
