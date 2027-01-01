@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:53:46+00:00",
+ "generated_at": "2027-01-01T09:30:27+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -98,9 +98,9 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53072636753"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53118880231"
        ],
-       4,
+       5,
        0,
        "bình thường"
       ],
@@ -187,7 +187,7 @@
     "phone-tablet-price-emailer: bình thường (0/5 lỗi)",
     "vn-stock-price-emailer: bình thường (0/7 lỗi)",
     "interest-rate-emailer: bình thường (0/4 lỗi)",
-    "currency-rate-emailer: bình thường (0/4 lỗi)",
+    "currency-rate-emailer: bình thường (0/5 lỗi)",
     "fuel-price-emailer: bình thường (0/3 lỗi)",
     "air-quality-emailer: bình thường (0/18 lỗi)",
     "9gag-meme-emailer: bình thường (0/13 lỗi)",
@@ -1429,7 +1429,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2027-01-01 08:58",
+   "as_of": "2027-01-01 16:23",
    "blocks": [
     {
      "type": "tiles",
