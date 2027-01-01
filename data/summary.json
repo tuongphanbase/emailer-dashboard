@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:33:25+00:00",
+ "generated_at": "2027-01-01T08:05:52+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -116,9 +116,9 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53104704868"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53108058346"
        ],
-       15,
+       16,
        0,
        "bình thường"
       ],
@@ -189,7 +189,7 @@
     "interest-rate-emailer: bình thường (0/4 lỗi)",
     "currency-rate-emailer: bình thường (0/4 lỗi)",
     "fuel-price-emailer: bình thường (0/3 lỗi)",
-    "air-quality-emailer: bình thường (0/15 lỗi)",
+    "air-quality-emailer: bình thường (0/16 lỗi)",
     "9gag-meme-emailer: bình thường (0/13 lỗi)",
     "reddit-top-post-emailer: bình thường (0/11 lỗi)",
     "nong-lich-emailer: bình thường (0/6 lỗi)",
