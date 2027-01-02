@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:49:29+00:00",
+ "generated_at": "2027-01-02T05:52:49+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -44,7 +44,7 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53213935652"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53242839178"
        ],
        6,
        0,
@@ -53,9 +53,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53174390696"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53219231202"
        ],
-       11,
+       12,
        0,
        "bình thường"
       ],
@@ -64,14 +64,14 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53216258303"
        ],
-       13,
+       11,
        0,
        "bình thường"
       ],
       [
        [
         "phone-tablet-price-emailer",
-        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53180964761"
+        "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53238685777"
        ],
        9,
        0,
@@ -80,7 +80,7 @@
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53210342020"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
        ],
        8,
        0,
@@ -89,7 +89,7 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53177298459"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53219769063"
        ],
        8,
        0,
@@ -98,7 +98,7 @@
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53213058722"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53242676004"
        ],
        8,
        0,
@@ -107,16 +107,16 @@
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53180110224"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53252618835"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53112488346"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53243525554"
        ],
        20,
        0,
@@ -125,7 +125,7 @@
       [
        [
         "9gag-meme-emailer",
-        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53098786718"
+        "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53255247926"
        ],
        14,
        0,
@@ -134,16 +134,16 @@
       [
        [
         "reddit-top-post-emailer",
-        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/53097043737"
+        "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/53253573653"
        ],
-       14,
+       16,
        0,
        "bình thường"
       ],
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53101375005"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53242935359"
        ],
        7,
        0,
@@ -152,7 +152,7 @@
       [
        [
         "ca-dao",
-        "https://github.com/tuongphanbase/ca-dao/actions/runs/53101498922"
+        "https://github.com/tuongphanbase/ca-dao/actions/runs/53243204662"
        ],
        7,
        0,
@@ -161,7 +161,7 @@
       [
        [
         "am-lich",
-        "https://github.com/tuongphanbase/am-lich/actions/runs/53101546612"
+        "https://github.com/tuongphanbase/am-lich/actions/runs/53243211720"
        ],
        8,
        0,
@@ -182,16 +182,16 @@
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/6 lỗi)",
     "gold-price-emailer: bình thường (0/6 lỗi)",
-    "tech-price-mailer: bình thường (0/11 lỗi)",
-    "house-price-emailer: bình thường (0/13 lỗi)",
+    "tech-price-mailer: bình thường (0/12 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
     "vn-stock-price-emailer: bình thường (0/8 lỗi)",
     "interest-rate-emailer: bình thường (0/8 lỗi)",
     "currency-rate-emailer: bình thường (0/8 lỗi)",
-    "fuel-price-emailer: bình thường (0/6 lỗi)",
+    "fuel-price-emailer: bình thường (0/7 lỗi)",
     "air-quality-emailer: bình thường (0/20 lỗi)",
     "9gag-meme-emailer: bình thường (0/14 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/14 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/16 lỗi)",
     "nong-lich-emailer: bình thường (0/7 lỗi)",
     "ca-dao: bình thường (0/7 lỗi)",
     "am-lich: bình thường (0/8 lỗi)",
@@ -202,28 +202,135 @@
    "id": "nong-lich",
    "title": "Nông lịch hôm nay",
    "icon": "🌾",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:24",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:24",
+   "note": "Thời tiết: Open-Meteo",
+   "link": null,
+   "blocks": [
+    {
+     "type": "lines",
+     "heading": "Thứ bảy, 2/1/2027",
+     "lines": [
+      "Âm lịch: 25 tháng Mười một năm Bính Ngọ",
+      "Ngày Tân Tỵ, tháng Canh Tý, năm Bính Ngọ"
+     ]
+    },
+    {
+     "type": "lines",
+     "heading": "Tiết khí",
+     "lines": [
+      "Đông chí (từ 22/12, ngày thứ 12). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
+      "Tiết sau: Tiểu hàn ngày 5/1 (còn 3 ngày). Bắt đầu những đợt rét đậm."
+     ]
+    },
+    {
+     "type": "lines",
+     "heading": "Thời tiết Hà Nội",
+     "lines": [
+      "Hôm nay: Nhiều mây, âm u, 15–17°C, khả năng mưa 0%",
+      "Lúc 09:15: 16°C (cảm giác 14°C), độ ẩm 52%",
+      "Gió tới 14 km/h, UV 4.35, mặt trời mọc 06:33, lặn 17:26",
+      "- Sáng và tối trời lạnh, nhớ mang áo ấm.",
+      "Ngày mai 3/1: Nhiều mây, âm u, 13–18°C, khả năng mưa 0%",
+      "Thứ hai 4/1: Mưa phùn nhẹ, 12–20°C, khả năng mưa 57%, 0.8 mm"
+     ]
+    },
+    {
+     "type": "lines",
+     "heading": "7 ngày tới",
+     "lines": [
+      "8/1 (mùng 1 tháng Chạp): Mùng một tháng Chạp"
+     ]
+    }
+   ],
+   "text": [
+    "Thứ bảy, 2/1/2027: Âm lịch: 25 tháng Mười một năm Bính Ngọ",
+    "Ngày Tân Tỵ, tháng Canh Tý, năm Bính Ngọ",
+    "Tiết khí: Đông chí (từ 22/12, ngày thứ 12). Giữa mùa đông, ngày ngắn nhất và đêm dài nhất năm.",
+    "Tiết sau: Tiểu hàn ngày 5/1 (còn 3 ngày). Bắt đầu những đợt rét đậm.",
+    "Thời tiết Hà Nội: Hôm nay: Nhiều mây, âm u, 15–17°C, khả năng mưa 0%",
+    "Lúc 09:15: 16°C (cảm giác 14°C), độ ẩm 52%",
+    "Gió tới 14 km/h, UV 4.35, mặt trời mọc 06:33, lặn 17:26",
+    "Sáng và tối trời lạnh, nhớ mang áo ấm.",
+    "Ngày mai 3/1: Nhiều mây, âm u, 13–18°C, khả năng mưa 0%",
+    "Thứ hai 4/1: Mưa phùn nhẹ, 12–20°C, khả năng mưa 57%, 0.8 mm",
+    "7 ngày tới: 8/1 (mùng 1 tháng Chạp): Mùng một tháng Chạp"
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "am-lich",
    "title": "Lịch âm",
    "icon": "🌙",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:37",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:36",
+   "note": null,
+   "link": [
+    "Xem lịch âm dương",
+    "https://tuongphanbase.github.io/am-lich/"
+   ],
+   "blocks": [
+    {
+     "type": "lines",
+     "lines": [
+      "Hôm nay Thứ bảy, 2/1/2027, tức 25 tháng Mười một năm Bính Ngọ."
+     ]
+    },
+    {
+     "type": "lines",
+     "heading": "30 ngày tới",
+     "lines": [
+      "8/1: Mùng một tháng Chạp",
+      "22/1: Rằm tháng Chạp",
+      "30/1: Ông Công Ông Táo về trời"
+     ]
+    }
+   ],
+   "text": [
+    "Hôm nay Thứ bảy, 2/1/2027, tức 25 tháng Mười một năm Bính Ngọ.",
+    "8/1: Mùng một tháng Chạp",
+    "22/1: Rằm tháng Chạp",
+    "30/1: Ông Công Ông Táo về trời"
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "ca-dao",
    "title": "Ca dao hôm nay",
    "icon": "📜",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:35",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:33",
+   "note": null,
+   "link": [
+    "Chơi đoán vế sau",
+    "https://tuongphanbase.github.io/ca-dao/doan.html?id=cd144"
+   ],
+   "blocks": [
+    {
+     "type": "lines",
+     "size": "large",
+     "lines": [
+      "Làm trai cho đáng nên trai\nXuống đông đông tĩnh, lên đoài đoài yên."
+     ]
+    },
+    {
+     "type": "lines",
+     "lines": [
+      "Ca dao · Đạo đức, cách sống",
+      "Nghĩa: Người con trai phải làm được việc lớn, đi đâu yên đó."
+     ]
+    }
+   ],
+   "text": [
+    "Làm trai cho đáng nên trai",
+    "Xuống đông đông tĩnh, lên đoài đoài yên.",
+    "Ca dao · Đạo đức, cách sống",
+    "Nghĩa: Người con trai phải làm được việc lớn, đi đâu yên đó."
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "gold",
@@ -582,7 +689,7 @@
         ],
         [
          "2027-01-02",
-         133100000
+         133500000
         ]
        ]
       },
@@ -1306,8 +1413,8 @@
      "rows": [
       [
        "SJC",
-       133100000,
-       0.0
+       133500000,
+       0.3
       ],
       [
        "PNJ",
@@ -1323,7 +1430,7 @@
     }
    ],
    "text": [
-    "SJC: 133.100.000 đ",
+    "SJC: 133.500.000 đ",
     "PNJ: 133.100.000 đ",
     "DOJI: 133.100.000 đ"
    ]
@@ -1333,7 +1440,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2027-01-02 06:00",
+   "as_of": "2027-01-02 10:34",
    "blocks": [
     {
      "type": "tiles",
@@ -1341,8 +1448,8 @@
      "items": [
       {
        "label": "USD",
-       "value": 26007.24,
-       "change_pct": 0.23,
+       "value": 25986.9,
+       "change_pct": -0.08,
        "period": "24h",
        "points": [
         [
@@ -1683,14 +1790,14 @@
         ],
         [
          "2027-01-02",
-         26007.24
+         25986.9
         ]
        ]
       },
       {
        "label": "EUR",
-       "value": 27495.14,
-       "change_pct": -0.06,
+       "value": 27445.75,
+       "change_pct": -0.18,
        "period": "24h",
        "points": [
         [
@@ -2031,14 +2138,14 @@
         ],
         [
          "2027-01-02",
-         27495.14
+         27445.75
         ]
        ]
       },
       {
        "label": "JPY",
-       "value": 159.81,
-       "change_pct": 0.06,
+       "value": 159.61,
+       "change_pct": -0.12,
        "period": "24h",
        "points": [
         [
@@ -2379,14 +2486,14 @@
         ],
         [
          "2027-01-02",
-         159.81
+         159.61
         ]
        ]
       },
       {
        "label": "CNY",
-       "value": 3895.46,
-       "change_pct": 0.22,
+       "value": 3890.55,
+       "change_pct": -0.13,
        "period": "24h",
        "points": [
         [
@@ -2727,14 +2834,14 @@
         ],
         [
          "2027-01-02",
-         3895.46
+         3890.55
         ]
        ]
       },
       {
        "label": "KRW",
-       "value": 19.56,
-       "change_pct": 0.55,
+       "value": 19.54,
+       "change_pct": -0.09,
        "period": "24h",
        "points": [
         [
@@ -3075,14 +3182,14 @@
         ],
         [
          "2027-01-02",
-         19.56
+         19.54
         ]
        ]
       },
       {
        "label": "GBP",
-       "value": 33015.56,
-       "change_pct": 0.12,
+       "value": 32975.53,
+       "change_pct": -0.12,
        "period": "24h",
        "points": [
         [
@@ -3423,14 +3530,14 @@
         ],
         [
          "2027-01-02",
-         33015.56
+         32975.53
         ]
        ]
       },
       {
        "label": "SGD",
-       "value": 19956.14,
-       "change_pct": 0.15,
+       "value": 19938.83,
+       "change_pct": -0.09,
        "period": "24h",
        "points": [
         [
@@ -3771,14 +3878,14 @@
         ],
         [
          "2027-01-02",
-         19956.14
+         19938.83
         ]
        ]
       },
       {
        "label": "AUD",
-       "value": 16851.28,
-       "change_pct": 0.32,
+       "value": 16837.66,
+       "change_pct": -0.08,
        "period": "24h",
        "points": [
         [
@@ -4119,7 +4226,7 @@
         ],
         [
          "2027-01-02",
-         16851.28
+         16837.66
         ]
        ]
       }
@@ -4127,14 +4234,14 @@
     }
    ],
    "text": [
-    "USD: 26.007,24 (+0,23%)",
-    "EUR: 27.495,14 (-0,06%)",
-    "JPY: 159,81 (+0,06%)",
-    "CNY: 3.895,46 (+0,22%)",
-    "KRW: 19,56 (+0,55%)",
-    "GBP: 33.015,56 (+0,12%)",
-    "SGD: 19.956,14 (+0,15%)",
-    "AUD: 16.851,28 (+0,32%)"
+    "USD: 25.986,9 (-0,08%)",
+    "EUR: 27.445,75 (-0,18%)",
+    "JPY: 159,61 (-0,12%)",
+    "CNY: 3.890,55 (-0,13%)",
+    "KRW: 19,54 (-0,09%)",
+    "GBP: 32.975,53 (-0,12%)",
+    "SGD: 19.938,83 (-0,09%)",
+    "AUD: 16.837,66 (-0,08%)"
    ]
   },
   {
@@ -4882,11 +4989,6 @@
        14.29
       ],
       [
-       "LSG",
-       20900.0,
-       11.17
-      ],
-      [
        "CRE",
        4700.0,
        8.29
@@ -4900,6 +5002,11 @@
        "KLB",
        27300.0,
        -6.98
+      ],
+      [
+       "GEE",
+       54900.0,
+       -6.95
       ]
      ]
     }
@@ -5404,7 +5511,7 @@
    "title": "Giá điện thoại & máy tính bảng",
    "icon": "📱",
    "ok": true,
-   "as_of": "2027-01-01 18:34",
+   "as_of": "2027-01-02 02:59",
    "note": "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại",
    "blocks": [
     {
@@ -5440,7 +5547,7 @@
        ],
        32790000,
        "24hStore",
-       8,
+       7,
        2.5
       ],
       [
@@ -5450,18 +5557,8 @@
        ],
        39290000,
        "24hStore",
-       8,
-       -0.51
-      ],
-      [
-       [
-        "Apple iPhone 18 Pro 256GB",
-        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
-       ],
-       36290000,
-       "24hStore",
        7,
-       -0.82
+       -0.51
       ],
       [
        [
@@ -5475,23 +5572,33 @@
       ],
       [
        [
+        "Apple iPhone 18 Pro 256GB",
+        "https://24hstore.vn/iphone-18-pro/iphone-18-pro-256gb-p12562"
+       ],
+       36290000,
+       "24hStore",
+       6,
+       -0.82
+      ],
+      [
+       [
+        "Samsung Galaxy Tab A11 64GB",
+        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
+       ],
+       3506000,
+       "Hoàng Hà Mobile",
+       6,
+       1.62
+      ],
+      [
+       [
         "Apple iPhone 17 256GB",
         "https://24hstore.vn/iphone-17/iphone-17-256gb-p11591"
        ],
        26790000,
        "24hStore",
-       6,
-       1.9
-      ],
-      [
-       [
-        "Apple iPhone 17 Pro 256GB",
-        "https://24hstore.vn/iphone-17-pro/iphone-17-pro-256gb-p11588"
-       ],
-       29490000,
-       "24hStore",
        5,
-       0.0
+       1.9
       ],
       [
        [
@@ -5501,27 +5608,17 @@
        3790000,
        "Di Động Việt",
        5,
-       -2.57
-      ],
-      [
-       [
-        "Samsung Galaxy Tab A11 64GB",
-        "https://hoanghamobile.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi"
-       ],
-       3506000,
-       "Hoàng Hà Mobile",
-       5,
-       1.62
+       0.0
       ],
       [
        [
         "Xiaomi Redmi Note 17 128GB",
         "https://24hstore.vn/redmi-note-series/xiaomi-redmi-note-17-4gb-128gb-p12582"
        ],
-       4190000,
+       2800000,
        "24hStore",
        5,
-       -2.33
+       -34.73
       ],
       [
        [
@@ -5531,7 +5628,17 @@
        18762000,
        "Hoàng Hà Mobile",
        4,
-       1.47
+       1.06
+      ],
+      [
+       [
+        "Apple iPad Pro M5 11 256GB",
+        "https://hoanghamobile.com/may-tinh-bang/ipad-pro-m5-11-inch-wifi-256gb-chinh-hang-apple-viet-nam"
+       ],
+       32891000,
+       "Hoàng Hà Mobile",
+       4,
+       0.91
       ]
      ],
      "good": "down"
@@ -5540,14 +5647,14 @@
    "text": [
     "Apple iPhone 17 Pro Max 256GB: 32.790.000 (24hStore)",
     "Apple iPhone 18 Pro Max 256GB: 39.290.000 (24hStore)",
-    "Apple iPhone 18 Pro 256GB: 36.290.000 (24hStore)",
     "Apple iPhone Duo Apple 256GB: 61.990.000 (Bạch Long Mobile)",
-    "Apple iPhone 17 256GB: 26.790.000 (24hStore)",
-    "Apple iPhone 17 Pro 256GB: 29.490.000 (24hStore)",
-    "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
+    "Apple iPhone 18 Pro 256GB: 36.290.000 (24hStore)",
     "Samsung Galaxy Tab A11 64GB: 3.506.000 (Hoàng Hà Mobile)",
-    "Xiaomi Redmi Note 17 128GB: 4.190.000 (24hStore)",
-    "Apple iPad Air M4 11 128GB: 18.762.000 (Hoàng Hà Mobile)"
+    "Apple iPhone 17 256GB: 26.790.000 (24hStore)",
+    "Samsung Galaxy A08 64GB: 3.790.000 (Di Động Việt)",
+    "Xiaomi Redmi Note 17 128GB: 2.800.000 (24hStore)",
+    "Apple iPad Air M4 11 128GB: 18.762.000 (Hoàng Hà Mobile)",
+    "Apple iPad Pro M5 11 256GB: 32.891.000 (Hoàng Hà Mobile)"
    ]
   },
   {
@@ -5555,7 +5662,7 @@
    "title": "Chất lượng không khí",
    "icon": "🌫️",
    "ok": true,
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "AQI (thang US) cao nhất trong ngày, ngày mới nhất là dự báo",
    "blocks": [
     {
@@ -5564,14 +5671,10 @@
      "items": [
       {
        "label": "Hà Nội",
-       "value": 140,
+       "value": 145,
        "change_pct": null,
        "note": "Kém",
        "points": [
-        [
-         "2026-10-04",
-         80
-        ],
         [
          "2026-10-05",
          69
@@ -5927,19 +6030,19 @@
         [
          "2027-01-01",
          140
+        ],
+        [
+         "2027-01-02",
+         145
         ]
        ]
       },
       {
        "label": "TP.HCM",
-       "value": 89,
+       "value": 80,
        "change_pct": null,
        "note": "Trung bình",
        "points": [
-        [
-         "2026-10-04",
-         105
-        ],
         [
          "2026-10-05",
          172
@@ -6294,7 +6397,11 @@
         ],
         [
          "2027-01-01",
-         89
+         80
+        ],
+        [
+         "2027-01-02",
+         80
         ]
        ]
       }
@@ -6304,8 +6411,8 @@
     }
    ],
    "text": [
-    "Hà Nội: AQI 140 (Kém)",
-    "TP.HCM: AQI 89 (Trung bình)"
+    "Hà Nội: AQI 145 (Kém)",
+    "TP.HCM: AQI 80 (Trung bình)"
    ]
   },
   {
@@ -6314,7 +6421,7 @@
    "icon": "⚠️",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-02 03:53",
+   "as_of": "2027-01-02 09:43",
    "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
    "link": [
     "Bản đồ và biểu đồ",
@@ -6324,10 +6431,11 @@
     {
      "type": "lines",
      "lines": [
-      "- Rét hại ngày 04/01: Lào Cai 12,9°C, Lạng Sơn 13,0°C",
-      "- Rét đậm hôm nay: Cao Bằng 14,8°C, Lạng Sơn 13,1°C, Sơn La 14,8°C",
-      "- Rét đậm ngày mai: Lào Cai 13,6°C, Lạng Sơn 13,8°C, Sơn La 14,3°C",
-      "- Rét đậm ngày 04/01: Cao Bằng 13,6°C"
+      "- Rét hại ngày 04/01: Lạng Sơn 12,9°C",
+      "- Gió giật cấp 8 hôm nay: Phan Thiết 63 km/h",
+      "- Rét đậm hôm nay: Cao Bằng 14,9°C, Lạng Sơn 13,2°C, Sơn La 14,5°C",
+      "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 14,2°C, Sơn La 14,4°C",
+      "- Rét đậm ngày 04/01: Cao Bằng 13,8°C, Lào Cai 13,1°C"
      ]
     },
     {
@@ -6338,10 +6446,11 @@
     }
    ],
    "text": [
-    "- Rét hại ngày 04/01: Lào Cai 12,9°C, Lạng Sơn 13,0°C",
-    "- Rét đậm hôm nay: Cao Bằng 14,8°C, Lạng Sơn 13,1°C, Sơn La 14,8°C",
-    "- Rét đậm ngày mai: Lào Cai 13,6°C, Lạng Sơn 13,8°C, Sơn La 14,3°C",
-    "- Rét đậm ngày 04/01: Cao Bằng 13,6°C"
+    "- Rét hại ngày 04/01: Lạng Sơn 12,9°C",
+    "- Gió giật cấp 8 hôm nay: Phan Thiết 63 km/h",
+    "- Rét đậm hôm nay: Cao Bằng 14,9°C, Lạng Sơn 13,2°C, Sơn La 14,5°C",
+    "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 14,2°C, Sơn La 14,4°C",
+    "- Rét đậm ngày 04/01: Cao Bằng 13,8°C, Lào Cai 13,1°C"
    ],
    "empty_text": "Không có tin mới."
   },
@@ -6349,10 +6458,19 @@
    "id": "flights",
    "title": "Giá vé máy bay từ Hà Nội",
    "icon": "✈️",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:32",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:30",
+   "note": null,
+   "link": [
+    "Cách thêm khóa",
+    "https://github.com/tuongphanbase/emailer-dashboard/tree/main/flight-price#readme"
+   ],
+   "blocks": [],
+   "text": [
+    "Chưa có khóa TRAVELPAYOUTS_TOKEN nên bot chưa lấy giá vé."
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "law",
@@ -6462,19 +6580,185 @@
    "id": "hacker-news",
    "title": "Hacker News",
    "icon": "🟧",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:30",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:28",
+   "note": "và 5 tin khác",
+   "link": [
+    "Trang nhất Hacker News",
+    "https://news.ycombinator.com/"
+   ],
+   "blocks": [
+    {
+     "type": "links",
+     "items": [
+      {
+       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+       "url": "https://thelastshelf.org/",
+       "meta": "1,035 points · 230 comments · thelastshelf.org"
+      },
+      {
+       "title": "localhost has automatic subdomains",
+       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+       "meta": "893 points · 200 comments · charemza.name"
+      },
+      {
+       "title": "TRELLIS.3",
+       "url": "https://microsoft.github.io/TRELLIS.3/",
+       "meta": "700 points · 235 comments · microsoft.github.io"
+      },
+      {
+       "title": "What if the bottleneck is software demand, not supply?",
+       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+       "meta": "487 points · 461 comments · codemanship.wordpress.com"
+      },
+      {
+       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+       "meta": "436 points · 387 comments · thereader.mitpress.mit.edu"
+      },
+      {
+       "title": "Ask HN: What career will you switch to when AI replaces developers?",
+       "url": "https://news.ycombinator.com/item?id=51146328",
+       "meta": "424 points · 897 comments"
+      },
+      {
+       "title": "Tell HN: Travis CI shutting down by July 2027",
+       "url": "https://news.ycombinator.com/item?id=51150413",
+       "meta": "335 points · 90 comments"
+      },
+      {
+       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+       "meta": "335 points · 115 comments · aaddrick.com"
+      },
+      {
+       "title": "The frustrations of Show HN in the AI age",
+       "url": "https://timjansen.id/p/feed/post/21",
+       "meta": "299 points · 191 comments · timjansen.id"
+      },
+      {
+       "title": "Ask HN: What tools are you using to avoid AI lock in?",
+       "url": "https://news.ycombinator.com/item?id=51147014",
+       "meta": "290 points · 260 comments"
+      },
+      {
+       "title": "Newer Claude seems more willing to implement user tracking",
+       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+       "meta": "264 points · 95 comments · lesswrong.com"
+      },
+      {
+       "title": "Chongqing on Cyberpunk 35mm",
+       "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+       "meta": "210 points · 54 comments · shellzine.net"
+      },
+      {
+       "title": "Welp, my thesis problem is probably solved now",
+       "url": "https://juliptic.github.io/posts/2026/12/welp/",
+       "meta": "210 points · 184 comments · juliptic.github.io"
+      },
+      {
+       "title": "Public Domain Day 2027 in Literature",
+       "url": "https://standardebooks.org/blog/public-domain-day-2027",
+       "meta": "177 points · 33 comments · standardebooks.org"
+      },
+      {
+       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+       "url": "https://ooopsie.dev/",
+       "meta": "173 points · 99 comments · ooopsie.dev"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "The Last Shelf – A Project to Decentralize Anna's Archive (1,035 points · 230 comments · thelastshelf.org) - https://thelastshelf.org/",
+    "localhost has automatic subdomains (893 points · 200 comments · charemza.name) - https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "TRELLIS.3 (700 points · 235 comments · microsoft.github.io) - https://microsoft.github.io/TRELLIS.3/",
+    "What if the bottleneck is software demand, not supply? (487 points · 461 comments · codemanship.wordpress.com) - https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "Silicon Valley's obsession with AI looks a lot like religion (2024) (436 points · 387 comments · thereader.mitpress.mit.edu) - https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "Ask HN: What career will you switch to when AI replaces developers? (424 points · 897 comments) - https://news.ycombinator.com/item?id=51146328",
+    "Tell HN: Travis CI shutting down by July 2027 (335 points · 90 comments) - https://news.ycombinator.com/item?id=51150413",
+    "A toy phone sold on Amazon had a hidden program in it to check in and send texts (335 points · 115 comments · aaddrick.com) - https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "The frustrations of Show HN in the AI age (299 points · 191 comments · timjansen.id) - https://timjansen.id/p/feed/post/21",
+    "Ask HN: What tools are you using to avoid AI lock in? (290 points · 260 comments) - https://news.ycombinator.com/item?id=51147014",
+    "Newer Claude seems more willing to implement user tracking (264 points · 95 comments · lesswrong.com) - https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "Chongqing on Cyberpunk 35mm (210 points · 54 comments · shellzine.net) - https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "Welp, my thesis problem is probably solved now (210 points · 184 comments · juliptic.github.io) - https://juliptic.github.io/posts/2026/12/welp/",
+    "Public Domain Day 2027 in Literature (177 points · 33 comments · standardebooks.org) - https://standardebooks.org/blog/public-domain-day-2027",
+    "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer (173 points · 99 comments · ooopsie.dev) - https://ooopsie.dev/"
+   ],
+   "empty_text": "Không có tin mới."
   },
   {
    "id": "github-trending",
    "title": "GitHub nổi bật",
    "icon": "⭐",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:30",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:28",
+   "note": null,
+   "link": [
+    "GitHub Trending",
+    "https://github.com/trending"
+   ],
+   "blocks": [
+    {
+     "type": "links",
+     "items": [
+      {
+       "title": "DavidHDev/react-bits",
+       "url": "https://github.com/DavidHDev/react-bits",
+       "meta": "+397 sao hôm nay · JavaScript · AI, thư viện · The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built…"
+      },
+      {
+       "title": "unslothai/unsloth",
+       "url": "https://github.com/unslothai/unsloth",
+       "meta": "+200 sao hôm nay · Python · AI · Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      },
+      {
+       "title": "huggingface/speech-to-speech",
+       "url": "https://github.com/huggingface/speech-to-speech",
+       "meta": "+195 sao hôm nay · Python · AI · Build voice agents with open-source models"
+      },
+      {
+       "title": "NVIDIA/SkillEvaluator",
+       "url": "https://github.com/NVIDIA/SkillEvaluator",
+       "meta": "+177 sao hôm nay · Python · AI, thư viện · Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap…"
+      },
+      {
+       "title": "LadybirdBrowser/ladybird",
+       "url": "https://github.com/LadybirdBrowser/ladybird",
+       "meta": "+161 sao hôm nay · Rust · Truly independent web browser"
+      },
+      {
+       "title": "google/osv-scanner",
+       "url": "https://github.com/google/osv-scanner",
+       "meta": "+144 sao hôm nay · Go · bảo mật · Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+      },
+      {
+       "title": "t8y2/motty",
+       "url": "https://github.com/t8y2/motty",
+       "meta": "+124 sao hôm nay · Go · AI, ứng dụng · SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+      },
+      {
+       "title": "AlexsJones/llmfit",
+       "url": "https://github.com/AlexsJones/llmfit",
+       "meta": "+45 sao hôm nay · Rust · Hundreds of models & providers. One command to find what runs on your hardware."
+      }
+     ]
+    }
+   ],
+   "text": [
+    "DavidHDev/react-bits (+397 sao hôm nay · JavaScript · AI, thư viện · The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built…) - https://github.com/DavidHDev/react-bits",
+    "unslothai/unsloth (+200 sao hôm nay · Python · AI · Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.) - https://github.com/unslothai/unsloth",
+    "huggingface/speech-to-speech (+195 sao hôm nay · Python · AI · Build voice agents with open-source models) - https://github.com/huggingface/speech-to-speech",
+    "NVIDIA/SkillEvaluator (+177 sao hôm nay · Python · AI, thư viện · Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap…) - https://github.com/NVIDIA/SkillEvaluator",
+    "LadybirdBrowser/ladybird (+161 sao hôm nay · Rust · Truly independent web browser) - https://github.com/LadybirdBrowser/ladybird",
+    "google/osv-scanner (+144 sao hôm nay · Go · bảo mật · Vulnerability scanner written in Go which uses the data provided by https://osv.dev) - https://github.com/google/osv-scanner",
+    "t8y2/motty (+124 sao hôm nay · Go · AI, ứng dụng · SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.) - https://github.com/t8y2/motty",
+    "AlexsJones/llmfit (+45 sao hôm nay · Rust · Hundreds of models & providers. One command to find what runs on your hardware.) - https://github.com/AlexsJones/llmfit"
+   ],
+   "empty_text": "Không có repo mới đang lên."
   },
   {
    "id": "apps-free",
@@ -6482,8 +6766,8 @@
    "icon": "📲",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-02 02:26",
-   "note": "và 7 tin khác",
+   "as_of": "2027-01-02 07:52",
+   "note": "và 8 tin khác",
    "link": [
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
@@ -6493,6 +6777,12 @@
      "type": "cards",
      "image_width": 40,
      "items": [
+      {
+       "title": "Night Web Browser by Alex",
+       "url": "https://apps.apple.com/us/app/night-web-browser-by-alex/id659125750?uo=4",
+       "meta": "FREE · Utilities · 5.0★ (2)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/659125750.jpg"
+      },
       {
        "title": "Cameramel: Video Selfie Camera",
        "url": "https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
@@ -6546,17 +6836,12 @@
        "url": "https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4",
        "meta": "FREE · Games · 4.6★ (3,076)",
        "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/363949050.jpg"
-      },
-      {
-       "title": "Spotter Tools Pro: Storm Radar",
-       "url": "https://apps.apple.com/us/app/spotter-tools-pro-storm-radar/id6775985245?uo=4",
-       "meta": "FREE+ · Weather · 5.0★ (10)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6775985245.jpg"
       }
      ]
     }
    ],
    "text": [
+    "Night Web Browser by Alex (FREE · Utilities · 5.0★ (2)) - https://apps.apple.com/us/app/night-web-browser-by-alex/id659125750?uo=4",
     "Cameramel: Video Selfie Camera (FREE · Photo & Video) - https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
     "& Brooklyn: StandBy Widget (FREE+ · Lifestyle · 5.0★ (7)) - https://apps.apple.com/us/app/brooklyn-standby-widget/id6839957469?uo=4",
     "Songturn: Sheet Music Reader (FREE+ · Music · 4.8★ (8)) - https://apps.apple.com/us/app/songturn-sheet-music-reader/id6838434495?uo=4",
@@ -6565,8 +6850,7 @@
     "Dig Deeper: Screen Time Game (FREE+ · Productivity · 4.9★ (17)) - https://apps.apple.com/us/app/dig-deeper-screen-time-game/id6836367453?uo=4",
     "Jingle+ (FREE · Music · 4.5★ (350)) - https://apps.apple.com/us/app/jingle/id737479996?uo=4",
     "Tipease (FREE · Utilities · 4.3★ (14)) - https://apps.apple.com/us/app/tipease/id1315337618?uo=4",
-    "Backgammon HD (FREE · Games · 4.6★ (3,076)) - https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4",
-    "Spotter Tools Pro: Storm Radar (FREE+ · Weather · 5.0★ (10)) - https://apps.apple.com/us/app/spotter-tools-pro-storm-radar/id6775985245?uo=4"
+    "Backgammon HD (FREE · Games · 4.6★ (3,076)) - https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4"
    ],
    "empty_text": "Không có app mới miễn phí."
   },
@@ -6574,10 +6858,88 @@
    "id": "memes",
    "title": "Meme 9GAG",
    "icon": "😂",
-   "ok": false,
-   "reason": "chưa có bản mới, bản gần nhất lúc 2027-01-01 09:20",
+   "ok": true,
    "digest": true,
-   "hidden": false
+   "as_of": "2027-01-02 09:22",
+   "note": null,
+   "link": [
+    "Xem thêm trên 9GAG",
+    "https://9gag.com/hot"
+   ],
+   "blocks": [
+    {
+     "type": "cards",
+     "image_width": 140,
+     "items": [
+      {
+       "title": "Can't agree more",
+       "url": "http://9gag.com/gag/aLLK59A",
+       "meta": "3,610 upvotes",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/photo_01_3610_Can_t_agree_more.jpg"
+      },
+      {
+       "title": "Yep",
+       "url": "http://9gag.com/gag/aXLbOM2",
+       "meta": "3,593 upvotes",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/photo_02_3593_Yep.jpg"
+      },
+      {
+       "title": "Always good to have a backup for celebrations",
+       "url": "http://9gag.com/gag/ap1qwmp",
+       "meta": "3,407 upvotes",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/photo_03_3407_Always_good_to_have_a_backup_for_celebrations.jpg"
+      },
+      {
+       "title": "Anything",
+       "url": "http://9gag.com/gag/aK1z59N",
+       "meta": "3,785 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/video_01_3785_Anything.gif"
+      },
+      {
+       "title": "Untitled meme",
+       "url": "http://9gag.com/gag/ap1qw3E",
+       "meta": "3,548 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/video_02_3548_Untitled_meme.gif"
+      },
+      {
+       "title": "Educational",
+       "url": "http://9gag.com/gag/aRLQd8q",
+       "meta": "3,450 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/video_03_3450_Educational.gif"
+      },
+      {
+       "title": "Cuteness Overload",
+       "url": "http://9gag.com/gag/axWNw9n",
+       "meta": "1,986 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/gif_01_1986_Cuteness_Overload.gif"
+      },
+      {
+       "title": "Hny",
+       "url": "http://9gag.com/gag/a17A6VY",
+       "meta": "644 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/gif_02_644_Hny.gif"
+      },
+      {
+       "title": "You ok guys?",
+       "url": "http://9gag.com/gag/abe58rB",
+       "meta": "314 upvotes · GIF",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/9gag-meme-emailer/meme-assets/previews/53234822646/gif_03_314_You_ok_guys.gif"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "Can't agree more (3,610 upvotes) - http://9gag.com/gag/aLLK59A",
+    "Yep (3,593 upvotes) - http://9gag.com/gag/aXLbOM2",
+    "Always good to have a backup for celebrations (3,407 upvotes) - http://9gag.com/gag/ap1qwmp",
+    "Anything (3,785 upvotes · GIF) - http://9gag.com/gag/aK1z59N",
+    "Untitled meme (3,548 upvotes · GIF) - http://9gag.com/gag/ap1qw3E",
+    "Educational (3,450 upvotes · GIF) - http://9gag.com/gag/aRLQd8q",
+    "Cuteness Overload (1,986 upvotes · GIF) - http://9gag.com/gag/axWNw9n",
+    "Hny (644 upvotes · GIF) - http://9gag.com/gag/a17A6VY",
+    "You ok guys? (314 upvotes · GIF) - http://9gag.com/gag/abe58rB"
+   ],
+   "empty_text": "Không có meme mới."
   }
  ]
 }
