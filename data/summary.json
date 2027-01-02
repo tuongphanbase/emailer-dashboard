@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:55:45+00:00",
+ "generated_at": "2027-01-02T16:23:01+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -35,9 +35,9 @@
       [
        [
         "gold-price-emailer",
-        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53242839178"
+        "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53288064680"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -46,16 +46,16 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53262504641"
        ],
-       12,
+       10,
        0,
        "bình thường"
       ],
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53256482570"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53303855428"
        ],
-       11,
+       13,
        0,
        "bình thường"
       ],
@@ -64,14 +64,14 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53238685777"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
       [
        [
         "vn-stock-price-emailer",
-        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
+        "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53281600637"
        ],
        5,
        0,
@@ -80,27 +80,27 @@
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53256717890"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53303410833"
        ],
-       9,
+       5,
        0,
        "bình thường"
       ],
       [
        [
         "currency-rate-emailer",
-        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53242676004"
+        "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53287774925"
        ],
-       8,
+       7,
        0,
        "bình thường"
       ],
       [
        [
         "fuel-price-emailer",
-        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53252618835"
+        "https://github.com/tuongphanbase/fuel-price-emailer/actions/runs/53297766694"
        ],
-       7,
+       4,
        0,
        "bình thường"
       ],
@@ -109,16 +109,16 @@
         "air-quality-emailer",
         "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53267946983"
        ],
-       18,
+       16,
        0,
        "bình thường"
       ],
       [
        [
         "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53266293404"
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53312563514"
        ],
-       7,
+       5,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53255247926"
        ],
-       12,
+       11,
        0,
        "bình thường"
       ],
@@ -136,7 +136,7 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/53253573653"
        ],
-       14,
+       11,
        0,
        "bình thường"
       ],
@@ -145,7 +145,7 @@
         "nong-lich-emailer",
         "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53256614153"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -154,7 +154,7 @@
         "ca-dao",
         "https://github.com/tuongphanbase/ca-dao/actions/runs/53256706911"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -163,7 +163,7 @@
         "am-lich",
         "https://github.com/tuongphanbase/am-lich/actions/runs/53256762444"
        ],
-       8,
+       6,
        0,
        "bình thường"
       ],
@@ -172,7 +172,7 @@
         "law-news-emailer",
         "https://github.com/tuongphanbase/law-news-emailer/actions/runs/52470473506"
        ],
-       1,
+       0,
        0,
        "bình thường (chạy mỗi tuần, lần gần nhất 14:10 29/12)"
       ]
@@ -180,22 +180,22 @@
     }
    ],
    "text": [
-    "gold-price-emailer: bình thường (0/6 lỗi)",
-    "tech-price-mailer: bình thường (0/12 lỗi)",
-    "house-price-emailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
+    "gold-price-emailer: bình thường (0/5 lỗi)",
+    "tech-price-mailer: bình thường (0/10 lỗi)",
+    "house-price-emailer: bình thường (0/13 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/8 lỗi)",
     "vn-stock-price-emailer: bình thường (0/5 lỗi)",
-    "interest-rate-emailer: bình thường (0/9 lỗi)",
-    "currency-rate-emailer: bình thường (0/8 lỗi)",
-    "fuel-price-emailer: bình thường (0/7 lỗi)",
-    "air-quality-emailer: bình thường (0/18 lỗi)",
-    "apps-gone-free-emailer: bình thường (0/7 lỗi)",
-    "9gag-meme-emailer: bình thường (0/12 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/14 lỗi)",
-    "nong-lich-emailer: bình thường (0/7 lỗi)",
-    "ca-dao: bình thường (0/7 lỗi)",
-    "am-lich: bình thường (0/8 lỗi)",
-    "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 14:10 29/12) (0/1 lỗi)"
+    "interest-rate-emailer: bình thường (0/5 lỗi)",
+    "currency-rate-emailer: bình thường (0/7 lỗi)",
+    "fuel-price-emailer: bình thường (0/4 lỗi)",
+    "air-quality-emailer: bình thường (0/16 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/5 lỗi)",
+    "9gag-meme-emailer: bình thường (0/11 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/11 lỗi)",
+    "nong-lich-emailer: bình thường (0/6 lỗi)",
+    "ca-dao: bình thường (0/6 lỗi)",
+    "am-lich: bình thường (0/6 lỗi)",
+    "law-news-emailer: bình thường (chạy mỗi tuần, lần gần nhất 14:10 29/12) (0/0 lỗi)"
    ]
   },
   {
@@ -1440,7 +1440,7 @@
    "title": "Tỷ giá",
    "icon": "💱",
    "ok": true,
-   "as_of": "2027-01-02 10:34",
+   "as_of": "2027-01-02 17:58",
    "blocks": [
     {
      "type": "tiles",
@@ -5062,11 +5062,6 @@
        5.4
       ],
       [
-       "MB Bank",
-       6.3,
-       6.2
-      ],
-      [
        "Techcombank",
        6.25,
        6.25
@@ -5085,6 +5080,11 @@
        "VietinBank",
        5.4,
        5.4
+      ],
+      [
+       "HDBank",
+       5.3,
+       5.2
       ]
      ]
     },
@@ -5133,9 +5133,9 @@
     "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
-    "MB Bank: 6,3%",
     "Techcombank: 6,25%",
-    "TPBank: 5,5%"
+    "TPBank: 5,5%",
+    "Vietcombank: 5,4%"
    ]
   },
   {
@@ -6421,7 +6421,7 @@
    "icon": "⚠️",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-02 09:43",
+   "as_of": "2027-01-02 18:34",
    "note": "Cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức của Trung tâm Dự báo KTTV quốc gia.",
    "link": [
     "Bản đồ và biểu đồ",
@@ -6432,10 +6432,10 @@
      "type": "lines",
      "lines": [
       "- Rét hại ngày 04/01: Lạng Sơn 12,9°C",
-      "- Gió giật cấp 8 hôm nay: Phan Thiết 63 km/h",
-      "- Rét đậm hôm nay: Cao Bằng 14,9°C, Lạng Sơn 13,2°C, Sơn La 14,5°C",
-      "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 14,2°C, Sơn La 14,4°C",
-      "- Rét đậm ngày 04/01: Cao Bằng 13,8°C, Lào Cai 13,1°C"
+      "- Gió giật cấp 8 hôm nay: Phan Thiết 66 km/h",
+      "- Rét đậm hôm nay: Cao Bằng 15,0°C, Lạng Sơn 13,3°C, Sơn La 14,8°C",
+      "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 13,4°C, Sơn La 14,8°C",
+      "- Rét đậm ngày 04/01: Cao Bằng 13,7°C, Lào Cai 13,3°C"
      ]
     },
     {
@@ -6447,10 +6447,10 @@
    ],
    "text": [
     "- Rét hại ngày 04/01: Lạng Sơn 12,9°C",
-    "- Gió giật cấp 8 hôm nay: Phan Thiết 63 km/h",
-    "- Rét đậm hôm nay: Cao Bằng 14,9°C, Lạng Sơn 13,2°C, Sơn La 14,5°C",
-    "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 14,2°C, Sơn La 14,4°C",
-    "- Rét đậm ngày 04/01: Cao Bằng 13,8°C, Lào Cai 13,1°C"
+    "- Gió giật cấp 8 hôm nay: Phan Thiết 66 km/h",
+    "- Rét đậm hôm nay: Cao Bằng 15,0°C, Lạng Sơn 13,3°C, Sơn La 14,8°C",
+    "- Rét đậm ngày mai: Lào Cai 13,9°C, Lạng Sơn 13,4°C, Sơn La 14,8°C",
+    "- Rét đậm ngày 04/01: Cao Bằng 13,7°C, Lào Cai 13,3°C"
    ],
    "empty_text": "Không có tin mới."
   },
@@ -6487,14 +6487,27 @@
    "icon": "🏠",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-02 00:22",
+   "as_of": "2027-01-02 20:32",
    "note": null,
    "link": [
     "Xem đầy đủ, có ảnh",
     "https://tuongphanbase.github.io/house-price-emailer/"
    ],
-   "blocks": [],
-   "text": [],
+   "blocks": [
+    {
+     "type": "links",
+     "items": [
+      {
+       "title": "Tôi cần bán đất Bạch Mai, HBT giá 5 tỷ, 20m2, SĐCC",
+       "url": "https://mogi.vn/quan-hai-ba-trung/mua-nha-hem-ngo/toi-can-ban-dat-bach-mai-hbt-gia-5-ty-20m2-sdcc-id22745632",
+       "meta": "Nhà · Quận Hai Bà Trưng · 20 m² · 5 tỷ"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "Tôi cần bán đất Bạch Mai, HBT giá 5 tỷ, 20m2, SĐCC (Nhà · Quận Hai Bà Trưng · 20 m² · 5 tỷ) - https://mogi.vn/quan-hai-ba-trung/mua-nha-hem-ngo/toi-can-ban-dat-bach-mai-hbt-gia-5-ty-20m2-sdcc-id22745632"
+   ],
    "empty_text": "Không có tin đăng mới."
   },
   {
@@ -6687,14 +6700,78 @@
    "icon": "📲",
    "ok": true,
    "digest": true,
-   "as_of": "2027-01-02 07:52",
+   "as_of": "2027-01-02 21:45",
    "note": null,
    "link": [
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
    ],
-   "blocks": [],
-   "text": [],
+   "blocks": [
+    {
+     "type": "cards",
+     "image_width": 40,
+     "items": [
+      {
+       "title": "Airports",
+       "url": "https://apps.apple.com/us/app/airports/id299117180?uo=4",
+       "meta": "FREE · Reference · 4.8★ (716)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/299117180.jpg"
+      },
+      {
+       "title": "Boom Landâ¢",
+       "url": "https://apps.apple.com/us/app/boom-land/id550416735?uo=4",
+       "meta": "FREE · Games · 4.1★ (29)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/550416735.jpg"
+      },
+      {
+       "title": "iScout Basketball",
+       "url": "https://apps.apple.com/us/app/iscout-basketball/id395122038?uo=4",
+       "meta": "FREE · Sports · 4.8★ (535)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/395122038.jpg"
+      },
+      {
+       "title": "Learning To Deal Blackjack",
+       "url": "https://apps.apple.com/us/app/learning-to-deal-blackjack/id927192729?uo=4",
+       "meta": "FREE · Education · 3.5★ (16)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/927192729.jpg"
+      },
+      {
+       "title": "Learning To Deal Roulette",
+       "url": "https://apps.apple.com/us/app/learning-to-deal-roulette/id961205469?uo=4",
+       "meta": "FREE · Education · 4.2★ (44)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/961205469.jpg"
+      },
+      {
+       "title": "Learning To Deal Craps",
+       "url": "https://apps.apple.com/us/app/learning-to-deal-craps/id1518870971?uo=4",
+       "meta": "FREE · Education · 3.6★ (38)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1518870971.jpg"
+      },
+      {
+       "title": "Volleyball Rotations",
+       "url": "https://apps.apple.com/us/app/volleyball-rotations/id1440107449?uo=4",
+       "meta": "FREE · Sports · 4.7★ (239)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1440107449.jpg"
+      },
+      {
+       "title": "Parkinson’s LifeKit",
+       "url": "https://apps.apple.com/us/app/parkinsons-lifekit/id1226151783?uo=4",
+       "meta": "FREE · Health & Fitness · 4.2★ (118)",
+       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1226151783.jpg"
+      }
+     ]
+    }
+   ],
+   "text": [
+    "Airports (FREE · Reference · 4.8★ (716)) - https://apps.apple.com/us/app/airports/id299117180?uo=4",
+    "Boom Landâ¢ (FREE · Games · 4.1★ (29)) - https://apps.apple.com/us/app/boom-land/id550416735?uo=4",
+    "iScout Basketball (FREE · Sports · 4.8★ (535)) - https://apps.apple.com/us/app/iscout-basketball/id395122038?uo=4",
+    "Learning To Deal Blackjack (FREE · Education · 3.5★ (16)) - https://apps.apple.com/us/app/learning-to-deal-blackjack/id927192729?uo=4",
+    "Learning To Deal Roulette (FREE · Education · 4.2★ (44)) - https://apps.apple.com/us/app/learning-to-deal-roulette/id961205469?uo=4",
+    "Learning To Deal Craps (FREE · Education · 3.6★ (38)) - https://apps.apple.com/us/app/learning-to-deal-craps/id1518870971?uo=4",
+    "Volleyball Rotations (FREE · Sports · 4.7★ (239)) - https://apps.apple.com/us/app/volleyball-rotations/id1440107449?uo=4",
+    "Parkinson’s LifeKit (FREE · Health & Fitness · 4.2★ (118)) - https://apps.apple.com/us/app/parkinsons-lifekit/id1226151783?uo=4"
+   ],
    "empty_text": "Không có app mới miễn phí."
   },
   {
