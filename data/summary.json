@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:39:54+00:00",
+ "generated_at": "2027-01-02T06:59:46+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -53,9 +53,9 @@
       [
        [
         "tech-price-mailer",
-        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53219231202"
+        "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53262504641"
        ],
-       12,
+       15,
        0,
        "bình thường"
       ],
@@ -64,7 +64,7 @@
         "house-price-emailer",
         "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53256482570"
        ],
-       12,
+       11,
        0,
        "bình thường"
       ],
@@ -73,7 +73,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53238685777"
        ],
-       9,
+       10,
        0,
        "bình thường"
       ],
@@ -82,7 +82,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
@@ -91,7 +91,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53256717890"
        ],
-       9,
+       10,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53255247926"
        ],
-       13,
+       12,
        0,
        "bình thường"
       ],
@@ -182,15 +182,15 @@
    "text": [
     "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/7 lỗi)",
     "gold-price-emailer: bình thường (0/7 lỗi)",
-    "tech-price-mailer: bình thường (0/12 lỗi)",
-    "house-price-emailer: bình thường (0/12 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/9 lỗi)",
-    "interest-rate-emailer: bình thường (0/9 lỗi)",
+    "tech-price-mailer: bình thường (0/15 lỗi)",
+    "house-price-emailer: bình thường (0/11 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/10 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/8 lỗi)",
+    "interest-rate-emailer: bình thường (0/10 lỗi)",
     "currency-rate-emailer: bình thường (0/9 lỗi)",
     "fuel-price-emailer: bình thường (0/7 lỗi)",
     "air-quality-emailer: bình thường (0/22 lỗi)",
-    "9gag-meme-emailer: bình thường (0/13 lỗi)",
+    "9gag-meme-emailer: bình thường (0/12 lỗi)",
     "reddit-top-post-emailer: bình thường (0/15 lỗi)",
     "nong-lich-emailer: bình thường (0/7 lỗi)",
     "ca-dao: bình thường (0/7 lỗi)",
