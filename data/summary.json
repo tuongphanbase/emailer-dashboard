@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:52:49+00:00",
+ "generated_at": "2027-01-02T06:39:54+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -37,7 +37,7 @@
         "apps-gone-free-emailer",
         "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53104680249"
        ],
-       6,
+       7,
        1,
        "Check sources lỗi lúc 14:06 01/01"
       ],
@@ -46,7 +46,7 @@
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53242839178"
        ],
-       6,
+       7,
        0,
        "bình thường"
       ],
@@ -62,9 +62,9 @@
       [
        [
         "house-price-emailer",
-        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53216258303"
+        "https://github.com/tuongphanbase/house-price-emailer/actions/runs/53256482570"
        ],
-       11,
+       12,
        0,
        "bình thường"
       ],
@@ -82,16 +82,16 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
        ],
-       8,
+       9,
        0,
        "bình thường"
       ],
       [
        [
         "interest-rate-emailer",
-        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53219769063"
+        "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53256717890"
        ],
-       8,
+       9,
        0,
        "bình thường"
       ],
@@ -100,7 +100,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53242676004"
        ],
-       8,
+       9,
        0,
        "bình thường"
       ],
@@ -116,9 +116,9 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53243525554"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53261253967"
        ],
-       20,
+       22,
        0,
        "bình thường"
       ],
@@ -127,7 +127,7 @@
         "9gag-meme-emailer",
         "https://github.com/tuongphanbase/9gag-meme-emailer/actions/runs/53255247926"
        ],
-       14,
+       13,
        0,
        "bình thường"
       ],
@@ -136,14 +136,14 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/53253573653"
        ],
-       16,
+       15,
        0,
        "bình thường"
       ],
       [
        [
         "nong-lich-emailer",
-        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53242935359"
+        "https://github.com/tuongphanbase/nong-lich-emailer/actions/runs/53256614153"
        ],
        7,
        0,
@@ -152,7 +152,7 @@
       [
        [
         "ca-dao",
-        "https://github.com/tuongphanbase/ca-dao/actions/runs/53243204662"
+        "https://github.com/tuongphanbase/ca-dao/actions/runs/53256706911"
        ],
        7,
        0,
@@ -161,7 +161,7 @@
       [
        [
         "am-lich",
-        "https://github.com/tuongphanbase/am-lich/actions/runs/53243211720"
+        "https://github.com/tuongphanbase/am-lich/actions/runs/53256762444"
        ],
        8,
        0,
@@ -180,18 +180,18 @@
     }
    ],
    "text": [
-    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/6 lỗi)",
-    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/7 lỗi)",
+    "gold-price-emailer: bình thường (0/7 lỗi)",
     "tech-price-mailer: bình thường (0/12 lỗi)",
-    "house-price-emailer: bình thường (0/11 lỗi)",
+    "house-price-emailer: bình thường (0/12 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/8 lỗi)",
-    "interest-rate-emailer: bình thường (0/8 lỗi)",
-    "currency-rate-emailer: bình thường (0/8 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/9 lỗi)",
+    "interest-rate-emailer: bình thường (0/9 lỗi)",
+    "currency-rate-emailer: bình thường (0/9 lỗi)",
     "fuel-price-emailer: bình thường (0/7 lỗi)",
-    "air-quality-emailer: bình thường (0/20 lỗi)",
-    "9gag-meme-emailer: bình thường (0/14 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/16 lỗi)",
+    "air-quality-emailer: bình thường (0/22 lỗi)",
+    "9gag-meme-emailer: bình thường (0/13 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/15 lỗi)",
     "nong-lich-emailer: bình thường (0/7 lỗi)",
     "ca-dao: bình thường (0/7 lỗi)",
     "am-lich: bình thường (0/8 lỗi)",
@@ -5062,6 +5062,11 @@
        5.4
       ],
       [
+       "MB Bank",
+       6.3,
+       6.2
+      ],
+      [
        "Techcombank",
        6.25,
        6.25
@@ -5080,11 +5085,6 @@
        "VietinBank",
        5.4,
        5.4
-      ],
-      [
-       "HDBank",
-       5.3,
-       5.2
       ]
      ]
     },
@@ -5133,9 +5133,9 @@
     "BIDV: 6,8%",
     "VPBank: 6,6%",
     "Sacombank: 6,5%",
+    "MB Bank: 6,3%",
     "Techcombank: 6,25%",
-    "TPBank: 5,5%",
-    "Vietcombank: 5,4%"
+    "TPBank: 5,5%"
    ]
   },
   {
@@ -6488,92 +6488,13 @@
    "ok": true,
    "digest": true,
    "as_of": "2027-01-02 00:22",
-   "note": "và 28 tin khác",
+   "note": null,
    "link": [
     "Xem đầy đủ, có ảnh",
     "https://tuongphanbase.github.io/house-price-emailer/"
    ],
-   "blocks": [
-    {
-     "type": "links",
-     "items": [
-      {
-       "title": "Căn hộ tầm tiền cực hiếm ở Hồ Tùng Mậu Cầu Giấy",
-       "url": "https://mogi.vn/quan-cau-giay/mua-can-ho-chung-cu/can-ho-tam-tien-cuc-hiem-o-ho-tung-mau-cau-giay-id22731247",
-       "meta": "Căn hộ / Chung cư · Quận Cầu Giấy · 35 m² · 1 tỷ 990 triệu"
-      },
-      {
-       "title": "Bán căn hộ chung cư mớí xây 7 tầng thang máy .Giá 2,95 tỷ",
-       "url": "https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-can-ho-chung-cu-moi-xay-7-tang-thang-may-gia-2-95-ty-id22726202",
-       "meta": "Căn hộ / Chung cư · Quận Long Biên · 64 m² · 2 tỷ 950 triệu"
-      },
-      {
-       "title": "Lumiere Masterise Cổ Loa Căn Hộ Tinh Hoa Dự Kiến Mở Bán Tuần 2 Tháng12",
-       "url": "https://mogi.vn/huyen-dong-anh/mua-can-ho-chung-cu/lumiere-masterise-co-loa-can-ho-tinh-hoa-du-kien-mo-ban-tuan-2-thang12-id22720202",
-       "meta": "Căn hộ / Chung cư · Huyện Đông Anh · 74 m² · 3 tỷ 100 triệu"
-      },
-      {
-       "title": "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu - Phạm Văn Đồng.",
-       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-pham-van-dong-id22753449",
-       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 600 triệu"
-      },
-      {
-       "title": "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu, Đường Phạm Văn Đồng.",
-       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-duong-pham-van-dong-id22754400",
-       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 50 m² · 3 tỷ 600 triệu"
-      },
-      {
-       "title": "Bán chung cư Thành phố giao lưu, Phạm văn Đồng,Tầng 10, DT 54m, giá 3,",
-       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/ban-chung-cu-thanh-pho-giao-luu-pham-van-dong-tang-10-dt-54m-gia-3-id22753128",
-       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 726 triệu"
-      },
-      {
-       "title": "Chính chủ bán căn hộ 55m² 2PN tại Thành phố Giao Lưu, giá 68Tr/m2",
-       "url": "https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/chinh-chu-ban-can-ho-55m-2pn-tai-thanh-pho-giao-luu-gia-68tr-m2-id22753267",
-       "meta": "Căn hộ / Chung cư · Quận Bắc Từ Liêm · 55 m² · 3 tỷ 750 triệu"
-      },
-      {
-       "title": "bán chung cư HOÀNG ĐẠO THÚY – 60m² – 2PN – FULL NỘI THẤT – 3,9 TỶ",
-       "url": "https://mogi.vn/quan-thanh-xuan/mua-can-ho-chung-cu/ban-chung-cu-hoang-dao-thuy-60m-2pn-full-noi-that-3-9-ty-id22731384",
-       "meta": "Căn hộ / Chung cư · Quận Thanh Xuân · 60 m² · 3 tỷ 900 triệu"
-      },
-      {
-       "title": "Chung cư Hoàng Quốc Việt, Căn 2 Ngủ, 60m, 4 tỷ, có sổ",
-       "url": "https://tuongphanbase.github.io/house-price-emailer/",
-       "meta": "Căn hộ / Chung cư · Quận Cầu Giấy · 60 m² · 4 tỷ"
-      },
-      {
-       "title": "Bán nhanh CHCC Khai Sơn City, LB giá 4.2 tỷ, 52m2, mới đẹp",
-       "url": "https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-nhanh-chcc-khai-son-city-lb-gia-4-2-ty-52m2-moi-dep-id22744746",
-       "meta": "Căn hộ / Chung cư · Quận Long Biên · 52 m² · 4 tỷ 200 triệu"
-      },
-      {
-       "title": "Giá đầu tư - Bán căn hộ 151 Nguyễn Đức Cảnh, Hoàng Mai, 70m, 2PN, 2 ba",
-       "url": "https://mogi.vn/quan-hoang-mai/mua-can-ho-chung-cu/gia-dau-tu-ban-can-ho-151-nguyen-duc-canh-hoang-mai-70m-2pn-2-ba-id22760241",
-       "meta": "Căn hộ / Chung cư · Quận Hoàng Mai · 70 m² · 4 tỷ 300 triệu"
-      },
-      {
-       "title": "Chính Chủ Bán Căn CT5 Hồng Hà Ecocity phường Yên Sở, Hà Nội",
-       "url": "https://mogi.vn/huyen-thanh-tri-ha-noi/mua-can-ho-chung-cu/chinh-chu-ban-can-ct5-hong-ha-ecocity-phuong-yen-so-ha-noi-id22732289",
-       "meta": "Căn hộ / Chung cư · Huyện Thanh Trì · 65 m² · 4 tỷ 350 triệu"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "Căn hộ tầm tiền cực hiếm ở Hồ Tùng Mậu Cầu Giấy (Căn hộ / Chung cư · Quận Cầu Giấy · 35 m² · 1 tỷ 990 triệu) - https://mogi.vn/quan-cau-giay/mua-can-ho-chung-cu/can-ho-tam-tien-cuc-hiem-o-ho-tung-mau-cau-giay-id22731247",
-    "Bán căn hộ chung cư mớí xây 7 tầng thang máy .Giá 2,95 tỷ (Căn hộ / Chung cư · Quận Long Biên · 64 m² · 2 tỷ 950 triệu) - https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-can-ho-chung-cu-moi-xay-7-tang-thang-may-gia-2-95-ty-id22726202",
-    "Lumiere Masterise Cổ Loa Căn Hộ Tinh Hoa Dự Kiến Mở Bán Tuần 2 Tháng12 (Căn hộ / Chung cư · Huyện Đông Anh · 74 m² · 3 tỷ 100 triệu) - https://mogi.vn/huyen-dong-anh/mua-can-ho-chung-cu/lumiere-masterise-co-loa-can-ho-tinh-hoa-du-kien-mo-ban-tuan-2-thang12-id22720202",
-    "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu - Phạm Văn Đồng. (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 600 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-pham-van-dong-id22753449",
-    "Cần bán CHCC Tòa CT1B KDT Thành Phố Giao Lưu, Đường Phạm Văn Đồng. (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 50 m² · 3 tỷ 600 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/can-ban-chcc-toa-ct1b-kdt-thanh-pho-giao-luu-duong-pham-van-dong-id22754400",
-    "Bán chung cư Thành phố giao lưu, Phạm văn Đồng,Tầng 10, DT 54m, giá 3, (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 54 m² · 3 tỷ 726 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/ban-chung-cu-thanh-pho-giao-luu-pham-van-dong-tang-10-dt-54m-gia-3-id22753128",
-    "Chính chủ bán căn hộ 55m² 2PN tại Thành phố Giao Lưu, giá 68Tr/m2 (Căn hộ / Chung cư · Quận Bắc Từ Liêm · 55 m² · 3 tỷ 750 triệu) - https://mogi.vn/quan-bac-tu-liem/mua-can-ho-chung-cu/chinh-chu-ban-can-ho-55m-2pn-tai-thanh-pho-giao-luu-gia-68tr-m2-id22753267",
-    "bán chung cư HOÀNG ĐẠO THÚY – 60m² – 2PN – FULL NỘI THẤT – 3,9 TỶ (Căn hộ / Chung cư · Quận Thanh Xuân · 60 m² · 3 tỷ 900 triệu) - https://mogi.vn/quan-thanh-xuan/mua-can-ho-chung-cu/ban-chung-cu-hoang-dao-thuy-60m-2pn-full-noi-that-3-9-ty-id22731384",
-    "Chung cư Hoàng Quốc Việt, Căn 2 Ngủ, 60m, 4 tỷ, có sổ (Căn hộ / Chung cư · Quận Cầu Giấy · 60 m² · 4 tỷ) - https://tuongphanbase.github.io/house-price-emailer/",
-    "Bán nhanh CHCC Khai Sơn City, LB giá 4.2 tỷ, 52m2, mới đẹp (Căn hộ / Chung cư · Quận Long Biên · 52 m² · 4 tỷ 200 triệu) - https://mogi.vn/quan-long-bien/mua-can-ho-chung-cu/ban-nhanh-chcc-khai-son-city-lb-gia-4-2-ty-52m2-moi-dep-id22744746",
-    "Giá đầu tư - Bán căn hộ 151 Nguyễn Đức Cảnh, Hoàng Mai, 70m, 2PN, 2 ba (Căn hộ / Chung cư · Quận Hoàng Mai · 70 m² · 4 tỷ 300 triệu) - https://mogi.vn/quan-hoang-mai/mua-can-ho-chung-cu/gia-dau-tu-ban-can-ho-151-nguyen-duc-canh-hoang-mai-70m-2pn-2-ba-id22760241",
-    "Chính Chủ Bán Căn CT5 Hồng Hà Ecocity phường Yên Sở, Hà Nội (Căn hộ / Chung cư · Huyện Thanh Trì · 65 m² · 4 tỷ 350 triệu) - https://mogi.vn/huyen-thanh-tri-ha-noi/mua-can-ho-chung-cu/chinh-chu-ban-can-ct5-hong-ha-ecocity-phuong-yen-so-ha-noi-id22732289"
-   ],
+   "blocks": [],
+   "text": [],
    "empty_text": "Không có tin đăng mới."
   },
   {
@@ -6767,91 +6688,13 @@
    "ok": true,
    "digest": true,
    "as_of": "2027-01-02 07:52",
-   "note": "và 8 tin khác",
+   "note": null,
    "link": [
     "Xem trang app miễn phí",
     "https://www.igeeksblog.com/paid-iphone-apps-gone-free/"
    ],
-   "blocks": [
-    {
-     "type": "cards",
-     "image_width": 40,
-     "items": [
-      {
-       "title": "Night Web Browser by Alex",
-       "url": "https://apps.apple.com/us/app/night-web-browser-by-alex/id659125750?uo=4",
-       "meta": "FREE · Utilities · 5.0★ (2)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/659125750.jpg"
-      },
-      {
-       "title": "Cameramel: Video Selfie Camera",
-       "url": "https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
-       "meta": "FREE · Photo & Video",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6852452462.jpg"
-      },
-      {
-       "title": "& Brooklyn: StandBy Widget",
-       "url": "https://apps.apple.com/us/app/brooklyn-standby-widget/id6839957469?uo=4",
-       "meta": "FREE+ · Lifestyle · 5.0★ (7)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6839957469.jpg"
-      },
-      {
-       "title": "Songturn: Sheet Music Reader",
-       "url": "https://apps.apple.com/us/app/songturn-sheet-music-reader/id6838434495?uo=4",
-       "meta": "FREE+ · Music · 4.8★ (8)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6838434495.jpg"
-      },
-      {
-       "title": "Grumbly: Fasting Timer",
-       "url": "https://apps.apple.com/us/app/grumbly-fasting-timer/id6841515900?uo=4",
-       "meta": "FREE+ · Health & Fitness · 4.8★ (6)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6841515900.jpg"
-      },
-      {
-       "title": "Mohla: Screen Time & Focus",
-       "url": "https://apps.apple.com/us/app/mohla-screen-time-focus/id6823827781?uo=4",
-       "meta": "FREE+ · Productivity · 4.3★ (49)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6823827781.jpg"
-      },
-      {
-       "title": "Dig Deeper: Screen Time Game",
-       "url": "https://apps.apple.com/us/app/dig-deeper-screen-time-game/id6836367453?uo=4",
-       "meta": "FREE+ · Productivity · 4.9★ (17)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/6836367453.jpg"
-      },
-      {
-       "title": "Jingle+",
-       "url": "https://apps.apple.com/us/app/jingle/id737479996?uo=4",
-       "meta": "FREE · Music · 4.5★ (350)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/737479996.jpg"
-      },
-      {
-       "title": "Tipease",
-       "url": "https://apps.apple.com/us/app/tipease/id1315337618?uo=4",
-       "meta": "FREE · Utilities · 4.3★ (14)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/1315337618.jpg"
-      },
-      {
-       "title": "Backgammon HD",
-       "url": "https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4",
-       "meta": "FREE · Games · 4.6★ (3,076)",
-       "image": "https://raw.githubusercontent.com/tuongphanbase/apps-gone-free-emailer/icon-assets/363949050.jpg"
-      }
-     ]
-    }
-   ],
-   "text": [
-    "Night Web Browser by Alex (FREE · Utilities · 5.0★ (2)) - https://apps.apple.com/us/app/night-web-browser-by-alex/id659125750?uo=4",
-    "Cameramel: Video Selfie Camera (FREE · Photo & Video) - https://apps.apple.com/us/app/cameramel-video-selfie-camera/id6852452462?uo=4",
-    "& Brooklyn: StandBy Widget (FREE+ · Lifestyle · 5.0★ (7)) - https://apps.apple.com/us/app/brooklyn-standby-widget/id6839957469?uo=4",
-    "Songturn: Sheet Music Reader (FREE+ · Music · 4.8★ (8)) - https://apps.apple.com/us/app/songturn-sheet-music-reader/id6838434495?uo=4",
-    "Grumbly: Fasting Timer (FREE+ · Health & Fitness · 4.8★ (6)) - https://apps.apple.com/us/app/grumbly-fasting-timer/id6841515900?uo=4",
-    "Mohla: Screen Time & Focus (FREE+ · Productivity · 4.3★ (49)) - https://apps.apple.com/us/app/mohla-screen-time-focus/id6823827781?uo=4",
-    "Dig Deeper: Screen Time Game (FREE+ · Productivity · 4.9★ (17)) - https://apps.apple.com/us/app/dig-deeper-screen-time-game/id6836367453?uo=4",
-    "Jingle+ (FREE · Music · 4.5★ (350)) - https://apps.apple.com/us/app/jingle/id737479996?uo=4",
-    "Tipease (FREE · Utilities · 4.3★ (14)) - https://apps.apple.com/us/app/tipease/id1315337618?uo=4",
-    "Backgammon HD (FREE · Games · 4.6★ (3,076)) - https://apps.apple.com/us/app/backgammon-hd/id363949050?uo=4"
-   ],
+   "blocks": [],
+   "text": [],
    "empty_text": "Không có app mới miễn phí."
   },
   {
