@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:59:46+00:00",
+ "generated_at": "2027-01-02T07:40:59+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -7,7 +7,7 @@
    "title": "Tình trạng các bot",
    "icon": "🩺",
    "ok": true,
-   "note": "1 bot cần xem lại · 24 giờ qua",
+   "note": "Tất cả bot chạy bình thường · 24 giờ qua",
    "alert": null,
    "blocks": [
     {
@@ -34,19 +34,10 @@
      "rows": [
       [
        [
-        "apps-gone-free-emailer",
-        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53104680249"
-       ],
-       7,
-       1,
-       "Check sources lỗi lúc 14:06 01/01"
-      ],
-      [
-       [
         "gold-price-emailer",
         "https://github.com/tuongphanbase/gold-price-emailer/actions/runs/53242839178"
        ],
-       7,
+       6,
        0,
        "bình thường"
       ],
@@ -55,7 +46,7 @@
         "tech-price-mailer",
         "https://github.com/tuongphanbase/tech-price-mailer/actions/runs/53262504641"
        ],
-       15,
+       12,
        0,
        "bình thường"
       ],
@@ -73,7 +64,7 @@
         "phone-tablet-price-emailer",
         "https://github.com/tuongphanbase/phone-tablet-price-emailer/actions/runs/53238685777"
        ],
-       10,
+       9,
        0,
        "bình thường"
       ],
@@ -82,7 +73,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
        ],
-       8,
+       6,
        0,
        "bình thường"
       ],
@@ -91,7 +82,7 @@
         "interest-rate-emailer",
         "https://github.com/tuongphanbase/interest-rate-emailer/actions/runs/53256717890"
        ],
-       10,
+       9,
        0,
        "bình thường"
       ],
@@ -100,7 +91,7 @@
         "currency-rate-emailer",
         "https://github.com/tuongphanbase/currency-rate-emailer/actions/runs/53242676004"
        ],
-       9,
+       8,
        0,
        "bình thường"
       ],
@@ -116,9 +107,18 @@
       [
        [
         "air-quality-emailer",
-        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53261253967"
+        "https://github.com/tuongphanbase/air-quality-emailer/actions/runs/53264263305"
        ],
-       22,
+       18,
+       0,
+       "bình thường"
+      ],
+      [
+       [
+        "apps-gone-free-emailer",
+        "https://github.com/tuongphanbase/apps-gone-free-emailer/actions/runs/53266293404"
+       ],
+       7,
        0,
        "bình thường"
       ],
@@ -136,7 +136,7 @@
         "reddit-top-post-emailer",
         "https://github.com/tuongphanbase/reddit-top-post-emailer/actions/runs/53253573653"
        ],
-       15,
+       14,
        0,
        "bình thường"
       ],
@@ -180,18 +180,18 @@
     }
    ],
    "text": [
-    "apps-gone-free-emailer: Check sources lỗi lúc 14:06 01/01 (1/7 lỗi)",
-    "gold-price-emailer: bình thường (0/7 lỗi)",
-    "tech-price-mailer: bình thường (0/15 lỗi)",
+    "gold-price-emailer: bình thường (0/6 lỗi)",
+    "tech-price-mailer: bình thường (0/12 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
-    "phone-tablet-price-emailer: bình thường (0/10 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/8 lỗi)",
-    "interest-rate-emailer: bình thường (0/10 lỗi)",
-    "currency-rate-emailer: bình thường (0/9 lỗi)",
+    "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "interest-rate-emailer: bình thường (0/9 lỗi)",
+    "currency-rate-emailer: bình thường (0/8 lỗi)",
     "fuel-price-emailer: bình thường (0/7 lỗi)",
-    "air-quality-emailer: bình thường (0/22 lỗi)",
+    "air-quality-emailer: bình thường (0/18 lỗi)",
+    "apps-gone-free-emailer: bình thường (0/7 lỗi)",
     "9gag-meme-emailer: bình thường (0/12 lỗi)",
-    "reddit-top-post-emailer: bình thường (0/15 lỗi)",
+    "reddit-top-post-emailer: bình thường (0/14 lỗi)",
     "nong-lich-emailer: bình thường (0/7 lỗi)",
     "ca-dao: bình thường (0/7 lỗi)",
     "am-lich: bình thường (0/8 lỗi)",
