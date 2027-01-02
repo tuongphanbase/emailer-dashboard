@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:27:39+00:00",
+ "generated_at": "2027-01-02T08:55:45+00:00",
  "owner": "tuongphanbase",
  "sections": [
   {
@@ -73,7 +73,7 @@
         "vn-stock-price-emailer",
         "https://github.com/tuongphanbase/vn-stock-price-emailer/actions/runs/53239066479"
        ],
-       6,
+       5,
        0,
        "bình thường"
       ],
@@ -184,7 +184,7 @@
     "tech-price-mailer: bình thường (0/12 lỗi)",
     "house-price-emailer: bình thường (0/11 lỗi)",
     "phone-tablet-price-emailer: bình thường (0/9 lỗi)",
-    "vn-stock-price-emailer: bình thường (0/6 lỗi)",
+    "vn-stock-price-emailer: bình thường (0/5 lỗi)",
     "interest-rate-emailer: bình thường (0/9 lỗi)",
     "currency-rate-emailer: bình thường (0/8 lỗi)",
     "fuel-price-emailer: bình thường (0/7 lỗi)",
